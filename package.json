@@ -1,0 +1,23 @@
+{
+  "name": "navikota",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A map-guide to Kota — the coaching city. Coachings, hostels, food, CBT centres & more, with live tracking and fares.",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "dev": "npm run data && vite",
+    "build": "npm run data && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run typecheck && npm run build"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.16",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0"
+  }
+}

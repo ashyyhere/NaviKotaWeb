@@ -1,78 +1,90 @@
-# 🌸 NaviKota
+# NaviKota
 
-> your cute little map-guide to **Kota — the coaching city** 🗺️💜
+> A map-guide to Kota, the coaching city. Coachings, hostels, food, CBT centres, medical & more — with live tracking and fares.
 
-NaviKota is a single-file web app that maps every place a Kota student actually needs — coachings, hostels & mess, restaurants, salons, shops, CBT test centres, and landmarks around **Rajiv Gandhi Nagar / Talwandi** — with live location tracking, fares, reviews, and photos.
+NaviKota is a small, self-contained map app built with [Leaflet](https://leafletjs.com) + TypeScript + [Vite](https://vitejs.dev). It starts with ~120 seeded places around Kota (21 CBT centres, Allen's campuses, hostels, food, medical & more) and lets you search, filter, review, edit, drag, and navigate between them — entirely client-side, no server.
 
----
-
-## ✨ Features
-
-- 🎯 **90+ places** pre-loaded — Allen campuses (SABAL, SAMARTH, SAFALYA, SANKALP…), Viable Solutions, Desh Ki Dharti, Ayushmann Inn, and more
-- 📍 **Live tracking** — your lilac dot on the map, follows you as you move
-- 🧭 **Navigate** — distance + ETA + estimated **auto / Rapido / Uber** fares, or open turn-by-turn in Google Maps
-- 🏠 **Set as Home** — gold ★ pin; distance & fares measure from home when tracking is off
-- ⭐ **Reviews** — rate & review places, see Google ratings, link out to Google Maps listings
-- 🕐 **Open/closed + price range** — status, hours, and ₹ tags on every pin, with filters
-- 🖼️ **Photos** — real images on every pin, or paste your own
-- 🔍 **Search, categories, drag-to-fix** — edit, delete, and add places freely
-- 💾 Everything saves to your browser (localStorage) + export/import as JSON
-
-## 🛠️ Built with
-
-- 🍃 **Leaflet** + OpenStreetMap — no API keys needed
-- ✨ Vanilla JS, hand-rolled lilac aesthetic (Fraunces + Inter + IBM Plex Mono)
+**Live demo:** _https://navikota.pages.dev_ (when deployed)
 
 ---
 
-## 🚀 How to run this project
+## Features
+
+- **8 categories** — Coaching, Restaurant, Salon, Shop, CBT Centre, Medical, Hostel & Mess, Area/Landmark — each with a coloured pin
+- **Places dropdown + search** across names, categories, notes & price
+- **Filters** — price range (Free → ₹₹₹₹) and open/closed status
+- **Live tracking** — shows your position + accuracy circle, auto-follows as you move
+- **Navigate** — straight-line distance, walking/auto ETA, and approximate **Auto / Rapido / Uber fares**, with an *Open in Google Maps* link
+- **Set as Home** — gold ★ pin used as the default origin when tracking is off
+- **Reviews** — local reviews stored per place + Google rating/listing link
+- **Open/Closed + hours + price range** per place, editable
+- **Images** — seeded from Wikimedia Commons, or paste any image URL per place
+- **Edit everything** — rename, recategorise, drag pins into place, add, delete
+- **Export / Import** — full data (places + home) as JSON, backed up in `localStorage`
+
+## Project structure
+
+```
+src/
+├── categories.ts        # category labels, colours, letters, default images
+├── types.ts             # Place, Review, Category, CatKey
+├── main.ts              # boot + event wiring
+├── styles.css           # the lilac dark theme
+├── lib/
+│   ├── geo.ts           # haversine distance, fares, formatting
+│   └── store.ts         # state + localStorage load/save/merge
+├── map/
+│   └── map.ts           # Leaflet init, pins, markers, filters, route line, user dot
+├── location/
+│   └── location.ts      # geolocation watch
+├── route/
+│   └── route.ts         # Navigate box, distance/ETA/fares, Google Maps link
+├── ui/
+│   ├── html.ts          # popup content, reviews, escaping
+│   └── sidebar.ts       # sidebar, places list, edit/delete/home actions
+└── data/
+    └── places.ts        # GENERATED — seed places (from data/places.json)
+data/
+└── places.json          # source of truth for the seed places
+scripts/
+└── build-data.mjs       # turns data/places.json into src/data/places.ts
+```
+
+## Developing
 
 <details>
-<summary><b>👀 Click me — choose how you want to run it</b></summary>
+<summary>How to run locally</summary>
 
-<br>
+Requires [Node.js](https://nodejs.org) (see `.nvmrc`).
 
-**Option 1 — Just open it (easiest)** 🎈
-
-Double-click `index.html` and it opens in your browser.
-
-> ⚠️ Live location may be blocked on `file://`. If tracking fails, use Option 2.
-
----
-
-**Option 2 — Local server (recommended)** 🖥️
-
-From this folder, run one of:
-
-```bash
-# Python
-python -m http.server 8000
+```sh
+npm install      # install dependencies
+npm run dev      # regenerate data + start Vite dev server
+npm run build    # regenerate data + build production bundle to dist/
+npm run typecheck
 ```
 
-```bash
-# Node
-npx serve .
-```
-
-```bash
-# VS Code
-# install "Live Server" extension → right-click index.html → "Open with Live Server"
-```
-
-Then open `http://localhost:8000` — tracking and everything works here. 💜
+Open the local URL Vite prints (usually `http://localhost:5173`).
 
 </details>
 
+## Deploying
+
+The app is a static bundle — drop `dist/` anywhere. CI is set up for **Cloudflare Pages**:
+
+- `.github/workflows/deploy.yml` builds on every push to `main` and deploys to the `navikota` Pages project via `wrangler-action`.
+- Add two repository secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+
+## Data
+
+`data/places.json` is the single source of truth for the ~120 seeded places (incl. 21 CBT centres and all Allen campuses). Edit it, then run `npm run data` (or any `npm run dev`/`build`) to regenerate `src/data/places.ts`. Do not edit the generated file by hand.
+
+Seed locations are approximate — the **Drag mode** button exists precisely for fixing pin spots, and your edits are saved to `localStorage` (`kota_map_pois_v3`), never to the repo.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
 ---
 
-## 📝 Notes
-
-- Coordinates are **approximate** — enable **Drag mode** and pull pins to exact spots.
-- Photos load from Wikimedia Commons; the map tiles come from OpenStreetMap, so an internet connection is needed.
-- All your edits live in your browser's localStorage — hit **Export** regularly to keep a backup. 🗂️
-
----
-
-<p align="center">
-  made by <b>ashyy</b> with <3
-</p>
+made by **ashyy** with <3
