@@ -1,7 +1,7 @@
 import type { Category, Place } from "../types";
 import { CATS, PRICE_LBL } from "../categories";
 import { HOME_KEY, STORE_KEY, THEME_KEY, homePoi, normalize, originPos, save, state } from "../lib/store";
-import { distHint } from "../lib/geo";
+import { fmtDist, hav } from "../lib/geo";
 import { SEEDS } from "../data/places";
 import { escapeHtml, stars } from "./html";
 import {
@@ -95,11 +95,35 @@ function closeLayersSheet(): void {
 
 /* ---------------- detail panel ---------------- */
 
+const addrCache = new Map<string, Promise<string>>();
+
+function fetchAddress(lat: number, lng: number): Promise<string> {
+  const key = lat.toFixed(4) + "," + lng.toFixed(4);
+  let p = addrCache.get(key);
+  if (!p) {
+    p = fetch(
+      `https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&accept-language=en&lat=${lat}&lon=${lng}`
+    )
+      .then(r => (r.ok ? r.json() : Promise.reject(new Error("reverse-geocode"))))
+      .then(j => (j && j.display_name ? String(j.display_name) : ""))
+      .catch(() => "");
+    addrCache.set(key, p);
+  }
+  return p;
+}
+
 export function openPanel(p: Place): void {
   state.selected = p.id;
   const el = panel();
   el.hidden = false;
   el.innerHTML = panelHTML(p);
+  const addrEl = el.querySelector<HTMLElement>("#loc-addr");
+  if (addrEl) {
+    fetchAddress(p.lat, p.lng).then(s => {
+      if (!addrEl.isConnected) return;
+      addrEl.textContent = s || `Full address unavailable · ${p.lat.toFixed(4)}, ${p.lng.toFixed(4)}`;
+    });
+  }
 }
 
 export function openAbout(): void {
@@ -120,10 +144,15 @@ function refreshPanel(): void {
   if (p) openPanel(p);
 }
 
+function locDistHTML(p: Place): string {
+  const o = originPos();
+  if (!o) return "Enable Track location or set Home to see distance.";
+  return `~${fmtDist(hav(o.lat, o.lng, p.lat, p.lng))} from you`;
+}
+
 function panelHTML(p: Place): string {
   const catInfo = CATS[p.cat] || CATS.shop;
   const isHome = p.id === state.homeId;
-  const origin = originPos();
   const opts = (Object.entries(CATS) as [string, Category][])
     .map(([k, v]) => `<option value="${k}" ${p.cat === k ? "selected" : ""}>${v.label}</option>`)
     .join("");
@@ -158,14 +187,16 @@ function panelHTML(p: Place): string {
       ${p.hours ? `<span class="badge">${escapeHtml(p.hours)}</span>` : ""}
     </div>
     ${p.rating ? `<div class="google-rate">Google ${stars(p.rating)} ${p.rating.toFixed(1)} (${p.ratingCount ?? 0})</div>` : ""}
-    <div class="dist-hint">${escapeHtml(distHint(p, origin))}</div>
+    <div class="p-sec">Location</div>
+    <div class="loc">
+      <div class="loc-addr" id="loc-addr">Looking up address…</div>
+      <div class="loc-dist">${escapeHtml(locDistHTML(p))}</div>
+    </div>
     <a class="g-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
       p.name + " Kota"
     )}">See listing &amp; reviews on Google ↗</a>
 
     <div class="p-sec">Edit</div>
-    <label class="f">Name</label>
-    <input type="text" id="ed-name" value="${escapeHtml(p.name)}">
     <label class="f">Category</label>
     <select id="ed-cat">${opts}</select>
     <div class="p-two">
@@ -313,7 +344,6 @@ export function handlePanelAction(act: string, id: string): void {
 function savePlace(id: string): void {
   const p = state.pois.find(x => x.id === id);
   if (!p) return;
-  p.name = (document.getElementById("ed-name") as HTMLInputElement).value.trim() || p.name;
   p.cat = (document.getElementById("ed-cat") as HTMLSelectElement).value as Place["cat"];
   p.hours = (document.getElementById("ed-hours") as HTMLInputElement).value.trim();
   p.open = (document.getElementById("ed-open") as HTMLSelectElement).value === "open";
