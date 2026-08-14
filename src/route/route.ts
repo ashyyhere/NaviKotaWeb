@@ -1,6 +1,6 @@
 import { state } from "../lib/store";
 import { originPos } from "../lib/store";
-import { fares, fmtDist, hav } from "../lib/geo";
+import { fares, hav } from "../lib/geo";
 import { removeRouteLine, setRouteLine, setView } from "../map/map";
 import { registerPositionListener, startTracking } from "../location/location";
 
@@ -16,7 +16,7 @@ export function navigateTo(id: string): void {
     startTracking();
     if (!state.tracking && !originPos()) {
       setBox(p.name, "Enable Track location or set Home to see distance.", "", "");
-      showBox();
+      showBadge();
       return;
     }
   }
@@ -24,14 +24,13 @@ export function navigateTo(id: string): void {
   drawRoute();
   const o = originPos();
   if (o) setView(o.lat, o.lng, 15);
-  document.getElementById("routeDest")!.textContent = p.name;
-  showBox();
+  showBadge();
 }
 
 export function closeRoute(): void {
   removeRouteLine();
   state.destination = null;
-  document.getElementById("routeBox")!.classList.add("hidden");
+  document.getElementById("route-badge")!.hidden = true;
 }
 
 function drawRoute(): void {
@@ -44,21 +43,23 @@ function drawRoute(): void {
   const c = fares(km);
   const minWalk = Math.ceil((km / 4.8) * 60);
   const minDrive = Math.ceil((km / 30) * 60);
-  document.getElementById("routeDist")!.textContent =
+  document.getElementById("rb-dest")!.textContent = dest.name;
+  document.getElementById("rb-eta")!.innerHTML =
+    `~<b>${minWalk}</b> min walk · ~<b>${minDrive}</b> min by auto`;
+  document.getElementById("rb-cost")!.textContent = `Auto ₹${c.auto} · Rapido ₹${c.rapido} · Uber ₹${c.uber}`;
+  document.getElementById("rb-dist")!.textContent =
     km < 1 ? `${Math.round(km * 1000)} m away` : `${km.toFixed(1)} km away`;
-  document.getElementById("routeEta")!.textContent = `~${minWalk} min walking · ~${minDrive} min by auto`;
-  document.getElementById("routeCost")!.textContent = `Auto ~₹${c.auto} · Rapido ~₹${c.rapido} · Uber ~₹${c.uber}`;
-  (document.getElementById("gmapsLink") as HTMLAnchorElement).href =
+  (document.getElementById("gmaps-link") as HTMLAnchorElement).href =
     `https://www.google.com/maps/dir/?api=1&origin=${o.lat},${o.lng}&destination=${dest.lat},${dest.lng}&travelmode=driving`;
 }
 
 function setBox(dest: string, dist: string, eta: string, cost: string): void {
-  document.getElementById("routeDest")!.textContent = dest;
-  document.getElementById("routeDist")!.textContent = dist;
-  document.getElementById("routeEta")!.textContent = eta;
-  document.getElementById("routeCost")!.textContent = cost;
+  document.getElementById("rb-dest")!.textContent = dest;
+  document.getElementById("rb-eta")!.textContent = eta;
+  document.getElementById("rb-cost")!.textContent = cost;
+  document.getElementById("rb-dist")!.textContent = dist;
 }
 
-function showBox(): void {
-  document.getElementById("routeBox")!.classList.remove("hidden");
+function showBadge(): void {
+  document.getElementById("route-badge")!.hidden = false;
 }

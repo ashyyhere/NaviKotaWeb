@@ -11,7 +11,7 @@ NaviKota is a small, self-contained map app built with [Leaflet](https://leaflet
 ## Features
 
 - **8 categories** — Coaching, Restaurant, Salon, Shop, CBT Centre, Medical, Hostel & Mess, Area/Landmark — each with a coloured pin
-- **Places dropdown + search** across names, categories, notes & price
+- **⌘K command palette** — one search over names, categories, notes & price, plus quick commands (track, add, drag, filters, export…) with `↑↓`/`↵`/`tab` keyboard control
 - **Filters** — price range (Free → ₹₹₹₹) and open/closed status
 - **Live tracking** — shows your position + accuracy circle, auto-follows as you move
 - **Navigate** — straight-line distance, walking/auto ETA, and approximate **Auto / Rapido / Uber fares**, with an *Open in Google Maps* link
@@ -29,7 +29,7 @@ src/
 ├── categories.ts        # category labels, colours, letters, default images
 ├── types.ts             # Place, Review, Category, CatKey
 ├── main.ts              # boot + event wiring
-├── styles.css           # the lilac dark theme
+├── styles.css           # the design system (dark/light, lilac accent)
 ├── lib/
 │   ├── geo.ts           # haversine distance, fares, formatting
 │   └── store.ts         # state + localStorage load/save/merge
@@ -38,10 +38,10 @@ src/
 ├── location/
 │   └── location.ts      # geolocation watch
 ├── route/
-│   └── route.ts         # Navigate box, distance/ETA/fares, Google Maps link
+│   └── route.ts         # route badge, distance/ETA/fares, Google Maps link
 ├── ui/
-│   ├── html.ts          # popup content, reviews, escaping
-│   └── sidebar.ts       # sidebar, places list, edit/delete/home actions
+│   ├── html.ts          # escaping + star helpers
+│   └── ui.ts            # detail panel, ⌘K palette, layer chips, theme, commands
 └── data/
     └── places.ts        # GENERATED — seed places (from data/places.json)
 data/
@@ -80,6 +80,10 @@ The app is a static bundle — drop `dist/` anywhere. CI is set up for **Cloudfl
 `data/places.json` is the single source of truth for the ~120 seeded places (incl. 21 CBT centres and all Allen campuses). Edit it, then run `npm run data` (or any `npm run dev`/`build`) to regenerate `src/data/places.ts`. Do not edit the generated file by hand.
 
 Seed locations are approximate — the **Drag mode** button exists precisely for fixing pin spots, and your edits are saved to `localStorage` (`kota_map_pois_v3`), never to the repo.
+
+## Credits
+
+Design & interaction inspired by [iitk](https://github.com/ni5arga/iitk) — a campus map & search for IIT Kanpur.
 
 ## License
 

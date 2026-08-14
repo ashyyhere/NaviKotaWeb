@@ -27,6 +27,12 @@ jobs:
 
       - run: npm run build
 
+      - name: Check Cloudflare secrets
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN == '' || secrets.CLOUDFLARE_ACCOUNT_ID == '' }}
+        run: |
+          echo "::error::Cloudflare secrets not configured. Add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID under repo Settings -> Secrets and variables -> Actions, then re-run this workflow."
+          exit 1
+
       - uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}

@@ -25,8 +25,6 @@ export function startTracking(): void {
   );
   state.tracking = true;
   state.following = true;
-  document.getElementById("btnTrack")!.classList.add("on");
-  document.getElementById("btnTrack")!.textContent = "Tracking…";
 }
 
 export function stopTracking(): void {
@@ -35,8 +33,6 @@ export function stopTracking(): void {
   state.tracking = false;
   state.following = false;
   removeUserMarker();
-  document.getElementById("btnTrack")!.classList.remove("on");
-  document.getElementById("btnTrack")!.textContent = "Track location";
 }
 
 function onPos(pos: GeolocationPosition): void {

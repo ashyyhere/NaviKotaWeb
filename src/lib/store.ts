@@ -4,6 +4,7 @@ import { SEEDS } from "../data/places";
 
 export const STORE_KEY = "kota_map_pois_v3";
 export const HOME_KEY = "kota_map_home";
+export const THEME_KEY = "navikota.theme";
 
 export const state = {
   pois: [] as Place[],
@@ -15,7 +16,10 @@ export const state = {
   userPos: null as { lat: number; lng: number; acc: number } | null,
   destination: null as Place | null,
   following: false,
-  tracking: false
+  tracking: false,
+  priceFilter: "any" as number | "any",
+  openOnly: false,
+  selected: null as string | null
 };
 
 export function normalize(p: Place): Place {

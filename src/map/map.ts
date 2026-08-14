@@ -1,8 +1,8 @@
 import L from "leaflet";
 import type { Place } from "../types";
-import { CATS, PRICE_LBL } from "../categories";
+import { CATS } from "../categories";
 import { state, save, normalize } from "../lib/store";
-import { popupContent } from "../ui/html";
+import { openPanel } from "../ui/ui";
 
 let map: L.Map;
 const markers = new Map<string, L.Marker>();
@@ -10,11 +10,10 @@ let routeLine: L.Polyline | null = null;
 let userMarker: L.CircleMarker | null = null;
 let accCircle: L.Circle | null = null;
 
-let popupFactory: (p: Place) => string = popupContent;
 let onRefresh: () => void = () => {};
 
-export function registerPopupFactory(fn: (p: Place) => string): void {
-  popupFactory = fn;
+export function cssVar(name: string): string {
+  return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 }
 
 export function registerSidebarRefresh(fn: () => void): void {
@@ -26,11 +25,14 @@ export function getMap(): L.Map {
 }
 
 export function initMap(): L.Map {
-  map = L.map("map").setView([25.145, 75.842], 13);
+  map = L.map("map", {
+    zoomControl: true,
+    attributionControl: false
+  }).setView([25.145, 75.842], 13);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19,
-    attribution: "&copy; OpenStreetMap contributors"
+    maxZoom: 19
   }).addTo(map);
+  map.zoomControl.setPosition("bottomright");
   map.on("click", onMapClick);
   map.on("dragstart", () => {
     state.following = false;
@@ -39,28 +41,20 @@ export function initMap(): L.Map {
 }
 
 function pinIcon(cat: Place["cat"], isHome: boolean): L.DivIcon {
-  if (isHome) {
-    return L.divIcon({
-      className: "leaflet-div-icon",
-      html: `<div class="pin home"><span>★</span></div>`,
-      iconSize: [26, 26],
-      iconAnchor: [13, 26],
-      popupAnchor: [0, -26]
-    });
-  }
-  const c = CATS[cat] || CATS.shop;
+  const html = isHome
+    ? `<div class="pin home">★</div>`
+    : `<div class="pin" style="background:${CATS[cat]?.color || CATS.shop.color}"><span>${CATS[cat]?.letter || "S"}</span></div>`;
   return L.divIcon({
     className: "leaflet-div-icon",
-    html: `<div class="pin" style="background:${c.color}"><span>${c.letter}</span></div>`,
-    iconSize: [26, 26],
-    iconAnchor: [13, 26],
-    popupAnchor: [0, -26]
+    html,
+    iconSize: [22, 22],
+    iconAnchor: [11, 22]
   });
 }
 
 function markerFor(p: Place): L.Marker {
   const m = L.marker([p.lat, p.lng], { icon: pinIcon(p.cat, p.id === state.homeId), draggable: false });
-  m.bindPopup(() => popupFactory(p));
+  m.on("click", () => openPanel(p));
   m.on("dragend", () => {
     const ll = m.getLatLng();
     p.lat = ll.lat;
@@ -73,21 +67,9 @@ function markerFor(p: Place): L.Marker {
 
 export function isVisible(p: Place): boolean {
   if (!state.categoryVisible[p.cat]) return false;
-  const pf = (document.getElementById("priceFilter") as HTMLSelectElement).value;
-  if (pf !== "any" && (p.price || 0) !== Number(pf)) return false;
-  if ((document.getElementById("openNow") as HTMLInputElement).checked && p.open === false) return false;
-  const q = (document.getElementById("search") as HTMLInputElement).value.trim().toLowerCase();
-  if (!q) return true;
-  const hay = (
-    p.name +
-    " " +
-    (CATS[p.cat] ? CATS[p.cat].label : "") +
-    " " +
-    (p.notes || "") +
-    " " +
-    PRICE_LBL[p.price ?? 0]
-  ).toLowerCase();
-  return hay.includes(q);
+  if (state.priceFilter !== "any" && (p.price || 0) !== state.priceFilter) return false;
+  if (state.openOnly && p.open === false) return false;
+  return true;
 }
 
 export function renderAll(): void {
@@ -151,17 +133,6 @@ export function setMarkerIcon(id: string): void {
   if (m && p) m.setIcon(pinIcon(p.cat, p.id === state.homeId));
 }
 
-export function rebuildPopup(id: string): void {
-  const m = markers.get(id);
-  const p = state.pois.find(x => x.id === id);
-  if (m && p) m.setPopupContent(popupFactory(p));
-}
-
-export function openMarkerPopup(id: string): void {
-  const m = markers.get(id);
-  if (m) m.openPopup();
-}
-
 export function setAllDraggable(v: boolean): void {
   markers.forEach(m => {
     if (v) m.dragging?.enable();
@@ -193,7 +164,14 @@ function onMapClick(e: L.LeafletMouseEvent): void {
   if (isVisible(p)) m.addTo(map);
   save();
   onRefresh();
-  m.openPopup();
+  openPanel(p);
+}
+
+export function openPlace(id: string): void {
+  const p = state.pois.find(x => x.id === id);
+  if (!p) return;
+  setView(p.lat, p.lng, 15);
+  openPanel(p);
 }
 
 export function setRouteLine(a: { lat: number; lng: number }, b: { lat: number; lng: number }): void {
@@ -203,7 +181,7 @@ export function setRouteLine(a: { lat: number; lng: number }, b: { lat: number; 
       [a.lat, a.lng],
       [b.lat, b.lng]
     ],
-    { color: "#c5a3e8", weight: 3, dashArray: "6 8", opacity: 0.9 }
+    { color: cssVar("--route"), weight: 3, dashArray: "5 7", opacity: 0.9 }
   ).addTo(map);
 }
 
@@ -215,19 +193,20 @@ export function removeRouteLine(): void {
 }
 
 export function setUserMarker(lat: number, lng: number, acc: number): void {
+  const c = cssVar("--route");
   if (!userMarker) {
     userMarker = L.circleMarker([lat, lng], {
       radius: 7,
-      color: "#c5a3e8",
+      color: c,
       weight: 2,
-      fillColor: "#c5a3e8",
+      fillColor: c,
       fillOpacity: 0.9
     }).addTo(map);
     accCircle = L.circle([lat, lng], {
       radius: acc,
-      color: "#c5a3e8",
+      color: c,
       weight: 1,
-      fillColor: "#c5a3e8",
+      fillColor: c,
       fillOpacity: 0.12
     }).addTo(map);
   } else {
@@ -244,5 +223,13 @@ export function removeUserMarker(): void {
   if (accCircle) {
     map.removeLayer(accCircle);
     accCircle = null;
+  }
+}
+
+export function refreshThemeColors(): void {
+  if (routeLine) routeLine.setStyle({ color: cssVar("--route") });
+  if (userMarker) {
+    userMarker.setStyle({ color: cssVar("--route"), fillColor: cssVar("--route") });
+    accCircle?.setStyle({ color: cssVar("--route"), fillColor: cssVar("--route") });
   }
 }
