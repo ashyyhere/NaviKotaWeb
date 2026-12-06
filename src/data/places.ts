@@ -1202,5 +1202,303 @@ export const SEEDS: Place[] = [
     "hours": "8:00 AM – 8:30 PM",
     "open": true,
     "price": 2
+  },
+  {
+    "id": "s123",
+    "cat": "restaurant",
+    "name": "Burger Garage",
+    "lat": 25.1465,
+    "lng": 75.8472,
+    "notes": "Reddit r/kota top pick for handcrafted gourmet burgers & loaded fries in Talwandi.",
+    "dishes": [
+      "burger",
+      "cheese burger",
+      "fries",
+      "loaded fries",
+      "shakes"
+    ],
+    "hours": "11:00 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.6,
+    "ratingCount": 340
+  },
+  {
+    "id": "s124",
+    "cat": "restaurant",
+    "name": "Bob the Burger",
+    "lat": 25.1482,
+    "lng": 75.8495,
+    "notes": "r/kota favorite for juicy smash burgers, crispy chicken burgers & peri-peri fries.",
+    "dishes": [
+      "burger",
+      "smash burger",
+      "chicken burger",
+      "peri peri fries",
+      "cold coffee"
+    ],
+    "hours": "11:30 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.5,
+    "ratingCount": 280
+  },
+  {
+    "id": "s125",
+    "cat": "restaurant",
+    "name": "Burger Farm",
+    "lat": 25.1618,
+    "lng": 75.8535,
+    "notes": "Popular burger chain in Gumanpura known for crispy veg & farm-style burgers.",
+    "dishes": [
+      "burger",
+      "aloo tikki burger",
+      "cheese burger",
+      "fries",
+      "shakes"
+    ],
+    "hours": "11:00 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.3,
+    "ratingCount": 520
+  },
+  {
+    "id": "s126",
+    "cat": "restaurant",
+    "name": "Rising Bowl",
+    "lat": 25.1452,
+    "lng": 75.8448,
+    "notes": "r/kota top recommendation for Asian bowls, ramen, hakka noodles & dimsum.",
+    "dishes": [
+      "ramen",
+      "noodles",
+      "asian bowl",
+      "momos",
+      "fried rice",
+      "chilli paneer"
+    ],
+    "hours": "12:00 PM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.6,
+    "ratingCount": 310
+  },
+  {
+    "id": "s127",
+    "cat": "streetfood",
+    "name": "Thapa Ji Momos",
+    "lat": 25.1438,
+    "lng": 75.8415,
+    "notes": "Famous Delhi-style steamed & tandoori momos with spicy red chutney.",
+    "dishes": [
+      "momos",
+      "tandoori momos",
+      "steamed momos",
+      "kurkure momos",
+      "spring roll"
+    ],
+    "hours": "4:00 PM – 10:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.5,
+    "ratingCount": 410
+  },
+  {
+    "id": "s128",
+    "cat": "streetfood",
+    "name": "Aunty Ji Momos (Indra Vihar)",
+    "lat": 25.1419,
+    "lng": 75.8392,
+    "notes": "Student favorite near Police Chowki / Sankalp in Indra Vihar for hot momos.",
+    "dishes": [
+      "momos",
+      "veg momos",
+      "paneer momos",
+      "chutney"
+    ],
+    "hours": "4:30 PM – 10:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.4,
+    "ratingCount": 230
+  },
+  {
+    "id": "s129",
+    "cat": "streetfood",
+    "name": "Namdev Poha (Talwandi Circle)",
+    "lat": 25.1476,
+    "lng": 75.8461,
+    "notes": "Go-to Kota breakfast spot at Talwandi Circle for lemony poha, sev & jalebi.",
+    "dishes": [
+      "poha",
+      "jalebi",
+      "breakfast",
+      "kachori",
+      "chai"
+    ],
+    "hours": "6:30 AM – 12:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.6,
+    "ratingCount": 490
+  },
+  {
+    "id": "s130",
+    "cat": "streetfood",
+    "name": "Krishna ke Sandwiches & Paties",
+    "lat": 25.1459,
+    "lng": 75.8481,
+    "notes": "Legendary Talwandi joint since 2004 for buttery grilled sandwiches & veg patties.",
+    "dishes": [
+      "sandwich",
+      "grilled sandwich",
+      "paties",
+      "cheese sandwich",
+      "burger"
+    ],
+    "hours": "9:00 AM – 10:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.5,
+    "ratingCount": 380
+  },
+  {
+    "id": "s131",
+    "cat": "streetfood",
+    "name": "DN8 Flavored Pani Puri",
+    "lat": 25.1592,
+    "lng": 75.8511,
+    "notes": "Famous for 8+ flavored waters for golgappas / pani puri & chaat.",
+    "dishes": [
+      "pani puri",
+      "golgappa",
+      "chaat",
+      "dahi puri",
+      "papdi chaat"
+    ],
+    "hours": "4:00 PM – 10:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.4,
+    "ratingCount": 290
+  },
+  {
+    "id": "s132",
+    "cat": "cafe",
+    "name": "Chai Sutta Cafe (Talwandi)",
+    "lat": 25.1471,
+    "lng": 75.8453,
+    "notes": "Student hangout for kulhad chai, cold coffee, sandwiches & Maggi.",
+    "dishes": [
+      "chai",
+      "kulhad chai",
+      "coffee",
+      "cold coffee",
+      "maggi",
+      "sandwich",
+      "burger"
+    ],
+    "hours": "8:00 AM – 11:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.3,
+    "ratingCount": 420
+  },
+  {
+    "id": "s133",
+    "cat": "cafe",
+    "name": "Mumbai Chai Cafe",
+    "lat": 25.1445,
+    "lng": 75.8468,
+    "notes": "Casual cafe in Talwandi for bun maska, cutting chai, shakes & quick bites.",
+    "dishes": [
+      "chai",
+      "bun maska",
+      "shakes",
+      "coffee",
+      "pasta",
+      "sandwich"
+    ],
+    "hours": "9:00 AM – 11:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.2,
+    "ratingCount": 210
+  },
+  {
+    "id": "s134",
+    "cat": "restaurant",
+    "name": "Royal Firdous Restaurant",
+    "lat": 25.1665,
+    "lng": 75.8562,
+    "notes": "Iconic Aerodrome Circle restaurant since 1979 for Mughlai, biryani & North Indian.",
+    "dishes": [
+      "biryani",
+      "butter chicken",
+      "mughlai",
+      "naan",
+      "dal makhani",
+      "thali"
+    ],
+    "hours": "11:30 AM – 11:30 PM",
+    "open": true,
+    "price": 3,
+    "rating": 4.4,
+    "ratingCount": 890
+  },
+  {
+    "id": "s135",
+    "cat": "restaurant",
+    "name": "Amar Punjabi",
+    "lat": 25.1625,
+    "lng": 75.8548,
+    "notes": "r/kota favorite for hearty North Indian curries, paneer tikka, dal tadka & naan.",
+    "dishes": [
+      "north indian",
+      "paneer tikka",
+      "dal tadka",
+      "thali",
+      "naan",
+      "paratha"
+    ],
+    "hours": "11:00 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.4,
+    "ratingCount": 640
+  },
+  {
+    "id": "s136",
+    "cat": "restaurant",
+    "name": "Khurana Kitchen",
+    "lat": 25.1495,
+    "lng": 75.8432,
+    "notes": "Popular student & family spot for comforting North Indian meals & thalis.",
+    "dishes": [
+      "thali",
+      "north indian",
+      "chole bhature",
+      "paratha",
+      "paneer"
+    ],
+    "hours": "11:00 AM – 10:30 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.3,
+    "ratingCount": 310
+  },
+  {
+    "id": "s137",
+    "cat": "library",
+    "name": "Central Study Library (Talwandi)",
+    "lat": 25.1461,
+    "lng": 75.8439,
+    "notes": "Quiet AC reading room & self-study library for JEE/NEET aspirants.",
+    "hours": "6:00 AM – 11:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.5,
+    "ratingCount": 150
   }
 ];
