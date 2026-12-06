@@ -43,7 +43,7 @@ function drawRoute(): void {
   const c = fares(km);
   const minWalk = Math.ceil((km / 4.8) * 60);
   const minDrive = Math.ceil((km / 30) * 60);
-  document.getElementById("rb-dest")!.textContent = dest.name;
+  document.getElementById("rb-dest")!.textContent = `➤ ${dest.name}`;
   document.getElementById("rb-eta")!.innerHTML =
     `~<b>${minWalk}</b> min walk · ~<b>${minDrive}</b> min by auto`;
   document.getElementById("rb-cost")!.textContent = `Auto ₹${c.auto} · Rapido ₹${c.rapido} · Uber ₹${c.uber}`;
@@ -54,7 +54,7 @@ function drawRoute(): void {
 }
 
 function setBox(dest: string, dist: string, eta: string, cost: string): void {
-  document.getElementById("rb-dest")!.textContent = dest;
+  document.getElementById("rb-dest")!.textContent = `➤ ${dest}`;
   document.getElementById("rb-eta")!.textContent = eta;
   document.getElementById("rb-cost")!.textContent = cost;
   document.getElementById("rb-dist")!.textContent = dist;
