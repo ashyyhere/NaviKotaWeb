@@ -1,5 +1,5 @@
 import type { LatLng, Place } from "../types";
-import { IMG_DEFAULT, SEED_IMGS } from "../categories";
+import { IMG_DEFAULT, SEED_IMGS, dishImage } from "../categories";
 import { SEEDS } from "../data/places";
 
 export const STORE_KEY = "kota_map_pois_v3";
@@ -70,6 +70,7 @@ export function load(): void {
   state.pois.forEach(p => {
     if (!p.img) {
       if (SEED_IMGS[p.id]) p.img = SEED_IMGS[p.id];
+      else if (dishImage(p.dishes, p.name)) p.img = dishImage(p.dishes, p.name);
       else if (IMG_DEFAULT[p.cat]) p.img = IMG_DEFAULT[p.cat];
     }
   });

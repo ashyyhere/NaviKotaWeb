@@ -38,5 +38,38 @@ export const SEED_IMGS: Record<string, string> = {
 
 export const IMG_DEFAULT: Partial<Record<CatKey, string>> = {
   restaurant: cm("North indian thali at a restaurant.jpg"),
+  cafe: cm("Masala Chai.JPG"),
+  streetfood: cm("Kota Kachori.jpg"),
   area: cm("Kota City of Rajasthan View.jpg")
 };
+
+const DISH_IMGS: [string, string][] = [
+  ["burger", cm("Cheeseburger.jpg")],
+  ["biryani", cm("Hyderabadi Chicken Biryani.jpg")],
+  ["momo", cm("Momos in plate.jpg")],
+  ["pizza", cm("Pizza-3007395.jpg")],
+  ["dosa", cm("Masala Dosa.jpg")],
+  ["kachori", cm("Kota Kachori.jpg")],
+  ["poha", cm("Poha, a snack.jpg")],
+  ["chole", cm("Chole Bhature.JPG")],
+  ["dal baati", cm("Dal Bati Churma.jpg")],
+  ["ramen", cm("Shoyu ramen, at Kanda, Tokyo (2014).jpg")],
+  ["noodle", cm("Hakka Noodles.jpg")],
+  ["pani puri", cm("Pani Puri.jpg")],
+  ["sandwich", cm("Grilled cheese sandwich.jpg")],
+  ["kulfi", cm("Kulfi.jpg")],
+  ["cake", cm("Chocolate cake.jpg")],
+  ["cheesecake", cm("Cheesecake.jpg")],
+  ["coffee", cm("Cappuccino at Sightglass Coffee.jpg")],
+  ["chai", cm("Masala Chai.JPG")],
+  ["jalebi", cm("Jalebi 2.jpg")],
+  ["sweets", cm("Indian sweets.jpg")]
+];
+
+export function dishImage(dishes?: string[], name = ""): string | undefined {
+  const hay = ((dishes || []).join(" ") + " " + name).toLowerCase();
+  for (const [key, url] of DISH_IMGS) {
+    if (hay.includes(key)) return url;
+  }
+  return undefined;
+}
