@@ -1,47 +1,48 @@
-/* NaviKota — flat, quiet, dense.
-   No gradients, no glass, no shadows except the one that lifts the palette
-   and the search pill off the map. */
+/* NaviKota — Neobrutalism theme (inspired by neobrutalism.dev).
+   Bold 2px borders, hard offset shadows, high-contrast surfaces. */
 
 :root {
   color-scheme: dark;
-  --bg: #0b0d10;
-  --bg-1: #101318;
-  --bg-2: #171b22;
-  --line: #21262f;
-  --line-2: #2c3240;
-  --fg: #e6edf3;
-  --fg-2: #98a1ae;
-  --fg-3: #656e7b;
-  --accent: #c5a3e8;
-  --on-accent: #141021;
-  --danger: #ff7b72;
-  --route: #58a6ff;
-  --scrim: rgba(6, 8, 10, .58);
-  --lift: 0 16px 44px rgba(0, 0, 0, .55);
-  --halo: var(--bg);
+  --bg: #121212;
+  --bg-1: #1e1e1e;
+  --bg-2: #2a2a2a;
+  --line: #000000;
+  --line-2: #ffffff;
+  --fg: #f4f4f5;
+  --fg-2: #d4d4d8;
+  --fg-3: #a1a1aa;
+  --accent: #a388ee;
+  --on-accent: #000000;
+  --danger: #ff6b6b;
+  --route: #60a5fa;
+  --scrim: rgba(0, 0, 0, .65);
+  --lift: 4px 4px 0px 0px #000000;
+  --lift-sm: 2px 2px 0px 0px #000000;
+  --halo: #000000;
   --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
-  --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  --sans: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
   --pad: 12px;
   --r: 5px;
 }
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --bg: #e9ebef;
-  --bg-1: #fbfbfc;
-  --bg-2: #f1f3f6;
-  --line: #e3e6eb;
-  --line-2: #ccd1d9;
-  --fg: #2b313a;
-  --fg-2: #626b78;
-  --fg-3: #949ba7;
-  --accent: #7a4db8;
-  --on-accent: #ffffff;
-  --danger: #b8443a;
-  --route: #2b6cb8;
-  --scrim: rgba(88, 98, 112, .26);
-  --lift: 0 14px 36px rgba(40, 50, 70, .13);
-  --halo: #fbfbfc;
+  --bg: #dfe5f2;
+  --bg-1: #ffffff;
+  --bg-2: #ffdc58;
+  --line: #000000;
+  --line-2: #000000;
+  --fg: #000000;
+  --fg-2: #27272a;
+  --fg-3: #52525b;
+  --accent: #88aaee;
+  --on-accent: #000000;
+  --danger: #ff6b6b;
+  --route: #2563eb;
+  --scrim: rgba(0, 0, 0, .35);
+  --lift: 4px 4px 0px 0px #000000;
+  --lift-sm: 2px 2px 0px 0px #000000;
+  --halo: #ffffff;
 }
 
 * { box-sizing: border-box; }
@@ -950,4 +951,46 @@ input::placeholder, textarea::placeholder { color: var(--fg-3); }
 @media (max-height: 460px) {
   #panel { max-height: 82svh; }
   #palette { padding: 0; }
+}
+
+/* Neobrutalism UI overrides */
+.pill,
+.palette,
+.sheet,
+.layers,
+.card,
+.map-btn,
+.btn {
+  border: 2px solid var(--line) !important;
+  box-shadow: var(--lift-sm);
+}
+
+.palette,
+.sheet,
+.layers {
+  box-shadow: var(--lift);
+}
+
+.btn:active,
+.map-btn:active,
+.chip:active {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.btn.primary {
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+}
+
+.chip {
+  border: 2px solid var(--line);
+  box-shadow: var(--lift-sm);
+  font-weight: 600;
+}
+
+.pin-dot {
+  border: 2px solid var(--line) !important;
+  box-shadow: 2px 2px 0px 0px #000000;
 }
