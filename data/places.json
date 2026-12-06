@@ -539,7 +539,13 @@
     "notes": "Famous Kota kachori spot, old city.",
     "hours": "7:00 AM – 12:00 PM",
     "open": true,
-    "price": 1
+    "price": 1,
+    "dishes": [
+      "kachori",
+      "pyaaz kachori",
+      "samosa",
+      "breakfast"
+    ]
   },
   {
     "id": "s40",
@@ -550,7 +556,18 @@
     "notes": "Long-running kachori-sweets shop.",
     "hours": "7:00 AM – 9:00 PM",
     "open": true,
-    "price": 1
+    "price": 1,
+    "dishes": [
+      "kachori",
+      "pyaaz kachori",
+      "samosa",
+      "breakfast",
+      "thali",
+      "north indian",
+      "dal tadka",
+      "paneer",
+      "roti"
+    ]
   },
   {
     "id": "s41",
@@ -561,7 +578,13 @@
     "notes": "Local breakfast favourite near Talwandi.",
     "hours": "7:00 AM – 9:00 PM",
     "open": true,
-    "price": 1
+    "price": 1,
+    "dishes": [
+      "kachori",
+      "pyaaz kachori",
+      "samosa",
+      "breakfast"
+    ]
   },
   {
     "id": "s42",
@@ -572,7 +595,18 @@
     "notes": "South Indian vegetarian chain.",
     "hours": "9:00 AM – 11:00 PM",
     "open": true,
-    "price": 2
+    "price": 2,
+    "dishes": [
+      "dosa",
+      "masala dosa",
+      "idli",
+      "sambhar",
+      "chai",
+      "coffee",
+      "cold coffee",
+      "sandwich",
+      "maggi"
+    ]
   },
   {
     "id": "s43",
@@ -583,7 +617,17 @@
     "notes": "Chain outlet in the market area.",
     "hours": "11:00 AM – 11:00 PM",
     "open": true,
-    "price": 3
+    "price": 3,
+    "dishes": [
+      "pizza",
+      "pasta",
+      "garlic bread",
+      "chai",
+      "coffee",
+      "cold coffee",
+      "sandwich",
+      "maggi"
+    ]
   },
   {
     "id": "s44",
@@ -594,7 +638,12 @@
     "notes": "Quick delivery for hostel students.",
     "hours": "11:00 AM – 11:00 PM",
     "open": true,
-    "price": 2
+    "price": 2,
+    "dishes": [
+      "pizza",
+      "pasta",
+      "garlic bread"
+    ]
   },
   {
     "id": "s45",
@@ -605,7 +654,12 @@
     "notes": "Near Aerodrome Circle.",
     "hours": "10:00 AM – 11:00 PM",
     "open": true,
-    "price": 2
+    "price": 2,
+    "dishes": [
+      "north indian",
+      "thali",
+      "snacks"
+    ]
   },
   {
     "id": "s46",
@@ -616,7 +670,14 @@
     "notes": "Chain outlet near Landmark.",
     "hours": "11:00 AM – 11:00 PM",
     "open": true,
-    "price": 3
+    "price": 3,
+    "dishes": [
+      "chai",
+      "coffee",
+      "cold coffee",
+      "sandwich",
+      "maggi"
+    ]
   },
   {
     "id": "s47",
@@ -627,7 +688,14 @@
     "notes": "Sweets + snacks chain.",
     "hours": "8:00 AM – 10:00 PM",
     "open": true,
-    "price": 2
+    "price": 2,
+    "dishes": [
+      "chai",
+      "coffee",
+      "cold coffee",
+      "sandwich",
+      "maggi"
+    ]
   },
   {
     "id": "s48",
@@ -638,7 +706,14 @@
     "notes": "Budget thali place, old city.",
     "hours": "11:00 AM – 10:00 PM",
     "open": true,
-    "price": 1
+    "price": 1,
+    "dishes": [
+      "thali",
+      "north indian",
+      "dal tadka",
+      "paneer",
+      "roti"
+    ]
   },
   {
     "id": "s49",
@@ -649,7 +724,14 @@
     "notes": "Roadside dhaba, Baran road side.",
     "hours": "12:00 PM – 11:00 PM",
     "open": true,
-    "price": 1
+    "price": 1,
+    "dishes": [
+      "thali",
+      "north indian",
+      "dal tadka",
+      "paneer",
+      "roti"
+    ]
   },
   {
     "id": "s50",
@@ -660,7 +742,14 @@
     "notes": "Café for group study breaks.",
     "hours": "10:00 AM – 11:00 PM",
     "open": true,
-    "price": 2
+    "price": 2,
+    "dishes": [
+      "chai",
+      "coffee",
+      "cold coffee",
+      "sandwich",
+      "maggi"
+    ]
   },
   {
     "id": "s51",
@@ -671,7 +760,14 @@
     "notes": "Tea + snacks spot.",
     "hours": "8:00 AM – 10:00 PM",
     "open": true,
-    "price": 1
+    "price": 1,
+    "dishes": [
+      "chai",
+      "coffee",
+      "cold coffee",
+      "sandwich",
+      "maggi"
+    ]
   },
   {
     "id": "s52",
@@ -682,7 +778,12 @@
     "notes": "Ice cream and quick bites.",
     "hours": "10:00 AM – 11:00 PM",
     "open": true,
-    "price": 1
+    "price": 1,
+    "dishes": [
+      "north indian",
+      "thali",
+      "snacks"
+    ]
   },
   {
     "id": "s53",
@@ -1874,5 +1975,561 @@
     "price": 3,
     "rating": 4.3,
     "ratingCount": 520
+  },
+  {
+    "id": "s157",
+    "cat": "restaurant",
+    "name": "Burger King (City Mall)",
+    "lat": 25.1389,
+    "lng": 75.8435,
+    "notes": "Popular burger chain inside City Mall, Jhalawar Road.",
+    "dishes": [
+      "burger",
+      "whopper",
+      "fries",
+      "shakes",
+      "chicken burger"
+    ],
+    "hours": "11:00 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.2,
+    "ratingCount": 1100
+  },
+  {
+    "id": "s158",
+    "cat": "restaurant",
+    "name": "McDonald's (City Mall)",
+    "lat": 25.1391,
+    "lng": 75.8438,
+    "notes": "Classic McAloo Tikki, McSpicy & McFlurry in City Mall.",
+    "dishes": [
+      "burger",
+      "mcaloo tikki",
+      "fries",
+      "cold coffee",
+      "shakes"
+    ],
+    "hours": "10:30 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.3,
+    "ratingCount": 1450
+  },
+  {
+    "id": "s159",
+    "cat": "restaurant",
+    "name": "Burgonomics (Talwandi)",
+    "lat": 25.1456,
+    "lng": 75.8462,
+    "notes": "r/kota honorable mention for budget-friendly gourmet burgers & wraps.",
+    "dishes": [
+      "burger",
+      "cheese burger",
+      "fries",
+      "wraps",
+      "shakes"
+    ],
+    "hours": "11:30 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.4,
+    "ratingCount": 240
+  },
+  {
+    "id": "s160",
+    "cat": "restaurant",
+    "name": "KFC (City Mall)",
+    "lat": 25.1393,
+    "lng": 75.8432,
+    "notes": "Crispy fried chicken, zinger burgers & rice bowls.",
+    "dishes": [
+      "burger",
+      "zinger burger",
+      "fried chicken",
+      "chicken burger",
+      "fries"
+    ],
+    "hours": "11:00 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.2,
+    "ratingCount": 980
+  },
+  {
+    "id": "s161",
+    "cat": "restaurant",
+    "name": "Domino's Pizza (Talwandi)",
+    "lat": 25.1473,
+    "lng": 75.8478,
+    "notes": "Quick pizza delivery & dine-in in Talwandi.",
+    "dishes": [
+      "pizza",
+      "margherita",
+      "garlic bread",
+      "pasta",
+      "choco lava cake"
+    ],
+    "hours": "11:00 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.2,
+    "ratingCount": 890
+  },
+  {
+    "id": "s162",
+    "cat": "restaurant",
+    "name": "La Pino'z Pizza (Talwandi)",
+    "lat": 25.1464,
+    "lng": 75.8489,
+    "notes": "Known for giant slices, cheesy dips & loaded pizzas.",
+    "dishes": [
+      "pizza",
+      "cheese burst pizza",
+      "garlic bread",
+      "pasta"
+    ],
+    "hours": "11:00 AM – 11:30 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.3,
+    "ratingCount": 620
+  },
+  {
+    "id": "s163",
+    "cat": "restaurant",
+    "name": "Pizza Hut (Gumanpura)",
+    "lat": 25.1612,
+    "lng": 75.8528,
+    "notes": "Pan pizzas, stuffed crust & pasta in Gumanpura.",
+    "dishes": [
+      "pizza",
+      "pan pizza",
+      "garlic bread",
+      "pasta"
+    ],
+    "hours": "11:00 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.1,
+    "ratingCount": 540
+  },
+  {
+    "id": "s164",
+    "cat": "cafe",
+    "name": "Tapas Foods (Mahaveer Nagar II)",
+    "lat": 25.1415,
+    "lng": 75.8435,
+    "notes": "Student-friendly hangout for loaded pizzas, burgers & shakes.",
+    "dishes": [
+      "pizza",
+      "burger",
+      "pasta",
+      "shakes",
+      "sandwich"
+    ],
+    "hours": "11:00 AM – 10:30 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.3,
+    "ratingCount": 260
+  },
+  {
+    "id": "s165",
+    "cat": "streetfood",
+    "name": "Nepali Momos King (Talwandi)",
+    "lat": 25.1451,
+    "lng": 75.8455,
+    "notes": "Popular street stall for steamed, fried & kurkure momos.",
+    "dishes": [
+      "momos",
+      "kurkure momos",
+      "steamed momos",
+      "fried momos",
+      "noodles"
+    ],
+    "hours": "4:00 PM – 10:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.4,
+    "ratingCount": 310
+  },
+  {
+    "id": "s166",
+    "cat": "streetfood",
+    "name": "Exotic Momo Nation (Gumanpura)",
+    "lat": 25.1605,
+    "lng": 75.8519,
+    "notes": "Wide variety of tandoori, afghani & peri-peri momos.",
+    "dishes": [
+      "momos",
+      "tandoori momos",
+      "afghani momos",
+      "spring roll"
+    ],
+    "hours": "4:00 PM – 11:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.3,
+    "ratingCount": 220
+  },
+  {
+    "id": "s167",
+    "cat": "restaurant",
+    "name": "Yo! China (City Mall)",
+    "lat": 25.1387,
+    "lng": 75.8441,
+    "notes": "Sit-down Indo-Chinese restaurant for dimsum, ramen & hakka noodles.",
+    "dishes": [
+      "noodles",
+      "momos",
+      "ramen",
+      "fried rice",
+      "chilli paneer",
+      "manchurian"
+    ],
+    "hours": "12:00 PM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.2,
+    "ratingCount": 410
+  },
+  {
+    "id": "s168",
+    "cat": "restaurant",
+    "name": "Dum Safar Biryani (Talwandi)",
+    "lat": 25.1486,
+    "lng": 75.8471,
+    "notes": "Mid-range packaged Hyderabadi & Lucknowi dum biryani.",
+    "dishes": [
+      "biryani",
+      "dum biryani",
+      "chicken biryani",
+      "veg biryani",
+      "kebab"
+    ],
+    "hours": "11:00 AM – 11:30 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.2,
+    "ratingCount": 340
+  },
+  {
+    "id": "s169",
+    "cat": "restaurant",
+    "name": "The Biryani Life (Jawahar Nagar)",
+    "lat": 25.1528,
+    "lng": 75.8421,
+    "notes": "Popular cloud-kitchen biryani bowls with raita & salan.",
+    "dishes": [
+      "biryani",
+      "chicken biryani",
+      "paneer biryani",
+      "dum biryani"
+    ],
+    "hours": "11:00 AM – 11:30 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.2,
+    "ratingCount": 290
+  },
+  {
+    "id": "s170",
+    "cat": "restaurant",
+    "name": "Al-Baik & Biryani Point (Nayapura)",
+    "lat": 25.1822,
+    "lng": 75.8435,
+    "notes": "Pocket-friendly chicken biryani, roasted chicken & rolls.",
+    "dishes": [
+      "biryani",
+      "chicken biryani",
+      "roasted chicken",
+      "roll"
+    ],
+    "hours": "12:00 PM – 11:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.3,
+    "ratingCount": 210
+  },
+  {
+    "id": "s171",
+    "cat": "streetfood",
+    "name": "Suwalal Kachoriwala (Rampura)",
+    "lat": 25.1828,
+    "lng": 75.8385,
+    "notes": "Iconic Rampura spot praised on r/kota for crispy Dal Kachori.",
+    "dishes": [
+      "kachori",
+      "dal kachori",
+      "samosa",
+      "breakfast"
+    ],
+    "hours": "7:00 AM – 2:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.7,
+    "ratingCount": 820
+  },
+  {
+    "id": "s172",
+    "cat": "streetfood",
+    "name": "Ratan Kachori (Nayapura Circle)",
+    "lat": 25.1812,
+    "lng": 75.8415,
+    "notes": "Classic Nayapura Circle spot for hot Kota kachori & chutney.",
+    "dishes": [
+      "kachori",
+      "pyaaz kachori",
+      "samosa",
+      "jalebi",
+      "breakfast"
+    ],
+    "hours": "7:00 AM – 8:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.6,
+    "ratingCount": 690
+  },
+  {
+    "id": "s173",
+    "cat": "streetfood",
+    "name": "Jain Kachori (Talwandi)",
+    "lat": 25.1466,
+    "lng": 75.8449,
+    "notes": "Student favorite in Talwandi for morning kachori, samosa & poha.",
+    "dishes": [
+      "kachori",
+      "samosa",
+      "poha",
+      "breakfast",
+      "chai"
+    ],
+    "hours": "7:00 AM – 1:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.5,
+    "ratingCount": 430
+  },
+  {
+    "id": "s174",
+    "cat": "streetfood",
+    "name": "Jodhpur Namkeen (Gumanpura)",
+    "lat": 25.1615,
+    "lng": 75.8541,
+    "notes": "r/kota top pick for authentic heeng-flavored Pyaaz Kachori & mirchi bada.",
+    "dishes": [
+      "kachori",
+      "pyaaz kachori",
+      "mirchi bada",
+      "samosa",
+      "jalebi"
+    ],
+    "hours": "7:30 AM – 9:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.6,
+    "ratingCount": 950
+  },
+  {
+    "id": "s175",
+    "cat": "restaurant",
+    "name": "Sankalp (Jhalawar Road)",
+    "lat": 25.1498,
+    "lng": 75.8512,
+    "notes": "Famous for 4-foot paper dosa, Mysore masala dosa & filter coffee.",
+    "dishes": [
+      "dosa",
+      "masala dosa",
+      "paper dosa",
+      "idli",
+      "uttapam",
+      "south indian"
+    ],
+    "hours": "11:00 AM – 11:00 PM",
+    "open": true,
+    "price": 3,
+    "rating": 4.4,
+    "ratingCount": 720
+  },
+  {
+    "id": "s176",
+    "cat": "restaurant",
+    "name": "Udupiwala South Indian (Talwandi)",
+    "lat": 25.1455,
+    "lng": 75.8476,
+    "notes": "Quick, pocket-friendly dosa, medu vada & idli-sambhar.",
+    "dishes": [
+      "dosa",
+      "idli",
+      "vada",
+      "uttapam",
+      "south indian"
+    ],
+    "hours": "8:30 AM – 10:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.3,
+    "ratingCount": 280
+  },
+  {
+    "id": "s177",
+    "cat": "restaurant",
+    "name": "Maheshwari Bhojnalaya",
+    "lat": 25.1485,
+    "lng": 75.8445,
+    "notes": "r/kota favorite for clean, homely North Indian & Rajasthani thalis.",
+    "dishes": [
+      "thali",
+      "north indian",
+      "dal baati",
+      "paneer",
+      "roti"
+    ],
+    "hours": "11:00 AM – 10:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.4,
+    "ratingCount": 510
+  },
+  {
+    "id": "s178",
+    "cat": "restaurant",
+    "name": "Pathak's Family Restaurant",
+    "lat": 25.1572,
+    "lng": 75.8495,
+    "notes": "Highly rated family restaurant for North Indian curries & Rajasthani thalis.",
+    "dishes": [
+      "thali",
+      "north indian",
+      "dal makhani",
+      "paneer tikka",
+      "naan"
+    ],
+    "hours": "11:30 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.4,
+    "ratingCount": 460
+  },
+  {
+    "id": "s179",
+    "cat": "restaurant",
+    "name": "Guru Kripa Punjabi Dhaba",
+    "lat": 25.1638,
+    "lng": 75.8555,
+    "notes": "Hearty butter-laden dal tadka, tandoori roti & parathas.",
+    "dishes": [
+      "north indian",
+      "dal tadka",
+      "paratha",
+      "thali",
+      "paneer",
+      "naan"
+    ],
+    "hours": "11:00 AM – 11:30 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.3,
+    "ratingCount": 390
+  },
+  {
+    "id": "s180",
+    "cat": "restaurant",
+    "name": "Anand Shekhawati Dhaba",
+    "lat": 25.1912,
+    "lng": 75.8185,
+    "notes": "Rustic Rajasthani dhaba famous for ghee-drenched Dal Baati Churma.",
+    "dishes": [
+      "dal baati",
+      "dal baati churma",
+      "gatte ki sabzi",
+      "ker sangri",
+      "thali"
+    ],
+    "hours": "11:00 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.5,
+    "ratingCount": 330
+  },
+  {
+    "id": "s181",
+    "cat": "cafe",
+    "name": "NBC - Nothing Before Coffee (Talwandi)",
+    "lat": 25.1477,
+    "lng": 75.8466,
+    "notes": "Popular hangout for Shrappe, cold coffee, sandwiches & brownies.",
+    "dishes": [
+      "coffee",
+      "cold coffee",
+      "shakes",
+      "brownie",
+      "sandwich",
+      "burger"
+    ],
+    "hours": "9:00 AM – 11:30 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.5,
+    "ratingCount": 640
+  },
+  {
+    "id": "s182",
+    "cat": "cafe",
+    "name": "Cafe Coffee Day (Gumanpura)",
+    "lat": 25.1621,
+    "lng": 75.8531,
+    "notes": "Classic coffee house for espresso, frappe & study sessions.",
+    "dishes": [
+      "coffee",
+      "cold coffee",
+      "brownie",
+      "sandwich"
+    ],
+    "hours": "9:00 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.2,
+    "ratingCount": 480
+  },
+  {
+    "id": "s183",
+    "cat": "streetfood",
+    "name": "Prakash Kulfi Stall (Gumanpura)",
+    "lat": 25.1608,
+    "lng": 75.8525,
+    "notes": "Iconic Kota dessert stop for rich rabri-kulfi & falooda.",
+    "dishes": [
+      "kulfi",
+      "falooda",
+      "rabri",
+      "dessert",
+      "ice cream"
+    ],
+    "hours": "2:00 PM – 11:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.7,
+    "ratingCount": 710
+  },
+  {
+    "id": "s184",
+    "cat": "cafe",
+    "name": "Baskin Robbins (Talwandi)",
+    "lat": 25.1463,
+    "lng": 75.8482,
+    "notes": "Ice cream scoops, sundaes & thick shakes.",
+    "dishes": [
+      "ice cream",
+      "shakes",
+      "dessert",
+      "brownie"
+    ],
+    "hours": "11:00 AM – 11:30 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.4,
+    "ratingCount": 320
   }
 ]
