@@ -1,22 +1,27 @@
 # NaviKota
 
-> A map-guide to Kota, the coaching city. Coachings, hostels, food, CBT centres, medical & more — with live tracking and fares.
+> A map-guide to Kota, the coaching city. Coachings, hostels, genuine food spots, CBT centres, libraries & more — with dish-level search, live tracking, and fares.
 
-NaviKota is a small, self-contained map app built with [Leaflet](https://leafletjs.com) + TypeScript + [Vite](https://vitejs.dev). It starts with ~120 seeded places around Kota (21 CBT centres, Allen's campuses, hostels, food, medical & more) and lets you search, filter, review, edit, drag, and navigate between them — entirely client-side, no server.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-navikota.pages.dev-a388ee?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://navikota.pages.dev)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-NaviKotaWeb-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashyyhere/NaviKotaWeb)
+[![Report Bug](https://img.shields.io/badge/Report-Bug-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashyyhere/NaviKotaWeb/issues)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-6.0-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-ffdc58?style=for-the-badge)](LICENSE)
 
-**Live demo:** _https://navikota.pages.dev_ (when deployed)
+NaviKota is a fast, client-side map app built with [Leaflet](https://leafletjs.com) + TypeScript + [Vite](https://vitejs.dev), styled with a **Neobrutalism** theme. It starts with **147 seeded places** around Kota (21 CBT centres, Allen's campuses, hostels, libraries, and genuine Reddit/local-recommended food spots) and lets you search by dish, filter, edit, drag, and navigate between them — entirely client-side, no server.
 
 ---
 
 ## Features
 
-- **8 categories** — Coaching, Restaurant, Salon, Shop, CBT Centre, Medical, Hostel & Mess, Area/Landmark — each with a coloured pin
-- **⌘K command palette** — one search over names, categories, notes & price, plus quick commands (track, add, drag, filters, export…) with `↑↓`/`↵`/`tab` keyboard control
+- **11 categories** — Coaching, Restaurant, Cafe & Chai, Street Food, Salon, Shop, CBT Centre, Medical, Hostel & Mess, Library & Study, Area / Landmark — each with a coloured pin
+- **⌘K command palette & dish search** — search by place name, category, notes, price, **or specific dishes** (e.g. search `burger`, `momos`, `kachori`, `ramen`, `dosa`, `dal baati`), plus quick commands with `↑↓`/`↵`/`tab` keyboard control
+- **Neobrutalism UI** — bold `2px` borders, hard offset shadows, high-contrast light/dark modes, and dish tag pills on location cards
 - **Filters** — price range (Free → ₹₹₹₹) and open/closed status
 - **Live tracking** — shows your position + accuracy circle, auto-follows as you move
 - **Navigate** — straight-line distance, walking/auto ETA, and approximate **Auto / Rapido / Uber fares**, with an *Open in Google Maps* link
 - **Set as Home** — gold ★ pin used as the default origin when tracking is off
-- **Reviews** — local reviews stored per place + Google rating/listing link
 - **Open/Closed + hours + price range** per place, editable
 - **Images** — seeded from Wikimedia Commons, or paste any image URL per place
 - **Edit everything** — rename, recategorise, drag pins into place, add, delete
