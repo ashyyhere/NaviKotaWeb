@@ -3,11 +3,14 @@ import type { CatKey, Category } from "./types";
 export const CATS: Record<CatKey, Category> = {
   coaching: { label: "Coaching", color: "#c5a3e8", letter: "C" },
   restaurant: { label: "Restaurant", color: "#e6977f", letter: "R" },
+  cafe: { label: "Cafe & Chai", color: "#f4c06a", letter: "K" },
+  streetfood: { label: "Street Food", color: "#ff8a5b", letter: "F" },
   salon: { label: "Salon", color: "#93d4bd", letter: "H" },
   shop: { label: "Shop", color: "#8fb3e0", letter: "S" },
   testcentre: { label: "CBT Centre", color: "#d9a7cd", letter: "T" },
   medical: { label: "Medical", color: "#e07b8a", letter: "M" },
   stay: { label: "Hostel & Mess", color: "#aab0e8", letter: "B" },
+  library: { label: "Library & Study", color: "#7dd3fc", letter: "L" },
   area: { label: "Area / Landmark", color: "#8b93a1", letter: "A" }
 };
 

@@ -1,11 +1,14 @@
 export type CatKey =
   | "coaching"
   | "restaurant"
+  | "cafe"
+  | "streetfood"
   | "salon"
   | "shop"
   | "testcentre"
   | "medical"
   | "stay"
+  | "library"
   | "area";
 
 export interface Review {
@@ -22,6 +25,7 @@ export interface Place {
   lat: number;
   lng: number;
   notes?: string;
+  dishes?: string[];
   hours?: string;
   open?: boolean;
   price?: number;
