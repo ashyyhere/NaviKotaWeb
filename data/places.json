@@ -1757,5 +1757,122 @@
     "price": 1,
     "rating": 4.6,
     "ratingCount": 420
+  },
+  {
+    "id": "s151",
+    "cat": "restaurant",
+    "name": "Hasan Biryani (Landmark City)",
+    "lat": 25.1972,
+    "lng": 75.8145,
+    "notes": "r/kota hidden gem behind Vishalakshi Hostel in Landmark City for budget-friendly, flavorful chicken biryani.",
+    "dishes": [
+      "biryani",
+      "chicken biryani",
+      "fried chicken biryani",
+      "non veg"
+    ],
+    "hours": "12:00 PM – 11:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.5,
+    "ratingCount": 310
+  },
+  {
+    "id": "s152",
+    "cat": "restaurant",
+    "name": "Lazeez Biryani",
+    "lat": 25.1585,
+    "lng": 75.8522,
+    "notes": "Popular local Kota spot for reliable, pocket-friendly plates of chicken & mutton biryani.",
+    "dishes": [
+      "biryani",
+      "chicken biryani",
+      "mutton biryani",
+      "kebab"
+    ],
+    "hours": "11:30 AM – 11:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.3,
+    "ratingCount": 460
+  },
+  {
+    "id": "s153",
+    "cat": "streetfood",
+    "name": "Fahim Bhai Biryani Wale (Chawni Bazar)",
+    "lat": 25.1712,
+    "lng": 75.8498,
+    "notes": "Local favorite near Chawni Bazar for street-style biryani & chicken kebabs.",
+    "dishes": [
+      "biryani",
+      "chicken biryani",
+      "chicken kebab",
+      "seekh kebab"
+    ],
+    "hours": "12:00 PM – 10:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.4,
+    "ratingCount": 270
+  },
+  {
+    "id": "s154",
+    "cat": "restaurant",
+    "name": "Kebabs & Curries Company (KCC)",
+    "lat": 25.1489,
+    "lng": 75.8518,
+    "notes": "Clean, upscale sit-down restaurant in Rajeev Gandhi Nagar / Jhalawar Rd for dum biryani & kebabs.",
+    "dishes": [
+      "biryani",
+      "dum biryani",
+      "chicken tikka",
+      "kebabs",
+      "butter chicken"
+    ],
+    "hours": "12:00 PM – 11:30 PM",
+    "open": true,
+    "price": 3,
+    "rating": 4.5,
+    "ratingCount": 780
+  },
+  {
+    "id": "s155",
+    "cat": "restaurant",
+    "name": "Champaran Handi Meat House",
+    "lat": 25.1542,
+    "lng": 75.8465,
+    "notes": "Famous for slow-cooked handi meat and flavorful chicken biryani.",
+    "dishes": [
+      "biryani",
+      "chicken biryani",
+      "handi meat",
+      "champaran mutton",
+      "roti"
+    ],
+    "hours": "12:00 PM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.4,
+    "ratingCount": 390
+  },
+  {
+    "id": "s156",
+    "cat": "restaurant",
+    "name": "Behrouz Biryani (Talwandi)",
+    "lat": 25.1469,
+    "lng": 75.8491,
+    "notes": "Popular royal dum biryani kitchen (Hyderabadi & Lucknowi styles) in Talwandi.",
+    "dishes": [
+      "biryani",
+      "hyderabadi biryani",
+      "lucknowi biryani",
+      "paneer biryani",
+      "gulab jamun"
+    ],
+    "hours": "11:00 AM – 11:30 PM",
+    "open": true,
+    "price": 3,
+    "rating": 4.3,
+    "ratingCount": 520
   }
 ]
