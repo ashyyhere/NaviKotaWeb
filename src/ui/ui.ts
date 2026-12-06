@@ -254,13 +254,6 @@ function reviewsHTML(p: Place): string {
   } else {
     h += `<div class="rev-empty">No local reviews yet.</div>`;
   }
-  h += `<div class="p-two">
-    <div><label class="f">Your name</label><input type="text" id="rv-name" placeholder="Anonymous"></div>
-    <div><label class="f">Rating</label><select id="rv-stars"><option value="5">5 ★</option><option value="4">4 ★</option><option value="3">3 ★</option><option value="2">2 ★</option><option value="1">1 ★</option></select></div>
-  </div>
-  <label class="f">Review</label>
-  <input type="text" id="rv-text" placeholder="How was it?">
-  <div class="p-actions"><button data-act="review" data-id="${p.id}">Post review</button></div>`;
   return h;
 }
 
