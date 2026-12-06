@@ -545,6 +545,8 @@ function matches(p: Place, q: string): boolean {
     " " +
     (CATS[p.cat]?.label || "") +
     " " +
+    (p.dishes || []).join(" ") +
+    " " +
     (p.notes || "") +
     " " +
     (PRICE_LBL[p.price ?? 0] || "")
@@ -560,7 +562,9 @@ function mark(text: string, q: string): string {
 }
 
 function placeRow(p: Place, q: string): string {
-  const sub = `${CATS[p.cat]?.label || ""} · ${PRICE_LBL[p.price ?? 0] || "Free"}`;
+  const dishMatch = q && p.dishes?.find(d => d.toLowerCase().includes(q));
+  const dishHint = dishMatch ? ` · 🍽 ${dishMatch}` : p.dishes?.length ? ` · ${p.dishes.slice(0, 2).join(", ")}` : "";
+  const sub = `${CATS[p.cat]?.label || ""} · ${PRICE_LBL[p.price ?? 0] || "Free"}${dishHint}`;
   const meta = p.open ? '<span class="row-meta open">open</span>' : '<span class="row-meta shut">closed</span>';
   return `<div class="row" data-id="${p.id}" role="option">
     <span class="row-title">${mark(escapeHtml(p.name), q)}</span>
@@ -592,8 +596,8 @@ function renderPalette(): void {
   }
   if (!places.length && !cmds.length) {
     html += `<div class="empty"><b>No matches.</b><br>Try one of these:<br>
-      <code data-q="allen">allen</code><code data-q="kachori">kachori</code>
-      <code data-q="cbt">cbt</code><code data-q="hostel">hostel</code></div>`;
+      <code data-q="burger">burger</code><code data-q="momos">momos</code>
+      <code data-q="kachori">kachori</code><code data-q="ramen">ramen</code></div>`;
   }
   res.innerHTML = html;
   palRows = Array.from(res.querySelectorAll(".row"));
