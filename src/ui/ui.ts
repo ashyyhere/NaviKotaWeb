@@ -163,12 +163,20 @@ function panelHTML(p: Place): string {
   const imgSrc = p.img || "";
   const status = p.open ? '<span class="open-now">Open now</span>' : '<span class="closed-now">Closed</span>';
 
+  const dishesHTML = p.dishes?.length
+    ? `<div class="p-sec">Popular Dishes</div><div class="dish-list">${p.dishes
+        .map(d => `<span class="dish-pill">${escapeHtml(d)}</span>`)
+        .join("")}</div>`
+    : "";
+  const notesHTML = p.notes ? `<div class="p-notes">${escapeHtml(p.notes)}</div>` : "";
+
   return `
   <div class="p-grip"></div>
   <div class="p-head">
     <div style="flex:1;min-width:0">
+      <div class="p-cat-pill" style="background:${catInfo.color}">${catInfo.letter} · ${catInfo.label}</div>
       <h2>${escapeHtml(p.name)} ${isHome ? '<span style="color:#ffb454">★</span>' : ""}</h2>
-      <div class="kind">${catInfo.label} · ${p.lat.toFixed(4)}, ${p.lng.toFixed(4)}</div>
+      <div class="kind">${p.lat.toFixed(4)}, ${p.lng.toFixed(4)}</div>
     </div>
     <button class="p-close" data-act="close" aria-label="Close">×</button>
   </div>
@@ -187,6 +195,8 @@ function panelHTML(p: Place): string {
       ${p.hours ? `<span class="badge">${escapeHtml(p.hours)}</span>` : ""}
     </div>
     ${p.rating ? `<div class="google-rate">Google ${stars(p.rating)} ${p.rating.toFixed(1)} (${p.ratingCount ?? 0})</div>` : ""}
+    ${notesHTML}
+    ${dishesHTML}
     <div class="p-sec">Location</div>
     <div class="loc">
       <div class="loc-addr" id="loc-addr">Looking up address…</div>
