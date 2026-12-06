@@ -1496,5 +1496,266 @@
     "price": 1,
     "rating": 4.5,
     "ratingCount": 150
+  },
+  {
+    "id": "s138",
+    "cat": "restaurant",
+    "name": "Shankar Madrasi Dosa",
+    "lat": 25.1468,
+    "lng": 75.8442,
+    "notes": "Local favorite in Talwandi for crispy masala dosa, idli & rich sambhar.",
+    "dishes": [
+      "dosa",
+      "masala dosa",
+      "idli",
+      "vada",
+      "sambhar",
+      "south indian"
+    ],
+    "hours": "8:00 AM – 10:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.5,
+    "ratingCount": 620
+  },
+  {
+    "id": "s139",
+    "cat": "restaurant",
+    "name": "New Madras Hotel",
+    "lat": 25.1695,
+    "lng": 75.8512,
+    "notes": "Legendary Chawani spot for old-school South Indian rava masala dosa & uttapam.",
+    "dishes": [
+      "dosa",
+      "rava dosa",
+      "uttapam",
+      "filter coffee",
+      "south indian"
+    ],
+    "hours": "8:00 AM – 10:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.4,
+    "ratingCount": 510
+  },
+  {
+    "id": "s140",
+    "cat": "restaurant",
+    "name": "Tamil Bhawan",
+    "lat": 25.1385,
+    "lng": 75.8295,
+    "notes": "Popular family-friendly South Indian restaurant in Shrinath Puram.",
+    "dishes": [
+      "dosa",
+      "ghee roast dosa",
+      "idli",
+      "uthappam",
+      "south indian"
+    ],
+    "hours": "8:30 AM – 10:30 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.5,
+    "ratingCount": 380
+  },
+  {
+    "id": "s141",
+    "cat": "restaurant",
+    "name": "Olio - The Wood Fired Pizzeria",
+    "lat": 25.1342,
+    "lng": 75.8331,
+    "notes": "Top-rated RK Puram pizzeria for thin-crust wood-fired pizzas & pasta.",
+    "dishes": [
+      "pizza",
+      "wood fired pizza",
+      "margherita",
+      "pasta",
+      "garlic bread"
+    ],
+    "hours": "11:00 AM – 11:30 PM",
+    "open": true,
+    "price": 3,
+    "rating": 4.5,
+    "ratingCount": 440
+  },
+  {
+    "id": "s142",
+    "cat": "cafe",
+    "name": "The House Cafe (Indra Vihar)",
+    "lat": 25.1425,
+    "lng": 75.8384,
+    "notes": "Cozy student hangout in Indra Vihar for loaded pizzas, sizzlers & shakes.",
+    "dishes": [
+      "pizza",
+      "sizzler",
+      "pasta",
+      "shakes",
+      "cold coffee",
+      "burger"
+    ],
+    "hours": "11:00 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.4,
+    "ratingCount": 350
+  },
+  {
+    "id": "s143",
+    "cat": "restaurant",
+    "name": "Bati Junction",
+    "lat": 25.1512,
+    "lng": 75.8475,
+    "notes": "Dedicated Rajasthani spot for golden baked baati, dal panchwati & garlic chutney.",
+    "dishes": [
+      "dal baati",
+      "dal baati churma",
+      "rajasthani thali",
+      "gatte ki sabzi"
+    ],
+    "hours": "11:30 AM – 10:30 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.4,
+    "ratingCount": 290
+  },
+  {
+    "id": "s144",
+    "cat": "restaurant",
+    "name": "Nagar Dhaba (Keshavpura)",
+    "lat": 25.1558,
+    "lng": 75.8405,
+    "notes": "Homely Rajasthani meals, dal baati churma & wholesome thalis in Keshavpura.",
+    "dishes": [
+      "dal baati",
+      "thali",
+      "dal tadka",
+      "roti",
+      "rajasthani"
+    ],
+    "hours": "11:00 AM – 11:00 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.3,
+    "ratingCount": 410
+  },
+  {
+    "id": "s145",
+    "cat": "streetfood",
+    "name": "Sardar Ji Ke Chole Bhature",
+    "lat": 25.1408,
+    "lng": 75.8452,
+    "notes": "Famous in Mahaveer Nagar for fluffy bhature & spicy Punjabi chole.",
+    "dishes": [
+      "chole bhature",
+      "lassi",
+      "kulche",
+      "punjabi"
+    ],
+    "hours": "8:30 AM – 4:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.5,
+    "ratingCount": 530
+  },
+  {
+    "id": "s146",
+    "cat": "streetfood",
+    "name": "Delhi Ke Chole Bhature (Talwandi)",
+    "lat": 25.1479,
+    "lng": 75.8485,
+    "notes": "Popular Talwandi stall serving Delhi street-style chole bhature.",
+    "dishes": [
+      "chole bhature",
+      "chole",
+      "bhature",
+      "breakfast"
+    ],
+    "hours": "8:30 AM – 3:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.4,
+    "ratingCount": 310
+  },
+  {
+    "id": "s147",
+    "cat": "cafe",
+    "name": "Gossip Artisan Bakery & Cafe",
+    "lat": 25.1525,
+    "lng": 75.8505,
+    "notes": "Premier artisan bakery in Kota for cheesecakes, brownies & specialty coffee.",
+    "dishes": [
+      "cheesecake",
+      "brownie",
+      "cake",
+      "coffee",
+      "pastry",
+      "croissant"
+    ],
+    "hours": "10:00 AM – 11:00 PM",
+    "open": true,
+    "price": 3,
+    "rating": 4.6,
+    "ratingCount": 470
+  },
+  {
+    "id": "s148",
+    "cat": "shop",
+    "name": "Pooja Bakery (Talwandi Circle)",
+    "lat": 25.1474,
+    "lng": 75.8458,
+    "notes": "Household name in Kota for fresh-cream cakes, patties & bakery snacks.",
+    "dishes": [
+      "cake",
+      "pastry",
+      "patties",
+      "cookies",
+      "bakery"
+    ],
+    "hours": "9:00 AM – 10:30 PM",
+    "open": true,
+    "price": 2,
+    "rating": 4.4,
+    "ratingCount": 680
+  },
+  {
+    "id": "s149",
+    "cat": "streetfood",
+    "name": "Jai Jinendra Sweets & Namkeen",
+    "lat": 25.1462,
+    "lng": 75.8469,
+    "notes": "Talwandi favorite for Bengali mithai, kachori, samosa & moong dal halwa.",
+    "dishes": [
+      "sweets",
+      "mithai",
+      "jalebi",
+      "kachori",
+      "samosa",
+      "moong dal halwa"
+    ],
+    "hours": "7:30 AM – 10:00 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.5,
+    "ratingCount": 540
+  },
+  {
+    "id": "s150",
+    "cat": "streetfood",
+    "name": "Shambhu Mishtaan Bhandar (Rampura)",
+    "lat": 25.1815,
+    "lng": 75.8398,
+    "notes": "Legendary Rampura sweet shop famous for early-morning doodh jalebi.",
+    "dishes": [
+      "jalebi",
+      "doodh jalebi",
+      "sweets",
+      "kachori",
+      "breakfast"
+    ],
+    "hours": "6:30 AM – 9:30 PM",
+    "open": true,
+    "price": 1,
+    "rating": 4.6,
+    "ratingCount": 420
   }
 ]
