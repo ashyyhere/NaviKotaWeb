@@ -31,13 +31,11 @@ export const SEED_IMGS: Record<string, string> = {
   s39: cm("Kota Kachori.jpg"),
   s40: cm("Kota Kachori.jpg"),
   s41: cm("Kota Kachori.jpg"),
-  s48: cm("North indian thali at a restaurant.jpg"),
   s1: cm("Kota City of Rajasthan View.jpg"),
   s13: cm("Kota City of Rajasthan View.jpg")
 };
 
 export const IMG_DEFAULT: Partial<Record<CatKey, string>> = {
-  restaurant: cm("North indian thali at a restaurant.jpg"),
   cafe: cm("Masala Chai.JPG"),
   streetfood: cm("Kota Kachori.jpg"),
   area: cm("Kota City of Rajasthan View.jpg")
