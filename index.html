@@ -17,6 +17,7 @@
 </script>
 </head>
 <body>
+  <div id="vector" aria-hidden="true"></div>
   <div id="map" aria-label="Kota map"></div>
 
   <header id="bar">
@@ -53,6 +54,12 @@
     </footer>
   </div>
 
+  <div id="map-options">
+    <select id="base-style" aria-label="Map style">
+      <option value="liberty">Street</option><option value="dark">Dark</option><option value="hybrid">Hybrid</option>
+    </select>
+    <button id="follow" aria-pressed="false" title="Locate me and follow">◎ Locate me</button>
+  </div>
   <div id="tools">
     <button data-act="track"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><circle cx="10" cy="10" r="2"/><path d="M10 0v4m0 12v4M0 10h4m12 0h4"/></svg><span>Track</span></button>
     <button data-act="add">＋ Add pin</button>
