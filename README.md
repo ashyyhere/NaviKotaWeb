@@ -20,3 +20,22 @@
 ---
 
 made by **ashyy** with <3
+
+## Kota food data
+
+Use Node 22.18+ from the repository root. Normal Vite builds use the checked-in data and make no harvesting requests.
+
+- `npm run harvest` scans the city and enriches the directory. Allow several minutes or longer for Commons requests.
+- `npm run harvest -- --skip-photos` saves the mapped directory without waiting for Commons.
+- `npm run harvest -- --photos-only` resumes optional photo enrichment without repeating Overpass. Each successful photo match is saved immediately.
+- `npm run harvest -- --offline` merges the sector listings and generates starter menus without network access.
+- `npm run harvest -- --refresh` ignores the seven-day response cache in `.kota-cache/`. Retry interrupted runs without this flag.
+- `npm run test:harvest` exercises the grid, subdivision, matching and menu logic. Run `npm run build` after harvesting to regenerate the TypeScript data and single HTML file.
+
+The 5 × 4 grid covers 25.0800–25.2700 N and 75.7700–75.9300 E, with overlap. Requests are sequential. Failed requests back off and honor Retry-After. Incomplete or timed-out zones subdivide. Unresolved failures stop publication and preserve the previous JSON. This is an additive directory. Removed OSM listings need manual review.
+
+Edit data/sectors.json for new listings with stable IDs. Existing data/places.json entries take priority on reruns. Sector coordinates are area references, often shared by several shops. Check the listing link before travelling. At high zoom, tap a shared count to choose a pin. OSM matches use a 45 m radius and name similarity. Merges keep curated details and take mapped coordinates and hours. OSM metadata stays in tags. Map data © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
+
+Starter prices are estimates, not quotes. Verified indicates a checked menu snapshot. Community tags may describe the category and do not imply a vote. Nearby Commons images require a title match. Wikimedia illustrations are representative. Check the linked file page for license and attribution before reusing photographs.
+
+In Food, choose **Scan entire area** to search the visible Kota bounds. **Auto-scan on pan** repeats this on map movement. Save individual results or all current matches, including updates to existing pins. Export JSON to back up local edits.
