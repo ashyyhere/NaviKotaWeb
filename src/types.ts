@@ -18,6 +18,15 @@ export interface Review {
   d: string;
 }
 
+export interface MessPricing {
+  monthly?: number;
+  perDiet?: number;
+  meals?: string[];
+  tiffin?: boolean;
+  sundaySpecial?: string;
+  diet?: "Pure Veg" | "Veg" | "Non-Veg";
+}
+
 export interface Place {
   id: string;
   cat: CatKey;
@@ -25,6 +34,9 @@ export interface Place {
   lat: number;
   lng: number;
   notes?: string;
+  famousDishes?: string[];
+  dishSuggested?: boolean;
+  messPricing?: MessPricing;
   dishes?: string[];
   hours?: string;
   open?: boolean;
