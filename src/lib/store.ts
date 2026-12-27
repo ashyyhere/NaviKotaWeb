@@ -1,3 +1,4 @@
+import { enrich } from "./harvest";
 import type { LatLng, Place } from "../types";
 import { IMG_DEFAULT, SEED_IMGS, dishImage } from "../categories";
 import { SEEDS } from "../data/places";
@@ -42,6 +43,16 @@ export function normalize(p: Place): Place {
     else delete p[key];
   }
   if (seed?.cat === p.cat) {
+    p.menuStatus ??= p.menu && JSON.stringify(p.menu)!==JSON.stringify(seed.menu) ? "Local edit" : seed.menuStatus;
+    if(seed.osmId && !p.osmId){
+      p.hours ||= seed.hours;
+      p.tags ??= seed.tags;
+    }
+    p.sourceUrl ??= seed.sourceUrl;
+    p.illustration ??= seed.illustration;
+    p.photoCredit ??= seed.photoCredit;
+    p.tags ??= seed.tags;
+    p.osmId ??= seed.osmId;
     p.menu ??= seed.menu;
     p.images ??= seed.images;
     p.communityTag ??= seed.communityTag;
@@ -74,7 +85,7 @@ export function normalize(p: Place): Place {
   p.rating = typeof p.rating === "number" ? p.rating : null;
   p.ratingCount = p.ratingCount || 0;
   p.reviews = Array.isArray(p.reviews) ? p.reviews : [];
-  return p;
+  return enrich(p);
 }
 
 export function newPlaceId(): string {
