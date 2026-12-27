@@ -1,15 +1,20 @@
 import { state } from "../lib/store";
-import { getMap, setUserMarker, removeUserMarker } from "../map/map";
+import { follow, getMap, setUserMarker, removeUserMarker } from "../map/map";
 
 let watchId: number | null = null;
 
-const posListeners: Array<(pos: { lat: number; lng: number }) => void> = [];
-
-export function registerPositionListener(fn: (pos: { lat: number; lng: number }) => void): void {
-  posListeners.push(fn);
+export function initFollow(): void {
+  document.getElementById("follow")!.onclick = () => {
+    if (!state.tracking) return startTracking();
+    follow(!state.following);
+    if (state.following && state.userPos) {
+      getMap().flyTo(state.userPos, Math.max(getMap().getZoom(),16), {duration:.55});
+    }
+  };
 }
 
 export function startTracking(): void {
+  if (state.tracking) return;
   if (!navigator.geolocation) {
     alert("Geolocation is not supported in this browser.");
     return;
@@ -25,7 +30,7 @@ export function startTracking(): void {
   );
   state.tracking = true;
   document.querySelector("#tools span")!.textContent = "Stop";
-  state.following = true;
+  follow(true);
 }
 
 export function stopTracking(): void {
@@ -33,7 +38,7 @@ export function stopTracking(): void {
   watchId = null;
   state.tracking = false;
   document.querySelector("#tools span")!.textContent = "Track";
-  state.following = false;
+  follow(false);
   state.userPos = null;
   removeUserMarker();
   document.dispatchEvent(new Event("trackingchange"));
@@ -42,7 +47,12 @@ export function stopTracking(): void {
 function onPos(pos: GeolocationPosition): void {
   state.userPos = { lat: pos.coords.latitude, lng: pos.coords.longitude, acc: pos.coords.accuracy };
   document.dispatchEvent(new Event("trackingchange"));
-  setUserMarker(state.userPos.lat, state.userPos.lng, state.userPos.acc);
-  posListeners.forEach(fn => fn({ lat: state.userPos!.lat, lng: state.userPos!.lng }));
-  if (state.following) getMap().setView([state.userPos.lat, state.userPos.lng], Math.max(getMap().getZoom(), 15));
+  setUserMarker(state.userPos.lat, state.userPos.lng, state.userPos.acc, pos.coords.heading);
+
+  if (state.following) {
+    const map = getMap();
+    if (map.getZoom() < 15 || !map.getBounds().contains(state.userPos))
+      map.flyTo(state.userPos, Math.max(15,map.getZoom()), {duration:.55});
+    else map.panTo(state.userPos, {animate:true, duration:.35});
+  }
 }
