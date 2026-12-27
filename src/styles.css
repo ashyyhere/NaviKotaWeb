@@ -236,3 +236,9 @@ dialog::backdrop,#palette { background:#0007 }
 .stack-list { display:grid; gap:10px; max-height:32dvh; overflow:auto; padding:6px }
 #menu-editor summary { background:var(--yellow); color:black; border:var(--edge); padding:8px; border-radius:8px }
 @media(max-height:700px) { #panel:has(.food-filter) {overflow:auto} #food-list {overflow:visible} }
+
+.photo-sources { font-size:13px; margin:6px 0 12px }
+.photo-sources button { background:var(--blue); color:black; margin-right:10px }
+.photo-sources div:not(:empty) { display:grid; gap:10px; margin-top:12px }
+.photo-sources img { display:block; border:var(--edge); border-radius:8px; width:100%; max-height:210px; object-fit:contain; margin-bottom:4px }
+
