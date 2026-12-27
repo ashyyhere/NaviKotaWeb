@@ -5,6 +5,8 @@
   "type": "module",
   "description": "A map-guide to Kota — the coaching city. Coachings, hostels, food, CBT centres & more, with live tracking and fares.",
   "scripts": {
+    "test:harvest": "node --test scripts/harvest.test.ts",
+    "harvest": "node scripts/fetch-all-kota-places.ts",
     "data": "node scripts/build-data.mjs",
     "dev": "npm run data && vite",
     "build": "npm run data && vite build",
