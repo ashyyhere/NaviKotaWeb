@@ -548,7 +548,30 @@
     ],
     "famousDishes": [
       "Pyaaz Kachori"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Pyaaz Kachori",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Kachori",
+            "isVeg": true
+          },
+          {
+            "name": "Samosa"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s40",
@@ -573,7 +596,44 @@
     ],
     "famousDishes": [
       "Pyaaz Kachori"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Pyaaz Kachori",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Kachori",
+            "isVeg": true
+          },
+          {
+            "name": "Samosa"
+          },
+          {
+            "name": "Thali"
+          },
+          {
+            "name": "Dal Tadka"
+          },
+          {
+            "name": "Paneer",
+            "isVeg": true
+          },
+          {
+            "name": "Roti"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s41",
@@ -593,7 +653,30 @@
     ],
     "famousDishes": [
       "Kachori"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Kachori",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Pyaaz Kachori",
+            "isVeg": true
+          },
+          {
+            "name": "Samosa"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s42",
@@ -618,7 +701,59 @@
     ],
     "famousDishes": [
       "Masala Dosa"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Masala Dosa",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Dosa",
+            "isVeg": true
+          },
+          {
+            "name": "Idli",
+            "isVeg": true
+          },
+          {
+            "name": "Sambhar"
+          },
+          {
+            "name": "Sandwich"
+          },
+          {
+            "name": "Maggi"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Chai",
+            "isVeg": true
+          },
+          {
+            "name": "Coffee",
+            "isVeg": true
+          },
+          {
+            "name": "Cold Coffee",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s43",
@@ -631,18 +766,35 @@
     "open": true,
     "price": 3,
     "dishes": [
+      "pan pizza",
       "pizza",
       "pasta",
-      "garlic bread",
-      "chai",
-      "coffee",
-      "cold coffee",
-      "sandwich",
-      "maggi"
+      "garlic bread"
     ],
     "famousDishes": [
       "Pan Pizza"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Pan Pizza",
+            "isFamous": true
+          },
+          {
+            "name": "Pizza"
+          },
+          {
+            "name": "Pasta"
+          },
+          {
+            "name": "Garlic Bread"
+          }
+        ]
+      }
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s44",
@@ -661,7 +813,28 @@
     ],
     "famousDishes": [
       "Garlic Bread"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Garlic Bread",
+            "isFamous": true
+          },
+          {
+            "name": "Pizza"
+          },
+          {
+            "name": "Pasta"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s45",
@@ -674,13 +847,23 @@
     "open": true,
     "price": 2,
     "dishes": [
-      "north indian",
-      "thali",
-      "snacks"
+      "mcaloo tikki"
     ],
     "famousDishes": [
       "McAloo Tikki"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "McAloo Tikki",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s46",
@@ -693,15 +876,24 @@
     "open": true,
     "price": 3,
     "dishes": [
-      "chai",
-      "coffee",
-      "cold coffee",
-      "sandwich",
-      "maggi"
+      "fried chicken"
     ],
     "famousDishes": [
       "Fried Chicken"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Fried Chicken",
+            "isFamous": true,
+            "isVeg": false
+          }
+        ]
+      }
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s47",
@@ -714,15 +906,23 @@
     "open": true,
     "price": 2,
     "dishes": [
-      "chai",
-      "coffee",
-      "cold coffee",
-      "sandwich",
-      "maggi"
+      "chaat"
     ],
     "famousDishes": [
       "Chaat"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Chaat",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s48",
@@ -743,7 +943,35 @@
     ],
     "famousDishes": [
       "Veg Thali"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "isFamous": true
+          },
+          {
+            "name": "Thali"
+          },
+          {
+            "name": "Dal Tadka"
+          },
+          {
+            "name": "Paneer",
+            "isVeg": true
+          },
+          {
+            "name": "Roti"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s49",
@@ -764,7 +992,32 @@
     ],
     "famousDishes": [
       "Dal Tadka"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "isFamous": true
+          },
+          {
+            "name": "Thali"
+          },
+          {
+            "name": "Paneer",
+            "isVeg": true
+          },
+          {
+            "name": "Roti"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s50",
@@ -785,7 +1038,44 @@
     ],
     "famousDishes": [
       "Cold Coffee"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Chai",
+            "isVeg": true
+          },
+          {
+            "name": "Coffee",
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Sandwich"
+          },
+          {
+            "name": "Maggi"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s51",
@@ -806,7 +1096,48 @@
     ],
     "famousDishes": [
       "Masala Chai"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Chai",
+            "isVeg": true
+          },
+          {
+            "name": "Coffee",
+            "isVeg": true
+          },
+          {
+            "name": "Cold Coffee",
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Sandwich"
+          },
+          {
+            "name": "Maggi"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s52",
@@ -819,13 +1150,23 @@
     "open": true,
     "price": 1,
     "dishes": [
-      "north indian",
-      "thali",
-      "snacks"
+      "ice cream"
     ],
     "famousDishes": [
       "Ice Cream"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Ice Cream",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s53",
@@ -1439,7 +1780,39 @@
     "ratingCount": 340,
     "famousDishes": [
       "Cheese Burger"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Cheese Burger",
+            "isFamous": true
+          },
+          {
+            "name": "Burger"
+          },
+          {
+            "name": "Fries"
+          },
+          {
+            "name": "Loaded Fries"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Shakes"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
+    ],
+    "communityTag": "r/kota mention"
   },
   {
     "id": "s124",
@@ -1462,7 +1835,42 @@
     "ratingCount": 280,
     "famousDishes": [
       "Smash Burger"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Smash Burger",
+            "isFamous": true
+          },
+          {
+            "name": "Burger"
+          },
+          {
+            "name": "Chicken Burger",
+            "isVeg": false
+          },
+          {
+            "name": "Peri Peri Fries"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
+    ],
+    "communityTag": "r/kota mention"
   },
   {
     "id": "s125",
@@ -1485,7 +1893,39 @@
     "ratingCount": 520,
     "famousDishes": [
       "Aloo Tikki Burger"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Aloo Tikki Burger",
+            "isFamous": true
+          },
+          {
+            "name": "Burger"
+          },
+          {
+            "name": "Cheese Burger"
+          },
+          {
+            "name": "Fries"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Shakes"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s126",
@@ -1509,7 +1949,40 @@
     "ratingCount": 310,
     "famousDishes": [
       "Ramen"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Ramen",
+            "isFamous": true
+          },
+          {
+            "name": "Noodles"
+          },
+          {
+            "name": "Asian Bowl"
+          },
+          {
+            "name": "Momos"
+          },
+          {
+            "name": "Fried Rice"
+          },
+          {
+            "name": "Chilli Paneer",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hakka_Noodles.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_cream.jpg?width=900"
+    ],
+    "communityTag": "r/kota mention"
   },
   {
     "id": "s127",
@@ -1532,7 +2005,41 @@
     "ratingCount": 410,
     "famousDishes": [
       "Tandoori Momos"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Tandoori Momos",
+            "isFamous": true
+          },
+          {
+            "name": "Momos"
+          },
+          {
+            "name": "Kurkure Momos"
+          },
+          {
+            "name": "Spring Roll"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Steamed Momos"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kathi_roll.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s128",
@@ -1554,7 +2061,32 @@
     "ratingCount": 230,
     "famousDishes": [
       "Veg Momos"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Veg Momos",
+            "isFamous": true
+          },
+          {
+            "name": "Momos"
+          },
+          {
+            "name": "Paneer Momos",
+            "isVeg": true
+          },
+          {
+            "name": "Chutney"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s129",
@@ -1578,7 +2110,48 @@
     "famousDishes": [
       "Poha",
       "Jalebi"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Poha",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Kachori",
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Jalebi",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Chai",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s130",
@@ -1586,7 +2159,7 @@
     "name": "Krishna ke Sandwiches & Paties",
     "lat": 25.1459,
     "lng": 75.8481,
-    "notes": "Legendary Talwandi joint since 2004 for buttery grilled sandwiches & veg patties.",
+    "notes": "Talwandi · Krishna Sandwich. Approximate pin. Legendary Talwandi joint since 2004 for buttery grilled sandwiches & veg patties.",
     "dishes": [
       "sandwich",
       "grilled sandwich",
@@ -1601,7 +2174,35 @@
     "ratingCount": 380,
     "famousDishes": [
       "Grilled Sandwich"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Grilled Sandwich",
+            "isFamous": true
+          },
+          {
+            "name": "Sandwich"
+          },
+          {
+            "name": "Paties"
+          },
+          {
+            "name": "Cheese Sandwich"
+          },
+          {
+            "name": "Burger"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s131",
@@ -1624,7 +2225,35 @@
     "ratingCount": 290,
     "famousDishes": [
       "Pani Puri"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Pani Puri",
+            "isFamous": true
+          },
+          {
+            "name": "Golgappa"
+          },
+          {
+            "name": "Chaat"
+          },
+          {
+            "name": "Dahi Puri"
+          },
+          {
+            "name": "Papdi Chaat",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dahi_puri.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s132",
@@ -1649,7 +2278,51 @@
     "ratingCount": 420,
     "famousDishes": [
       "Kulhad Chai"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Kulhad Chai",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Chai",
+            "isVeg": true
+          },
+          {
+            "name": "Coffee",
+            "isVeg": true
+          },
+          {
+            "name": "Cold Coffee",
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Maggi"
+          },
+          {
+            "name": "Sandwich"
+          },
+          {
+            "name": "Burger"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
+    ],
+    "communityTag": "Café break"
   },
   {
     "id": "s133",
@@ -1673,7 +2346,46 @@
     "ratingCount": 210,
     "famousDishes": [
       "Bun Maska"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Bun Maska",
+            "isFamous": true
+          },
+          {
+            "name": "Pasta"
+          },
+          {
+            "name": "Sandwich"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Chai",
+            "isVeg": true
+          },
+          {
+            "name": "Shakes"
+          },
+          {
+            "name": "Coffee",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
+    ],
+    "communityTag": "Café break"
   },
   {
     "id": "s134",
@@ -1697,7 +2409,36 @@
     "ratingCount": 890,
     "famousDishes": [
       "Butter Chicken"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Butter Chicken",
+            "isFamous": true,
+            "isVeg": false
+          },
+          {
+            "name": "Biryani"
+          },
+          {
+            "name": "Naan"
+          },
+          {
+            "name": "Dal Makhani"
+          },
+          {
+            "name": "Thali"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s135",
@@ -1721,7 +2462,35 @@
     "ratingCount": 640,
     "famousDishes": [
       "Paneer Tikka"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Paneer Tikka",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Dal Tadka"
+          },
+          {
+            "name": "Thali"
+          },
+          {
+            "name": "Naan"
+          },
+          {
+            "name": "Paratha"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "r/kota mention"
   },
   {
     "id": "s136",
@@ -1744,7 +2513,34 @@
     "ratingCount": 310,
     "famousDishes": [
       "Chole Bhature"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Chole Bhature",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Thali"
+          },
+          {
+            "name": "Paratha"
+          },
+          {
+            "name": "Paneer",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s137",
@@ -1781,7 +2577,38 @@
     "ratingCount": 620,
     "famousDishes": [
       "Masala Dosa"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Masala Dosa",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Dosa",
+            "isVeg": true
+          },
+          {
+            "name": "Idli",
+            "isVeg": true
+          },
+          {
+            "name": "Vada"
+          },
+          {
+            "name": "Sambhar"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s139",
@@ -1804,15 +2631,48 @@
     "ratingCount": 510,
     "famousDishes": [
       "Rava Dosa"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Rava Dosa",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Dosa",
+            "isVeg": true
+          },
+          {
+            "name": "Uttapam"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Filter Coffee",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s140",
     "cat": "restaurant",
     "name": "Tamil Bhawan",
-    "lat": 25.1385,
-    "lng": 75.8295,
-    "notes": "Popular family-friendly South Indian restaurant in Shrinath Puram.",
+    "lat": 25.1617,
+    "lng": 75.8534,
+    "notes": "Gumanpura. Approximate pin. Popular family-friendly South Indian restaurant in Shrinath Puram.",
     "dishes": [
       "dosa",
       "ghee roast dosa",
@@ -1826,8 +2686,52 @@
     "rating": 4.5,
     "ratingCount": 380,
     "famousDishes": [
-      "Ghee Roast Dosa"
-    ]
+      "Benne Dosa",
+      "Filter Coffee"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Benne Dosa",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Dosa",
+            "isVeg": true
+          },
+          {
+            "name": "Ghee Roast Dosa",
+            "isVeg": true
+          },
+          {
+            "name": "Idli",
+            "isVeg": true
+          },
+          {
+            "name": "Uthappam"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Filter Coffee",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s141",
@@ -1850,7 +2754,34 @@
     "ratingCount": 440,
     "famousDishes": [
       "Wood Fired Pizza"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Wood Fired Pizza",
+            "isFamous": true
+          },
+          {
+            "name": "Pizza"
+          },
+          {
+            "name": "Margherita"
+          },
+          {
+            "name": "Pasta"
+          },
+          {
+            "name": "Garlic Bread"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s142",
@@ -1874,7 +2805,45 @@
     "ratingCount": 350,
     "famousDishes": [
       "Sizzler"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Sizzler",
+            "isFamous": true
+          },
+          {
+            "name": "Pizza"
+          },
+          {
+            "name": "Pasta"
+          },
+          {
+            "name": "Burger"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Shakes"
+          },
+          {
+            "name": "Cold Coffee",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
+    ],
+    "communityTag": "Café break"
   },
   {
     "id": "s143",
@@ -1896,7 +2865,34 @@
     "ratingCount": 290,
     "famousDishes": [
       "Dal Baati Churma"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dal Baati Churma",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Dal Baati",
+            "isVeg": true
+          },
+          {
+            "name": "Rajasthani Thali"
+          },
+          {
+            "name": "Gatte Ki Sabzi"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Bati_Churma.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s144",
@@ -1919,7 +2915,33 @@
     "ratingCount": 410,
     "famousDishes": [
       "Thali"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Thali",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Baati",
+            "isVeg": true
+          },
+          {
+            "name": "Dal Tadka"
+          },
+          {
+            "name": "Roti"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Bati_Churma.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s145",
@@ -1941,7 +2963,34 @@
     "ratingCount": 530,
     "famousDishes": [
       "Chole Bhature"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Chole Bhature",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Kulche"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Lassi"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s146",
@@ -1963,7 +3012,30 @@
     "ratingCount": 310,
     "famousDishes": [
       "Chole Bhature"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Chole Bhature",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Chole",
+            "isVeg": true
+          },
+          {
+            "name": "Bhature"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s147",
@@ -1987,7 +3059,48 @@
     "ratingCount": 470,
     "famousDishes": [
       "Cheesecake"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Cheesecake",
+            "isFamous": true
+          },
+          {
+            "name": "Brownie"
+          },
+          {
+            "name": "Cake"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Coffee",
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Pastry"
+          },
+          {
+            "name": "Croissant"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
+    ],
+    "communityTag": "Café break"
   },
   {
     "id": "s148",
@@ -2031,7 +3144,45 @@
     "ratingCount": 540,
     "famousDishes": [
       "Moong Dal Halwa"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Moong Dal Halwa",
+            "isFamous": true
+          },
+          {
+            "name": "Jalebi",
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Sweets"
+          },
+          {
+            "name": "Mithai"
+          },
+          {
+            "name": "Kachori",
+            "isVeg": true
+          },
+          {
+            "name": "Samosa"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s150",
@@ -2054,7 +3205,40 @@
     "ratingCount": 420,
     "famousDishes": [
       "Doodh Jalebi"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Doodh Jalebi",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Jalebi",
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Sweets"
+          },
+          {
+            "name": "Kachori",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s151",
@@ -2076,7 +3260,30 @@
     "ratingCount": 310,
     "famousDishes": [
       "Chicken Biryani"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Chicken Biryani",
+            "isFamous": true,
+            "isVeg": false
+          },
+          {
+            "name": "Biryani"
+          },
+          {
+            "name": "Fried Chicken Biryani",
+            "isVeg": false
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900"
+    ],
+    "communityTag": "r/kota mention"
   },
   {
     "id": "s152",
@@ -2098,7 +3305,34 @@
     "ratingCount": 460,
     "famousDishes": [
       "Chicken Biryani"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Chicken Biryani",
+            "isFamous": true,
+            "isVeg": false
+          },
+          {
+            "name": "Biryani"
+          },
+          {
+            "name": "Mutton Biryani",
+            "isVeg": false
+          },
+          {
+            "name": "Kebab"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s153",
@@ -2120,7 +3354,34 @@
     "ratingCount": 270,
     "famousDishes": [
       "Chicken Biryani"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Chicken Biryani",
+            "isFamous": true,
+            "isVeg": false
+          },
+          {
+            "name": "Biryani"
+          },
+          {
+            "name": "Chicken Kebab",
+            "isVeg": false
+          },
+          {
+            "name": "Seekh Kebab"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s154",
@@ -2143,7 +3404,37 @@
     "ratingCount": 780,
     "famousDishes": [
       "Dum Biryani"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dum Biryani",
+            "isFamous": true
+          },
+          {
+            "name": "Biryani"
+          },
+          {
+            "name": "Chicken Tikka",
+            "isVeg": false
+          },
+          {
+            "name": "Kebabs"
+          },
+          {
+            "name": "Butter Chicken",
+            "isVeg": false
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s155",
@@ -2151,7 +3442,7 @@
     "name": "Champaran Handi Meat House",
     "lat": 25.1542,
     "lng": 75.8465,
-    "notes": "Famous for slow-cooked handi meat and flavorful chicken biryani.",
+    "notes": "Rajeev Gandhi Nagar · City Park · Champaran Meat House. Approximate pin. Famous for slow-cooked handi meat and flavorful chicken biryani.",
     "dishes": [
       "biryani",
       "chicken biryani",
@@ -2166,7 +3457,37 @@
     "ratingCount": 390,
     "famousDishes": [
       "Handi Meat"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Handi Meat",
+            "isFamous": true,
+            "isVeg": false
+          },
+          {
+            "name": "Biryani"
+          },
+          {
+            "name": "Chicken Biryani",
+            "isVeg": false
+          },
+          {
+            "name": "Champaran Mutton",
+            "isVeg": false
+          },
+          {
+            "name": "Roti"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s156",
@@ -2189,7 +3510,35 @@
     "ratingCount": 520,
     "famousDishes": [
       "Hyderabadi Biryani"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Hyderabadi Biryani",
+            "isFamous": true
+          },
+          {
+            "name": "Biryani"
+          },
+          {
+            "name": "Lucknowi Biryani"
+          },
+          {
+            "name": "Paneer Biryani",
+            "isVeg": true
+          },
+          {
+            "name": "Gulab Jamun"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s157",
@@ -2212,7 +3561,40 @@
     "ratingCount": 1100,
     "famousDishes": [
       "Whopper"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Whopper",
+            "isFamous": true
+          },
+          {
+            "name": "Burger"
+          },
+          {
+            "name": "Fries"
+          },
+          {
+            "name": "Chicken Burger",
+            "isVeg": false
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Shakes"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s158",
@@ -2235,7 +3617,41 @@
     "ratingCount": 1450,
     "famousDishes": [
       "McAloo Tikki"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "McAloo Tikki",
+            "isFamous": true
+          },
+          {
+            "name": "Burger"
+          },
+          {
+            "name": "Fries"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "isVeg": true
+          },
+          {
+            "name": "Shakes"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s159",
@@ -2258,7 +3674,39 @@
     "ratingCount": 240,
     "famousDishes": [
       "Cheese Burger"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Cheese Burger",
+            "isFamous": true
+          },
+          {
+            "name": "Burger"
+          },
+          {
+            "name": "Fries"
+          },
+          {
+            "name": "Wraps"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Shakes"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
+    ],
+    "communityTag": "r/kota mention"
   },
   {
     "id": "s160",
@@ -2281,7 +3729,36 @@
     "ratingCount": 980,
     "famousDishes": [
       "Zinger Burger"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Zinger Burger",
+            "isFamous": true
+          },
+          {
+            "name": "Burger"
+          },
+          {
+            "name": "Fried Chicken",
+            "isVeg": false
+          },
+          {
+            "name": "Chicken Burger",
+            "isVeg": false
+          },
+          {
+            "name": "Fries"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s161",
@@ -2304,7 +3781,39 @@
     "ratingCount": 890,
     "famousDishes": [
       "Margherita"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Margherita",
+            "isFamous": true
+          },
+          {
+            "name": "Pizza"
+          },
+          {
+            "name": "Garlic Bread"
+          },
+          {
+            "name": "Pasta"
+          }
+        ]
+      },
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Choco Lava Cake"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s162",
@@ -2326,7 +3835,31 @@
     "ratingCount": 620,
     "famousDishes": [
       "Cheese Burst Pizza"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Cheese Burst Pizza",
+            "isFamous": true
+          },
+          {
+            "name": "Pizza"
+          },
+          {
+            "name": "Garlic Bread"
+          },
+          {
+            "name": "Pasta"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s163",
@@ -2348,7 +3881,31 @@
     "ratingCount": 540,
     "famousDishes": [
       "Pan Pizza"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Pan Pizza",
+            "isFamous": true
+          },
+          {
+            "name": "Pizza"
+          },
+          {
+            "name": "Garlic Bread"
+          },
+          {
+            "name": "Pasta"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s164",
@@ -2371,7 +3928,41 @@
     "ratingCount": 260,
     "famousDishes": [
       "Burger"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Burger",
+            "isFamous": true
+          },
+          {
+            "name": "Pizza"
+          },
+          {
+            "name": "Pasta"
+          },
+          {
+            "name": "Sandwich"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Shakes"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
+    ],
+    "communityTag": "Café break"
   },
   {
     "id": "s165",
@@ -2394,7 +3985,41 @@
     "ratingCount": 310,
     "famousDishes": [
       "Kurkure Momos"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Kurkure Momos",
+            "isFamous": true
+          },
+          {
+            "name": "Momos"
+          },
+          {
+            "name": "Fried Momos"
+          },
+          {
+            "name": "Noodles"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Steamed Momos"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hakka_Noodles.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s166",
@@ -2416,7 +4041,32 @@
     "ratingCount": 220,
     "famousDishes": [
       "Tandoori Momos"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Tandoori Momos",
+            "isFamous": true
+          },
+          {
+            "name": "Momos"
+          },
+          {
+            "name": "Afghani Momos"
+          },
+          {
+            "name": "Spring Roll"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kathi_roll.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s167",
@@ -2440,7 +4090,40 @@
     "ratingCount": 410,
     "famousDishes": [
       "Noodles"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Noodles",
+            "isFamous": true
+          },
+          {
+            "name": "Momos"
+          },
+          {
+            "name": "Ramen"
+          },
+          {
+            "name": "Fried Rice"
+          },
+          {
+            "name": "Chilli Paneer",
+            "isVeg": true
+          },
+          {
+            "name": "Manchurian"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hakka_Noodles.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_cream.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s168",
@@ -2463,7 +4146,36 @@
     "ratingCount": 340,
     "famousDishes": [
       "Dum Biryani"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dum Biryani",
+            "isFamous": true
+          },
+          {
+            "name": "Biryani"
+          },
+          {
+            "name": "Chicken Biryani",
+            "isVeg": false
+          },
+          {
+            "name": "Veg Biryani"
+          },
+          {
+            "name": "Kebab"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s169",
@@ -2485,7 +4197,33 @@
     "ratingCount": 290,
     "famousDishes": [
       "Chicken Biryani"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Chicken Biryani",
+            "isFamous": true,
+            "isVeg": false
+          },
+          {
+            "name": "Biryani"
+          },
+          {
+            "name": "Paneer Biryani",
+            "isVeg": true
+          },
+          {
+            "name": "Dum Biryani"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s170",
@@ -2507,7 +4245,34 @@
     "ratingCount": 210,
     "famousDishes": [
       "Roasted Chicken"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Roasted Chicken",
+            "isFamous": true,
+            "isVeg": false
+          },
+          {
+            "name": "Biryani"
+          },
+          {
+            "name": "Chicken Biryani",
+            "isVeg": false
+          },
+          {
+            "name": "Roll"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kathi_roll.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s171",
@@ -2515,7 +4280,7 @@
     "name": "Suwalal Kachoriwala (Rampura)",
     "lat": 25.1828,
     "lng": 75.8385,
-    "notes": "Iconic Rampura spot praised on r/kota for crispy Dal Kachori.",
+    "notes": "Rampura · Chawani. Approximate pin. Iconic Rampura spot praised on r/kota for crispy Dal Kachori.",
     "dishes": [
       "kachori",
       "dal kachori",
@@ -2529,7 +4294,30 @@
     "ratingCount": 820,
     "famousDishes": [
       "Dal Kachori"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dal Kachori",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Kachori",
+            "isVeg": true
+          },
+          {
+            "name": "Samosa"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
+    ],
+    "communityTag": "r/kota mention"
   },
   {
     "id": "s172",
@@ -2552,7 +4340,40 @@
     "ratingCount": 690,
     "famousDishes": [
       "Pyaaz Kachori"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Pyaaz Kachori",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Kachori",
+            "isVeg": true
+          },
+          {
+            "name": "Samosa"
+          }
+        ]
+      },
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Jalebi",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s173",
@@ -2575,7 +4396,41 @@
     "ratingCount": 430,
     "famousDishes": [
       "Kachori"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Kachori",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Samosa"
+          },
+          {
+            "name": "Poha",
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Chai",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s174",
@@ -2598,7 +4453,43 @@
     "ratingCount": 950,
     "famousDishes": [
       "Mirchi Bada"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Mirchi Bada",
+            "isFamous": true
+          },
+          {
+            "name": "Kachori",
+            "isVeg": true
+          },
+          {
+            "name": "Pyaaz Kachori",
+            "isVeg": true
+          },
+          {
+            "name": "Samosa"
+          }
+        ]
+      },
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Jalebi",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900"
+    ],
+    "communityTag": "r/kota mention"
   },
   {
     "id": "s175",
@@ -2622,7 +4513,39 @@
     "ratingCount": 720,
     "famousDishes": [
       "Masala Dosa"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Masala Dosa",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Dosa",
+            "isVeg": true
+          },
+          {
+            "name": "Paper Dosa",
+            "isVeg": true
+          },
+          {
+            "name": "Idli",
+            "isVeg": true
+          },
+          {
+            "name": "Uttapam"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s176",
@@ -2645,7 +4568,34 @@
     "ratingCount": 280,
     "famousDishes": [
       "Dosa"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dosa",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Idli",
+            "isVeg": true
+          },
+          {
+            "name": "Vada"
+          },
+          {
+            "name": "Uttapam"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s177",
@@ -2668,7 +4618,34 @@
     "ratingCount": 510,
     "famousDishes": [
       "Dal Baati"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dal Baati",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Thali"
+          },
+          {
+            "name": "Paneer",
+            "isVeg": true
+          },
+          {
+            "name": "Roti"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Bati_Churma.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "r/kota mention"
   },
   {
     "id": "s178",
@@ -2691,7 +4668,32 @@
     "ratingCount": 460,
     "famousDishes": [
       "Dal Makhani"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dal Makhani",
+            "isFamous": true
+          },
+          {
+            "name": "Thali"
+          },
+          {
+            "name": "Paneer Tikka",
+            "isVeg": true
+          },
+          {
+            "name": "Naan"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s179",
@@ -2715,7 +4717,35 @@
     "ratingCount": 390,
     "famousDishes": [
       "Dal Tadka"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "isFamous": true
+          },
+          {
+            "name": "Paratha"
+          },
+          {
+            "name": "Thali"
+          },
+          {
+            "name": "Paneer",
+            "isVeg": true
+          },
+          {
+            "name": "Naan"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s180",
@@ -2723,7 +4753,7 @@
     "name": "Anand Shekhawati Dhaba",
     "lat": 25.1912,
     "lng": 75.8185,
-    "notes": "Rustic Rajasthani dhaba famous for ghee-drenched Dal Baati Churma.",
+    "notes": "Landmark City · Kunhadi. Approximate pin. Rustic Rajasthani dhaba famous for ghee-drenched Dal Baati Churma.",
     "dishes": [
       "dal baati",
       "dal baati churma",
@@ -2738,7 +4768,37 @@
     "ratingCount": 330,
     "famousDishes": [
       "Dal Baati Churma"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dal Baati Churma",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Dal Baati",
+            "isVeg": true
+          },
+          {
+            "name": "Gatte Ki Sabzi"
+          },
+          {
+            "name": "Ker Sangri"
+          },
+          {
+            "name": "Thali"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Bati_Churma.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
   },
   {
     "id": "s181",
@@ -2762,7 +4822,51 @@
     "ratingCount": 640,
     "famousDishes": [
       "Cold Coffee"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Coffee",
+            "isVeg": true
+          },
+          {
+            "name": "Shakes"
+          }
+        ]
+      },
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Brownie"
+          }
+        ]
+      },
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Sandwich"
+          },
+          {
+            "name": "Burger"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
+    ],
+    "communityTag": "Café break"
   },
   {
     "id": "s182",
@@ -2784,7 +4888,44 @@
     "ratingCount": 480,
     "famousDishes": [
       "Cold Coffee"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Coffee",
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Brownie"
+          }
+        ]
+      },
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Sandwich"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
+    ],
+    "communityTag": "Café break"
   },
   {
     "id": "s183",
@@ -2807,7 +4948,36 @@
     "ratingCount": 710,
     "famousDishes": [
       "Kulfi"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Kulfi",
+            "isFamous": true
+          },
+          {
+            "name": "Ice Cream"
+          }
+        ]
+      },
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Falooda"
+          },
+          {
+            "name": "Rabri"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_cream.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
   },
   {
     "id": "s184",
@@ -2829,6 +4999,1293 @@
     "ratingCount": 320,
     "famousDishes": [
       "Ice Cream"
-    ]
+    ],
+    "menu": [
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Ice Cream",
+            "isFamous": true
+          },
+          {
+            "name": "Brownie"
+          }
+        ]
+      },
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Shakes"
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_cream.jpg?width=900"
+    ],
+    "communityTag": "Café break"
+  },
+  {
+    "id": "food-1",
+    "cat": "streetfood",
+    "name": "Ratlami Namkeen · Gumanpura",
+    "lat": 25.1619,
+    "lng": 75.8537,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Daal Kachori",
+      "Mini Kachori"
+    ],
+    "famousDishes": [
+      "Daal Kachori",
+      "Mini Kachori"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Daal Kachori",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Mini Kachori",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-2",
+    "cat": "streetfood",
+    "name": "Sharma Poha · Talwandi Circle",
+    "lat": 25.1478,
+    "lng": 75.8463,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Poha",
+      "Jalebi"
+    ],
+    "famousDishes": [
+      "Poha",
+      "Jalebi"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Poha",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Jalebi",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-3",
+    "cat": "streetfood",
+    "name": "Balaji Poha Center · Talwandi",
+    "lat": 25.1481,
+    "lng": 75.8462,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Poha"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Poha"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Poha",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-4",
+    "cat": "streetfood",
+    "name": "Krishna Sandwich · Gumanpura",
+    "lat": 25.1613,
+    "lng": 75.8532,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Grilled Sandwich",
+      "Cheese Sandwich"
+    ],
+    "famousDishes": [
+      "Grilled Sandwich",
+      "Cheese Sandwich"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Grilled Sandwich",
+            "isFamous": true
+          },
+          {
+            "name": "Cheese Sandwich",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-5",
+    "cat": "streetfood",
+    "name": "Prakash Sandwich · Talwandi",
+    "lat": 25.1468,
+    "lng": 75.8466,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Sandwich"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Sandwich"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Sandwich",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-6",
+    "cat": "streetfood",
+    "name": "Street Story · Rajeev Gandhi Nagar",
+    "lat": 25.1417,
+    "lng": 75.8416,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Momos"
+    ],
+    "famousDishes": [
+      "Momos"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Momos",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-7",
+    "cat": "streetfood",
+    "name": "Delhi Spice Hut Roll · Safalya Road · Rajeev Gandhi Nagar",
+    "lat": 25.1408,
+    "lng": 75.8425,
+    "notes": "Choose garlic or chilli for a chicken roll between classes. Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Garlic Chicken Roll",
+      "Chilli Chicken Roll"
+    ],
+    "famousDishes": [
+      "Garlic Chicken Roll",
+      "Chilli Chicken Roll"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Garlic Chicken Roll",
+            "isFamous": true,
+            "isVeg": false
+          },
+          {
+            "name": "Chilli Chicken Roll",
+            "isFamous": true,
+            "isVeg": false
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kathi_roll.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-8",
+    "cat": "streetfood",
+    "name": "Shreenath Pav Bhaji & Pulav · Vigyan Nagar",
+    "lat": 25.1519,
+    "lng": 75.8561,
+    "notes": "Pair pav bhaji with pulav for a shared meal. Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Pav Bhaji",
+      "Pulav"
+    ],
+    "famousDishes": [
+      "Pav Bhaji",
+      "Pulav"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Pav Bhaji",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Pulav",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pav_Bhaji.JPG?width=900"
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-9",
+    "cat": "streetfood",
+    "name": "Amar Chat · Gumanpura",
+    "lat": 25.1623,
+    "lng": 75.8539,
+    "notes": "Try dahi papdi for a cool, crunchy chaat break. Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Dahi Papdi",
+      "Chaat"
+    ],
+    "famousDishes": [
+      "Dahi Papdi",
+      "Chaat"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dahi Papdi",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Chaat",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dahi_puri.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-10",
+    "cat": "streetfood",
+    "name": "Safalya Road Dosa Stall · Rajeev Gandhi Nagar",
+    "lat": 25.1411,
+    "lng": 75.8423,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Dosa"
+    ],
+    "famousDishes": [
+      "Dosa"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dosa",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-11",
+    "cat": "streetfood",
+    "name": "Safalya Road Vada Pav Stall · Rajeev Gandhi Nagar",
+    "lat": 25.1413,
+    "lng": 75.8424,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Vada Pav"
+    ],
+    "famousDishes": [
+      "Vada Pav"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Vada Pav",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-12",
+    "cat": "streetfood",
+    "name": "City Mall Bhelpuri Stall · City Mall",
+    "lat": 25.1388,
+    "lng": 75.8431,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Bhelpuri"
+    ],
+    "famousDishes": [
+      "Bhelpuri"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Bhelpuri",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-13",
+    "cat": "streetfood",
+    "name": "Rolls Station Talwandi · New Jawahar Nagar",
+    "lat": 25.1526,
+    "lng": 75.8425,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting. Prices are Swiggy listing snapshots and may differ at the counter.",
+    "dishes": [
+      "Single Chicken Roll",
+      "Single Egg Single Chicken Roll"
+    ],
+    "famousDishes": [
+      "Single Chicken Roll",
+      "Single Egg Single Chicken Roll"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Single Chicken Roll",
+            "price": "₹131",
+            "isFamous": true,
+            "isVeg": false
+          },
+          {
+            "name": "Single Egg Single Chicken Roll",
+            "price": "₹171",
+            "isFamous": true,
+            "isVeg": false
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kathi_roll.jpg?width=900"
+    ],
+    "communityTag": "Quick bites"
+  },
+  {
+    "id": "food-14",
+    "cat": "cafe",
+    "name": "You Got Sauce? · Old Rajeev Gandhi Nagar",
+    "lat": 25.1417,
+    "lng": 75.8435,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Pizza"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Pizza"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Pizza",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
+    ],
+    "communityTag": "Café break"
+  },
+  {
+    "id": "food-15",
+    "cat": "cafe",
+    "name": "Foodies' Arena Cafe · New Rajeev Gandhi Nagar",
+    "lat": 25.1399,
+    "lng": 75.8422,
+    "notes": "Pair Half & Half Noodles with a sizzling brownie. Approximate area pin. Confirm the address and current offerings before visiting. Prices are Swiggy listing snapshots and may differ at the counter.",
+    "dishes": [
+      "Sizzling Brownie",
+      "Half & Half Noodles",
+      "Brownie With Icecream"
+    ],
+    "famousDishes": [
+      "Sizzling Brownie",
+      "Half & Half Noodles"
+    ],
+    "menu": [
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Sizzling Brownie",
+            "isFamous": true
+          },
+          {
+            "name": "Brownie With Icecream",
+            "price": "₹249",
+            "isVeg": true
+          }
+        ]
+      },
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Half & Half Noodles",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Hakka_Noodles.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_cream.jpg?width=900"
+    ],
+    "communityTag": "Café break"
+  },
+  {
+    "id": "food-16",
+    "cat": "cafe",
+    "name": "The Sookshmas Cafe · Talwandi",
+    "lat": 25.1474,
+    "lng": 75.8473,
+    "notes": "Choose a bafla bowl for lunch or a softer thatte idli for breakfast. Approximate area pin. Confirm the address and current offerings before visiting. Prices are Swiggy listing snapshots and may differ at the counter.",
+    "dishes": [
+      "Bafla Bowls",
+      "Thatte Idli",
+      "Ghee Podi Thatte Idly",
+      "Bafla Matar Mushroom"
+    ],
+    "famousDishes": [
+      "Bafla Bowls",
+      "Thatte Idli"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Bafla Bowls",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Thatte Idli",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Ghee Podi Thatte Idly",
+            "price": "₹180",
+            "isVeg": true
+          },
+          {
+            "name": "Bafla Matar Mushroom",
+            "price": "₹280",
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900"
+    ],
+    "communityTag": "Café break"
+  },
+  {
+    "id": "food-17",
+    "cat": "cafe",
+    "name": "The Lazy Leaf · Talwandi",
+    "lat": 25.1473,
+    "lng": 75.8455,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Cold Coffee"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
+    ],
+    "communityTag": "Café break"
+  },
+  {
+    "id": "food-18",
+    "cat": "cafe",
+    "name": "Green Cucina · Rajeev Gandhi Nagar",
+    "lat": 25.1418,
+    "lng": 75.8432,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Pasta"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Pasta"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Pasta",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "communityTag": "Café break"
+  },
+  {
+    "id": "food-19",
+    "cat": "cafe",
+    "name": "The Nukkad Restro & Café · Indra Vihar",
+    "lat": 25.1423,
+    "lng": 75.8388,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Chai"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Chai"
+    ],
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Chai",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900"
+    ],
+    "communityTag": "Café break"
+  },
+  {
+    "id": "food-20",
+    "cat": "cafe",
+    "name": "Coffee With Kitab · New Rajeev Gandhi Nagar",
+    "lat": 25.1401,
+    "lng": 75.8427,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Coffee"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Coffee"
+    ],
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Coffee",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
+    ],
+    "communityTag": "Café break"
+  },
+  {
+    "id": "food-21",
+    "cat": "cafe",
+    "name": "Morgan's Pizza · Landmark City · Kunhadi",
+    "lat": 25.1977,
+    "lng": 75.8152,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Pizza"
+    ],
+    "famousDishes": [
+      "Pizza"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Pizza",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
+    ],
+    "communityTag": "Café break"
+  },
+  {
+    "id": "food-22",
+    "cat": "cafe",
+    "name": "Cafe Mellow · Talwandi",
+    "lat": 25.1467,
+    "lng": 75.8467,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Coffee"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Coffee"
+    ],
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Coffee",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
+    ],
+    "communityTag": "Café break"
+  },
+  {
+    "id": "food-23",
+    "cat": "cafe",
+    "name": "Chai Garam Cafe · Coral Park · Shop 3 G7 Baran Road",
+    "lat": 25.1735,
+    "lng": 75.903,
+    "notes": "Tea and coffee near the Coral Park hostel blocks. Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Tea",
+      "Coffee"
+    ],
+    "famousDishes": [
+      "Tea",
+      "Coffee"
+    ],
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Tea",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Coffee",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
+    ],
+    "communityTag": "Café break"
+  },
+  {
+    "id": "food-24",
+    "cat": "restaurant",
+    "name": "Amar Punjabi Sweets · Kunhadi · Landmark City",
+    "lat": 25.1969,
+    "lng": 75.8155,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Chole Bhature",
+      "Naan with Gravy"
+    ],
+    "famousDishes": [
+      "Chole Bhature",
+      "Naan with Gravy"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Chole Bhature",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Naan with Gravy",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900"
+    ],
+    "communityTag": "Meal stop"
+  },
+  {
+    "id": "food-25",
+    "cat": "restaurant",
+    "name": "Amar Punjabi Express · Rajeev Gandhi Nagar",
+    "lat": 25.1412,
+    "lng": 75.8437,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Chole Bhature",
+      "Naan with Gravy"
+    ],
+    "famousDishes": [
+      "Chole Bhature",
+      "Naan with Gravy"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Chole Bhature",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Naan with Gravy",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900"
+    ],
+    "communityTag": "Meal stop"
+  },
+  {
+    "id": "food-26",
+    "cat": "restaurant",
+    "name": "Jodhpur Sweets · Gumanpura",
+    "lat": 25.1621,
+    "lng": 75.8542,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Chole Bhature"
+    ],
+    "famousDishes": [
+      "Chole Bhature"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Chole Bhature",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900"
+    ],
+    "communityTag": "Meal stop"
+  },
+  {
+    "id": "food-27",
+    "cat": "restaurant",
+    "name": "Champaran Essence · City Park · Rajeev Gandhi Nagar",
+    "lat": 25.1493,
+    "lng": 75.8428,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Handi Meat"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Handi Meat"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Handi Meat",
+            "isFamous": true,
+            "isVeg": false
+          }
+        ]
+      }
+    ],
+    "communityTag": "Meal stop"
+  },
+  {
+    "id": "food-28",
+    "cat": "restaurant",
+    "name": "Hamza · Vigyan Nagar",
+    "lat": 25.1522,
+    "lng": 75.8557,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Kebab"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Kebab"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Kebab",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
+  },
+  {
+    "id": "food-29",
+    "cat": "restaurant",
+    "name": "Food Court Kebab Corner · Vigyan Nagar",
+    "lat": 25.1524,
+    "lng": 75.8564,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Kebab"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Kebab"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Kebab",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
+  },
+  {
+    "id": "food-30",
+    "cat": "restaurant",
+    "name": "Devnarayan Dhaba · Landmark City · Kunhadi",
+    "lat": 25.1967,
+    "lng": 75.8158,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Dal Baati"
+    ],
+    "famousDishes": [
+      "Dal Baati"
+    ],
+    "menu": [
+      {
+        "category": "Kitchen",
+        "items": [
+          {
+            "name": "Dal Baati",
+            "isFamous": true,
+            "isVeg": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Bati_Churma.jpg?width=900"
+    ],
+    "communityTag": "Meal stop"
+  },
+  {
+    "id": "food-31",
+    "cat": "stay",
+    "name": "Shree Laxmi Mess · Mahaveer Nagar 1st",
+    "lat": 25.1373,
+    "lng": 75.8417,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting. Approximate reported rate. Check current meal inclusions.",
+    "dishes": [
+      "Thali"
+    ],
+    "messDetails": {
+      "monthlyPrice": 4200
+    },
+    "dishSuggested": true,
+    "famousDishes": [
+      "Thali"
+    ],
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Thali",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "r/kota mention"
+  },
+  {
+    "id": "food-32",
+    "cat": "stay",
+    "name": "Uncle Mess · Indra Vihar · Talwandi",
+    "lat": 25.1427,
+    "lng": 75.8395,
+    "notes": "The per-diet option lets you try a meal before committing to a month. Approximate area pin. Confirm the address and current offerings before visiting. Approximate reported rate. Check current meal inclusions.",
+    "dishes": [
+      "Thali"
+    ],
+    "messDetails": {
+      "monthlyPrice": 4500,
+      "dietPrice": 90
+    },
+    "dishSuggested": true,
+    "famousDishes": [
+      "Thali"
+    ],
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Thali",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Student mess"
+  },
+  {
+    "id": "food-33",
+    "cat": "stay",
+    "name": "Punjabi Mess · Indra Vihar",
+    "lat": 25.1421,
+    "lng": 75.8391,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting. Approximate reported rate. Check current meal inclusions.",
+    "dishes": [
+      "Thali"
+    ],
+    "messDetails": {
+      "monthlyPrice": 4400
+    },
+    "dishSuggested": true,
+    "famousDishes": [
+      "Thali"
+    ],
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Thali",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "r/kota mention"
+  },
+  {
+    "id": "food-34",
+    "cat": "stay",
+    "name": "The Aarav's Kitchen / Bihari Mess · Vigyan Nagar",
+    "lat": 25.1526,
+    "lng": 75.8553,
+    "notes": "A Bihari alternative to the usual thali, with litti chokha. Approximate area pin. Confirm the address and current offerings before visiting. Approximate reported rate. Check current meal inclusions.",
+    "dishes": [
+      "Litti Chokha",
+      "Thali"
+    ],
+    "messDetails": {
+      "monthlyPrice": 3200
+    },
+    "famousDishes": [
+      "Litti Chokha",
+      "Thali"
+    ],
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Litti Chokha",
+            "isFamous": true,
+            "isVeg": true
+          },
+          {
+            "name": "Thali",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Litti_Chokha.jpg?width=900",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Student mess"
+  },
+  {
+    "id": "food-35",
+    "cat": "stay",
+    "name": "Sonal Mess · Mahaveer Nagar 1st",
+    "lat": 25.1377,
+    "lng": 75.8421,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Thali"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Thali"
+    ],
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Thali",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Student mess"
+  },
+  {
+    "id": "food-36",
+    "cat": "stay",
+    "name": "S.G. Mess · Mahaveer Nagar 2nd",
+    "lat": 25.1398,
+    "lng": 75.8383,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Thali"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Thali"
+    ],
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Thali",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Student mess"
+  },
+  {
+    "id": "food-37",
+    "cat": "stay",
+    "name": "JMD Mess · Vigyan Nagar",
+    "lat": 25.1523,
+    "lng": 75.8568,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Thali"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Thali"
+    ],
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Thali",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Student mess"
+  },
+  {
+    "id": "food-38",
+    "cat": "stay",
+    "name": "MJM Mess · Talwandi",
+    "lat": 25.1472,
+    "lng": 75.8472,
+    "notes": "Approximate area pin. Confirm the address and current offerings before visiting.",
+    "dishes": [
+      "Thali"
+    ],
+    "dishSuggested": true,
+    "famousDishes": [
+      "Thali"
+    ],
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Thali",
+            "isFamous": true
+          }
+        ]
+      }
+    ],
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
+    ],
+    "communityTag": "Student mess"
   }
 ]
