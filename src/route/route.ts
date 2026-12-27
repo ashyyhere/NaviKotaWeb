@@ -4,6 +4,10 @@ import { fares, hav } from "../lib/geo";
 import { removeRouteLine, setRouteLine, setView } from "../map/map";
 import { registerPositionListener, startTracking } from "../location/location";
 
+document.addEventListener("trackingchange", () => {
+  if (!state.tracking && state.destination) drawRoute();
+});
+
 registerPositionListener(() => {
   if (state.destination) drawRoute();
 });
@@ -36,7 +40,12 @@ export function closeRoute(): void {
 function drawRoute(): void {
   removeRouteLine();
   const o = originPos();
-  if (!o || !state.destination) return;
+  if (!state.destination) return;
+  if (!o) {
+    setBox(state.destination.name, "Track location or set Home for fares.", "", "");
+    document.getElementById("gmaps-link")!.removeAttribute("href");
+    return;
+  }
   const dest = state.destination;
   setRouteLine(o, { lat: dest.lat, lng: dest.lng });
   const km = hav(o.lat, o.lng, dest.lat, dest.lng);
