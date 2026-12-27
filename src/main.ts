@@ -1,5 +1,6 @@
 import "leaflet/dist/leaflet.css";
 import "./styles.css";
+import { initFollow } from "./location/location";
 import { refreshMess } from "./ui/mess";
 document.addEventListener("trackingchange", refreshMess);
 import { load, state } from "./lib/store";
@@ -10,6 +11,7 @@ import { initUI, renderChips } from "./ui/ui";
 Object.keys(CATS).forEach(k => (state.categoryVisible[k] = true));
 
 initMap();
+initFollow();
 registerSidebarRefresh(() => renderChips());
 load();
 renderAll();
