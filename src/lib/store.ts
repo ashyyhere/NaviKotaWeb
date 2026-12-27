@@ -23,6 +23,14 @@ export const state = {
 
 const seeds = new Map(SEEDS.map(p => [p.id, p]));
 
+export function syncRates(p: Place): void {
+  const r = p.messPricing;
+  if (r) p.messDetails = {
+    monthlyPrice:r.monthly, dietPrice:r.perDiet, mealsIncluded:r.meals,
+    tiffinAvailable:r.tiffin, dietType:r.diet === "Non-Veg" ? undefined : r.diet
+  };
+}
+
 export function normalize(p: Place): Place {
   const seed = seeds.get(p.id);
   if (!Array.isArray(p.famousDishes) && seed?.cat === p.cat) {
@@ -33,6 +41,23 @@ export function normalize(p: Place): Place {
     if (Array.isArray(p[key])) p[key] = p[key].filter(d => typeof d === "string" && d.trim());
     else delete p[key];
   }
+  if (seed?.cat === p.cat) {
+    p.menu ??= seed.menu;
+    p.images ??= seed.images;
+    p.communityTag ??= seed.communityTag;
+    if (!p.messPricing) p.messDetails ??= seed.messDetails;
+  }
+  if (Array.isArray(p.images)) p.images = p.images.filter(x => typeof x === "string" && /^https?:\/\//i.test(x));
+  else delete p.images;
+  if (Array.isArray(p.menu)) {
+    p.menu = p.menu.filter(g => typeof g?.category === "string" && Array.isArray(g.items))
+      .map(g => ({...g, items:g.items.filter(i => typeof i?.name === "string")}));
+  } else delete p.menu;
+  const d = p.messDetails;
+  if (d && typeof d === "object") p.messPricing = {
+    ...p.messPricing, monthly:d.monthlyPrice, perDiet:d.dietPrice, meals:d.mealsIncluded,
+    tiffin:d.tiffinAvailable, diet:d.dietType ?? (p.messPricing?.diet === "Non-Veg" ? "Non-Veg" : undefined)
+  };
   const rates = p.messPricing;
   if (!rates || typeof rates !== "object" || Array.isArray(rates)) delete p.messPricing;
   else {
@@ -41,6 +66,7 @@ export function normalize(p: Place): Place {
     }
     if (!Array.isArray(rates.meals)) delete rates.meals;
   }
+  syncRates(p);
   p.img = p.img || "";
   p.hours = p.hours || "";
   p.open = p.open !== false;
@@ -90,7 +116,7 @@ export function load(): void {
   state.homeId = localStorage.getItem(HOME_KEY) || null;
 
   state.pois.forEach(p => {
-    if (!p.img) {
+    if (!p.img && !p.images) {
       if (SEED_IMGS[p.id]) p.img = SEED_IMGS[p.id];
       else if (dishImage(p.dishes, p.name)) p.img = dishImage(p.dishes, p.name);
       else if (IMG_DEFAULT[p.cat]) p.img = IMG_DEFAULT[p.cat];
