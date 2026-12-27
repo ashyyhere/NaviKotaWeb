@@ -39,3 +39,10 @@ Edit data/sectors.json for new listings with stable IDs. Existing data/places.js
 Starter prices are estimates, not quotes. Verified indicates a checked menu snapshot. Community tags may describe the category and do not imply a vote. Nearby Commons images require a title match. Wikimedia illustrations are representative. Check the linked file page for license and attribution before reusing photographs.
 
 In Food, choose **Scan entire area** to search the visible Kota bounds. **Auto-scan on pan** repeats this on map movement. Save individual results or all current matches, including updates to existing pins. Export JSON to back up local edits.
+
+### On-demand photos
+
+Open a pin and select **More photos**. This sends its coordinates to Wikipedia and Panoramax for article images and nearby street imagery. Google Maps search works without a key. These previews and Google links are temporary and excluded from exports.
+
+For direct Google gallery links, enable Places API (New) and configure GOOGLE_PLACES_API_KEY as a Cloudflare Pages secret. Deploy the functions directory alongside dist using Pages Functions. Plain static hosting and Vite preview retain the search fallback. The optional server lookup uses billable Text Search for known seed IDs. Restrict the key to Places API (New), set quotas and rate-limit POST /api/venue-photos before enabling it publicly. Never put the secret in a VITE_ variable.
+
