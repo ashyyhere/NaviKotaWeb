@@ -1,4 +1,7 @@
+import "leaflet/dist/leaflet.css";
 import "./styles.css";
+import { refreshMess } from "./ui/mess";
+document.addEventListener("trackingchange", refreshMess);
 import { load, state } from "./lib/store";
 import { CATS } from "./categories";
 import { initMap, registerSidebarRefresh, renderAll } from "./map/map";
