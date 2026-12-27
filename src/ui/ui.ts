@@ -3,6 +3,8 @@ import { CATS, PRICE_LBL } from "../categories";
 import { newPlaceId, HOME_KEY, STORE_KEY, THEME_KEY, homePoi, normalize, originPos, save, state } from "../lib/store";
 import { fmtDist, hav } from "../lib/geo";
 import { SEEDS } from "../data/places";
+import { directory } from "./directory";
+import { gallery, menu, foodEditor, bindFood, saveFood } from "./food";
 import { prices, editRates, showMess, refreshMess } from "./mess";
 import { escapeHtml, stars, famous } from "./html";
 import {
@@ -125,6 +127,7 @@ export function openPanel(p: Place): void {
   const el = panel();
   el.hidden = false;
   el.innerHTML = panelHTML(p);
+  bindFood(el);
   previewRoute(p);
   const addrEl = el.querySelector<HTMLElement>("#loc-addr");
   if (addrEl) {
@@ -172,7 +175,7 @@ function panelHTML(p: Place): string {
   const openSel = `<option value="open" ${p.open ? "selected" : ""}>Open</option><option value="closed" ${
     !p.open ? "selected" : ""
   }>Closed</option>`;
-  const imgSrc = p.img || "";
+
   const status = p.open ? '<span class="open-now">Open now</span>' : '<span class="closed-now">Closed</span>';
 
   const dishesHTML = p.dishes?.length
@@ -193,25 +196,21 @@ function panelHTML(p: Place): string {
     <button class="p-close" data-act="close" aria-label="Close">×</button>
   </div>
   <div class="p-body">
+    ${gallery(p)}
     <div id="mobile-trip" class="metrics"></div>
     ${famous(p)}
-    <div id="mess-prices">${p.cat === "stay" ? prices(p) : ""}</div>
-    <div class="p-ph">
-      ${
-        imgSrc
-          ? `<img src="${escapeHtml(imgSrc)}" loading="lazy" onerror="this.remove()" alt="${escapeHtml(p.name)}">`
-          : `<div class="ph-empty"><span class="ph-letter" style="background:${catInfo.color}">${catInfo.letter}</span> No photo yet — paste an image URL below.</div>`
-      }
-    </div>
+    <div id="mess-prices">${p.cat === "stay" || p.messPricing ? prices(p) : ""}</div>
+    ${p.menu?.length ? notesHTML : ""}
+    ${menu(p)}
     <div class="status-line">
       <span class="dot ${p.open ? "open" : "closed"}"></span>
-      ${status}
+      ${p.open && !p.hours && p.menu ? "Hours unconfirmed" : status}
       ${p.price ? `<span class="badge">${PRICE_LBL[p.price]}</span>` : ""}
       ${p.hours ? `<span class="badge">${escapeHtml(p.hours)}</span>` : ""}
     </div>
     ${p.rating ? `<div class="google-rate">Google ${stars(p.rating)} ${p.rating.toFixed(1)} (${p.ratingCount ?? 0})</div>` : ""}
-    ${notesHTML}
-    ${dishesHTML}
+    ${p.menu?.length ? "" : notesHTML}
+    ${p.menu?.length ? "" : dishesHTML}
     <div class="p-sec">Location</div>
     <div class="loc">
       <div class="loc-addr" id="loc-addr">Looking up address…</div>
@@ -237,8 +236,8 @@ function panelHTML(p: Place): string {
       <div><label class="f">Notes</label></div>
     </div>
     <textarea id="ed-notes">${escapeHtml(p.notes ?? "")}</textarea>
-    <label class="f">Image URL</label>
-    <input type="text" id="ed-img" value="${escapeHtml(p.img ?? "")}" placeholder="https://…">
+    ${foodEditor(p)}
+    ${p.cat !== "stay" && !p.messPricing ? `<button class="add-plan" data-act="rates" data-id="${escapeHtml(p.id)}">Add mess plan</button>` : ""}
 
     <div class="p-sec">Reviews</div>
     ${reviewsHTML(p)}
@@ -328,7 +327,10 @@ export function handlePanelAction(act: string, id: string): void {
       const p = state.pois.find(x => x.id === id);
       if (p) editRates(p, () => {
         const box = document.getElementById("mess-prices");
-        if (box) box.innerHTML = prices(p);
+        if (box) {
+          box.innerHTML = prices(p);
+          panel().querySelector(".add-plan")?.remove();
+        }
         refreshMess();
       });
       break;
@@ -388,7 +390,7 @@ function savePlace(id: string): void {
   p.open = (document.getElementById("ed-open") as HTMLSelectElement).value === "open";
   p.price = Number((document.getElementById("ed-price") as HTMLSelectElement).value) || 0;
   p.notes = (document.getElementById("ed-notes") as HTMLTextAreaElement).value.trim();
-  p.img = (document.getElementById("ed-img") as HTMLInputElement).value.trim();
+  saveFood(p, panel());
   save();
   setMarkerIcon(id);
   regroup();
@@ -474,7 +476,11 @@ function importData(file: File): void {
         x.id = String(x.id);
       });
       const merged = new Map(state.pois.map(p => [p.id, p]));
-      for (const p of list) merged.set(p.id, normalize({...merged.get(p.id), ...p}));
+      for (const p of list) {
+        const incoming = {...merged.get(p.id), ...p};
+        if (p.messPricing && !p.messDetails) delete incoming.messDetails;
+        merged.set(p.id, normalize(incoming));
+      }
       state.pois = [...merged.values()];
       if (Object.hasOwn(data, "homeId")) {
         state.homeId = data.homeId || null;
@@ -593,9 +599,10 @@ function togglePalette(): void {
 }
 
 function dishRank(p: Place, q: string): number {
-  if (!q || !p.famousDishes) return 0;
-  if (p.famousDishes.some(d => d.toLowerCase() === q)) return 2;
-  return Number(p.famousDishes.some(d => d.toLowerCase().includes(q)));
+  if (!q) return 0;
+  const highlights = [...p.famousDishes || [], ...p.menu?.flatMap(g=>g.items.filter(i=>i.isFamous).map(i=>i.name)) || []];
+  if (highlights.some(d => d.toLowerCase() === q)) return 2;
+  return Number(highlights.some(d => d.toLowerCase().includes(q)));
 }
 
 function matches(p: Place, q: string): boolean {
@@ -605,6 +612,8 @@ function matches(p: Place, q: string): boolean {
     " " +
     (CATS[p.cat]?.label || "") +
     " " +
+    (p.communityTag || "") + " " +
+    (p.menu || []).flatMap(g => [g.category, ...g.items.map(i => i.name)]).join(" ") + " " +
     (p.dishes || []).join(" ") +
     " " +
     (p.notes || "") +
@@ -727,6 +736,11 @@ export function initUI(): void {
   document.getElementById("brand-btn")!.onclick = () => (state.selected === "about" ? closePanel() : openAbout());
   document.getElementById("open-search")!.onclick = togglePalette;
   document.getElementById("theme-btn")!.onclick = toggleTheme;
+  document.getElementById("food-btn")!.onclick = () => {
+    closeLayersSheet();
+    closePanel();
+    directory();
+  };
   document.getElementById("layers-btn")!.onclick = toggleLayersSheet;
   document.getElementById("layers-scrim")!.onclick = closeLayersSheet;
   document.getElementById("palette-close")!.onclick = closePalette;
