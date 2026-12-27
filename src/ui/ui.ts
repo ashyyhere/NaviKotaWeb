@@ -1,10 +1,12 @@
 import type { Category, Place } from "../types";
 import { CATS, PRICE_LBL } from "../categories";
-import { HOME_KEY, STORE_KEY, THEME_KEY, homePoi, normalize, originPos, save, state } from "../lib/store";
+import { newPlaceId, HOME_KEY, STORE_KEY, THEME_KEY, homePoi, normalize, originPos, save, state } from "../lib/store";
 import { fmtDist, hav } from "../lib/geo";
 import { SEEDS } from "../data/places";
-import { escapeHtml, stars } from "./html";
+import { prices, editRates, showMess, refreshMess } from "./mess";
+import { escapeHtml, stars, famous } from "./html";
 import {
+  getMap,
   addMarkerLayer,
   applyFilters,
   isVisible,
@@ -42,7 +44,7 @@ export function toggleTheme(): void {
   } catch {
     /* ignore */
   }
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", next === "light" ? "#e9ebef" : "#0b0d10");
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", next === "light" ? "#FFFDF7" : "#0b0d10");
   refreshThemeColors();
   updateThemeBtn();
 }
@@ -50,12 +52,13 @@ export function toggleTheme(): void {
 /* ---------------- layers / chips ---------------- */
 
 export function renderChips(): void {
+  refreshMess();
   const cont = document.getElementById("layer-chips")!;
   cont.innerHTML = (Object.entries(CATS) as [string, Category][])
     .map(([k, v]) => {
       const n = state.pois.filter(p => p.cat === k).length;
       const on = !!state.categoryVisible[k];
-      return `<button class="chip" type="button" data-cat="${k}" aria-pressed="${on}">
+      return `<button class="chip" style="--chip:${v.color}" type="button" data-cat="${k}" aria-pressed="${on}">
         <span class="dot" style="color:${v.color}"></span>
         <span>${v.label}</span><span class="n">${n}</span></button>`;
     })
@@ -129,6 +132,7 @@ export function openPanel(p: Place): void {
 export function openAbout(): void {
   state.selected = "about";
   const el = panel();
+  getMap().closePopup();
   el.hidden = false;
   el.innerHTML = aboutHTML();
 }
@@ -136,6 +140,7 @@ export function openAbout(): void {
 export function closePanel(): void {
   state.selected = null;
   panel().hidden = true;
+  getMap().closePopup();
 }
 
 function refreshPanel(): void {
@@ -181,6 +186,8 @@ function panelHTML(p: Place): string {
     <button class="p-close" data-act="close" aria-label="Close">×</button>
   </div>
   <div class="p-body">
+    ${famous(p)}
+    <div id="mess-prices">${p.cat === "stay" ? prices(p) : ""}</div>
     <div class="p-ph">
       ${
         imgSrc
@@ -191,7 +198,7 @@ function panelHTML(p: Place): string {
     <div class="status-line">
       <span class="dot ${p.open ? "open" : "closed"}"></span>
       ${status}
-      <span class="badge">${PRICE_LBL[p.price ?? 0] || "Free"}</span>
+      ${p.price ? `<span class="badge">${PRICE_LBL[p.price]}</span>` : ""}
       ${p.hours ? `<span class="badge">${escapeHtml(p.hours)}</span>` : ""}
     </div>
     ${p.rating ? `<div class="google-rate">Google ${stars(p.rating)} ${p.rating.toFixed(1)} (${p.ratingCount ?? 0})</div>` : ""}
@@ -207,6 +214,10 @@ function panelHTML(p: Place): string {
     )}">See listing &amp; reviews on Google ↗</a>
 
     <div class="p-sec">Edit</div>
+    <label class="f" for="ed-name">Place name</label>
+    <input id="ed-name" value="${escapeHtml(p.name)}">
+    <label class="f" for="ed-famous">Famous dishes · comma separated</label>
+    <input id="ed-famous" value="${escapeHtml(p.famousDishes?.join(", ") || "")}" placeholder="Pyaaz Kachori, Jalebi">
     <label class="f">Category</label>
     <select id="ed-cat">${opts}</select>
     <div class="p-two">
@@ -224,11 +235,11 @@ function panelHTML(p: Place): string {
     <div class="p-sec">Reviews</div>
     ${reviewsHTML(p)}
 
-    <div class="p-actions">
-      <button data-act="nav" data-id="${p.id}">Navigate</button>
-      <button class="${isHome ? "on" : ""}" data-act="home" data-id="${p.id}">${isHome ? "★ Home" : "Home"}</button>
-      <button data-act="save" data-id="${p.id}">Save</button>
-      <button class="danger" data-act="del" data-id="${p.id}">Delete</button>
+    <div class="p-actions place-actions">
+      <button data-act="nav" data-id="${escapeHtml(p.id)}">Navigate</button>
+      <button class="${isHome ? "on" : ""}" data-act="home" data-id="${escapeHtml(p.id)}">${isHome ? "★ Home" : "Home"}</button>
+      <button data-act="save" data-id="${escapeHtml(p.id)}">Save</button>
+      <button class="danger" data-act="del" data-id="${escapeHtml(p.id)}">Delete</button>
     </div>
     <div class="moved-hint">${
       state.editMode ? "Drag the pin to reposition it." : "Tip: turn on Drag mode (⌘K) to reposition pins."
@@ -301,6 +312,19 @@ function aboutHTML(): string {
 
 export function handlePanelAction(act: string, id: string): void {
   switch (act) {
+    case "mess": getMap().closePopup(); closeLayersSheet(); showMess(0); break;
+    case "tier": showMess(Number(id)); break;
+    case "locate": toggleTrack(); refreshMess(); break;
+    case "spot": openPlace(id); break;
+    case "rates": {
+      const p = state.pois.find(x => x.id === id);
+      if (p) editRates(p, () => {
+        const box = document.getElementById("mess-prices");
+        if (box) box.innerHTML = prices(p);
+        refreshMess();
+      });
+      break;
+    }
     case "close":
       closePanel();
       break;
@@ -348,6 +372,10 @@ function savePlace(id: string): void {
   const p = state.pois.find(x => x.id === id);
   if (!p) return;
   p.cat = (document.getElementById("ed-cat") as HTMLSelectElement).value as Place["cat"];
+  p.name = panel().querySelector<HTMLInputElement>("#ed-name")!.value.trim() || p.name;
+  const dishes = panel().querySelector<HTMLInputElement>("#ed-famous")!.value.split(",").map(d => d.trim()).filter(Boolean);
+  if (dishes.join(", ") !== p.famousDishes?.join(", ")) p.dishSuggested = false;
+  p.famousDishes = dishes;
   p.hours = (document.getElementById("ed-hours") as HTMLInputElement).value.trim();
   p.open = (document.getElementById("ed-open") as HTMLSelectElement).value === "open";
   p.price = Number((document.getElementById("ed-price") as HTMLSelectElement).value) || 0;
@@ -430,10 +458,20 @@ function importData(file: File): void {
       const list = Array.isArray(data) ? data : data.pois || null;
       if (!Array.isArray(list)) throw new Error("bad");
       list.forEach((x: Place) => {
-        if (!x.id) x.id = "m" + state.markerSeq++;
+        if (!x.id) x.id = newPlaceId();
+        if (!Object.hasOwn(CATS, x.cat) || typeof x.name !== "string" ||
+            !Number.isFinite(x.lat) || !Number.isFinite(x.lng)) throw new Error("Invalid place");
+        x.id = String(x.id);
       });
-      state.pois = state.pois.concat(list.map(normalize));
-      if (data && data.homeId) state.homeId = data.homeId;
+      const merged = new Map(state.pois.map(p => [p.id, p]));
+      for (const p of list) merged.set(p.id, normalize({...merged.get(p.id), ...p}));
+      state.pois = [...merged.values()];
+      if (Object.hasOwn(data, "homeId")) {
+        state.homeId = data.homeId || null;
+        if (state.homeId) localStorage.setItem(HOME_KEY, state.homeId);
+        else localStorage.removeItem(HOME_KEY);
+      }
+      closeRoute();
       save();
       renderAll();
       closePanel();
@@ -455,11 +493,13 @@ function toggleTrack(): void {
 
 function toggleAddMode(): void {
   state.addMode = !state.addMode;
+  document.body.classList.toggle("adding", state.addMode);
   setCursor(state.addMode ? "crosshair" : "");
 }
 
 function toggleDragMode(): void {
   state.editMode = !state.editMode;
+  document.body.classList.toggle("dragging", state.editMode);
   setAllDraggable(state.editMode);
   refreshPanel();
 }
@@ -483,6 +523,7 @@ function goHome(): void {
 
 function commandList(q: string): Cmd[] {
   const list: Cmd[] = [
+    { id: "mess", label: "Nearby Mess", hint: "monthly rates", run: () => showMess(0) },
     {
       id: "track",
       label: state.tracking ? "Stop tracking" : "Track location",
@@ -541,6 +582,12 @@ function togglePalette(): void {
   palette().hidden ? openPalette() : closePalette();
 }
 
+function dishRank(p: Place, q: string): number {
+  if (!q || !p.famousDishes) return 0;
+  if (p.famousDishes.some(d => d.toLowerCase() === q)) return 2;
+  return Number(p.famousDishes.some(d => d.toLowerCase().includes(q)));
+}
+
 function matches(p: Place, q: string): boolean {
   if (!q) return true;
   const hay = (
@@ -554,7 +601,7 @@ function matches(p: Place, q: string): boolean {
     " " +
     (PRICE_LBL[p.price ?? 0] || "")
   ).toLowerCase();
-  return hay.includes(q);
+  return !!dishRank(p, q) || hay.includes(q);
 }
 
 function mark(text: string, q: string): string {
@@ -567,12 +614,13 @@ function mark(text: string, q: string): string {
 function placeRow(p: Place, q: string): string {
   const dishMatch = q && p.dishes?.find(d => d.toLowerCase().includes(q));
   const dishHint = dishMatch ? ` · 🍽 ${dishMatch}` : p.dishes?.length ? ` · ${p.dishes.slice(0, 2).join(", ")}` : "";
-  const sub = `${CATS[p.cat]?.label || ""} · ${PRICE_LBL[p.price ?? 0] || "Free"}${dishHint}`;
+  const sub = `${CATS[p.cat]?.label || ""}${p.price ? " · " + PRICE_LBL[p.price] : ""}${dishHint}`;
   const meta = p.open ? '<span class="row-meta open">open</span>' : '<span class="row-meta shut">closed</span>';
-  return `<div class="row" data-id="${p.id}" role="option">
+  return `<div class="row" data-id="${escapeHtml(p.id)}" role="option">
     <span class="row-title">${mark(escapeHtml(p.name), q)}</span>
     <span class="row-sub">${escapeHtml(sub)}</span>
-    ${meta}
+    ${famous(p)}
+    ${dishRank(p,q) ? '<span class="row-meta">Famous Spot</span>' : meta}
   </div>`;
 }
 
@@ -580,7 +628,7 @@ function renderPalette(): void {
   const q = (document.getElementById("palette-input") as HTMLInputElement).value.trim().toLowerCase();
   const t0 = performance.now();
   const res = document.getElementById("palette-results")!;
-  const places = state.pois.filter(p => matches(p, q));
+  const places = state.pois.filter(p => matches(p, q)).sort((a,b) => dishRank(b,q) - dishRank(a,q));
   const cmds = commandList(q);
   cmdRuns = {};
   let html = "";
@@ -624,7 +672,7 @@ function clickRow(row: HTMLElement): void {
     return;
   }
   const c = row.dataset.cmd;
-  if (c && cmdRuns[c]) cmdRuns[c]();
+  if (c && cmdRuns[c]) { closePalette(); cmdRuns[c](); }
 }
 
 function routeSelected(): void {
@@ -652,7 +700,7 @@ function onPaletteKeydown(e: KeyboardEvent): void {
     routeSelected();
   } else if (e.key === "Enter") {
     e.preventDefault();
-    clickRow(palRows[palSelected]);
+    if (palRows[palSelected]) clickRow(palRows[palSelected]);
   }
 }
 
@@ -660,6 +708,11 @@ function onPaletteKeydown(e: KeyboardEvent): void {
 
 export function initUI(): void {
   updateThemeBtn();
+  document.addEventListener("trackingchange", () => {
+    const p = state.pois.find(x => x.id === state.selected);
+    const dist = panel().querySelector(".loc-dist");
+    if (p && dist) dist.textContent = locDistHTML(p);
+  });
 
   document.getElementById("brand-btn")!.onclick = () => (state.selected === "about" ? closePanel() : openAbout());
   document.getElementById("open-search")!.onclick = togglePalette;
@@ -713,6 +766,7 @@ export function initUI(): void {
   });
 
   document.addEventListener("keydown", e => {
+    if (document.querySelector("dialog[open]")) return;
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
       togglePalette();
