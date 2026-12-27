@@ -24,6 +24,7 @@ export function startTracking(): void {
     { enableHighAccuracy: true, maximumAge: 3000, timeout: 20000 }
   );
   state.tracking = true;
+  document.querySelector("#tools span")!.textContent = "Stop";
   state.following = true;
 }
 
@@ -31,12 +32,16 @@ export function stopTracking(): void {
   if (watchId !== null) navigator.geolocation.clearWatch(watchId);
   watchId = null;
   state.tracking = false;
+  document.querySelector("#tools span")!.textContent = "Track";
   state.following = false;
+  state.userPos = null;
   removeUserMarker();
+  document.dispatchEvent(new Event("trackingchange"));
 }
 
 function onPos(pos: GeolocationPosition): void {
   state.userPos = { lat: pos.coords.latitude, lng: pos.coords.longitude, acc: pos.coords.accuracy };
+  document.dispatchEvent(new Event("trackingchange"));
   setUserMarker(state.userPos.lat, state.userPos.lng, state.userPos.acc);
   posListeners.forEach(fn => fn({ lat: state.userPos!.lat, lng: state.userPos!.lng }));
   if (state.following) getMap().setView([state.userPos.lat, state.userPos.lng], Math.max(getMap().getZoom(), 15));
