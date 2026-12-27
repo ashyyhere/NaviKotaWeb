@@ -1,4 +1,5 @@
-name: Deploy
+name: Redeploy NaviKota to Cloudflare Pages
+run-name: "${{ github.event_name == 'workflow_dispatch' && 'Manual redeploy' || 'Deploy push' }} · ${{ github.ref_name }}"
 
 on:
   push:
@@ -14,6 +15,8 @@ concurrency:
 
 jobs:
   deploy:
+    name: Build and deploy NaviKota
+    timeout-minutes: 15
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,9 +28,11 @@ jobs:
 
       - run: npm ci
 
-      - run: npm run build
+      - name: Check TypeScript and build the site
+        run: npm test
 
-      - uses: cloudflare/wrangler-action@v3
+      - name: Publish site and Pages Functions
+        uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
