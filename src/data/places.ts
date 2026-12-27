@@ -33,7 +33,11 @@ export const SEEDS: Place[] = [
     "name": "Kota Junction (railway)",
     "lat": 25.1746,
     "lng": 75.8359,
-    "notes": "Main station. Rickshaw/autorickshaw hub for every coaching."
+    "notes": "Main station. Rickshaw/autorickshaw hub for every coaching.",
+    "images": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Kota_Junction.JPG/1280px-Kota_Junction.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ],
+    "photoCredit": "https://commons.wikimedia.org/wiki/File:Kota_Junction.JPG"
   },
   {
     "id": "s5",
@@ -41,7 +45,11 @@ export const SEEDS: Place[] = [
     "name": "Kishore Sagar",
     "lat": 25.1775,
     "lng": 75.835,
-    "notes": "Old city lake, good for evening breaks."
+    "notes": "Old city lake, good for evening breaks.",
+    "images": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kishore_Sagar%2C_Jag_mandir.jpg/1280px-Kishore_Sagar%2C_Jag_mandir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ],
+    "photoCredit": "https://commons.wikimedia.org/wiki/File:Kishore_Sagar,_Jag_mandir.jpg"
   },
   {
     "id": "s6",
@@ -57,7 +65,11 @@ export const SEEDS: Place[] = [
     "name": "Chambal Garden",
     "lat": 25.1525,
     "lng": 75.83,
-    "notes": "Riverside garden, popular jogging spot."
+    "notes": "Riverside garden, popular jogging spot.",
+    "images": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Chambal-Garden-Kota.jpeg/1280px-Chambal-Garden-Kota.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ],
+    "photoCredit": "https://commons.wikimedia.org/wiki/File:Chambal-Garden-Kota.jpeg"
   },
   {
     "id": "s8",
@@ -65,7 +77,11 @@ export const SEEDS: Place[] = [
     "name": "Seven Wonders Park",
     "lat": 25.177,
     "lng": 75.829,
-    "notes": "Park with miniature wonders of the world."
+    "notes": "Park with miniature wonders of the world.",
+    "images": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Seven_wonder_park_%2C_kota.jpg/1280px-Seven_wonder_park_%2C_kota.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ],
+    "photoCredit": "https://commons.wikimedia.org/wiki/File:Seven_wonder_park_,_kota.jpg"
   },
   {
     "id": "s9",
@@ -560,14 +576,20 @@ export const SEEDS: Place[] = [
           {
             "name": "Pyaaz Kachori",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
             "name": "Kachori",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
-            "name": "Samosa"
+            "name": "Samosa",
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       }
@@ -575,7 +597,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=1200"
   },
   {
     "id": "s40",
@@ -608,27 +632,41 @@ export const SEEDS: Place[] = [
           {
             "name": "Pyaaz Kachori",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
             "name": "Kachori",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
-            "name": "Samosa"
+            "name": "Samosa",
+            "price": "~₹25",
+            "estimated": true
           },
           {
-            "name": "Thali"
+            "name": "Thali",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Dal Tadka"
+            "name": "Dal Tadka",
+            "price": "~₹110",
+            "estimated": true
           },
           {
             "name": "Paneer",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Roti"
+            "name": "Roti",
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -637,7 +675,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=1200"
   },
   {
     "id": "s41",
@@ -665,14 +705,20 @@ export const SEEDS: Place[] = [
           {
             "name": "Kachori",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
             "name": "Pyaaz Kachori",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
-            "name": "Samosa"
+            "name": "Samosa",
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       }
@@ -680,7 +726,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=1200"
   },
   {
     "id": "s42",
@@ -713,24 +761,36 @@ export const SEEDS: Place[] = [
           {
             "name": "Masala Dosa",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Dosa",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Idli",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Sambhar"
+            "name": "Sambhar",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Sandwich"
+            "name": "Sandwich",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Maggi"
+            "name": "Maggi",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       },
@@ -739,15 +799,21 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Chai",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹20",
+            "estimated": true
           },
           {
             "name": "Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           },
           {
             "name": "Cold Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -757,7 +823,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=1200"
   },
   {
     "id": "s43",
@@ -784,21 +852,31 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Pan Pizza",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Pizza"
+            "name": "Pizza",
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Pasta"
+            "name": "Pasta",
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Garlic Bread"
+            "name": "Garlic Bread",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=1200"
   },
   {
     "id": "s44",
@@ -824,13 +902,19 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Garlic Bread",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Pizza"
+            "name": "Pizza",
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Pasta"
+            "name": "Pasta",
+            "price": "~₹110",
+            "estimated": true
           }
         ]
       }
@@ -838,7 +922,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=1200"
   },
   {
     "id": "s45",
@@ -862,12 +948,16 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "McAloo Tikki",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s46",
@@ -892,12 +982,16 @@ export const SEEDS: Place[] = [
           {
             "name": "Fried Chicken",
             "isFamous": true,
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s47",
@@ -921,12 +1015,16 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Chaat",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s48",
@@ -954,20 +1052,30 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Veg Thali",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Thali"
+            "name": "Thali",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Dal Tadka"
+            "name": "Dal Tadka",
+            "price": "~₹110",
+            "estimated": true
           },
           {
             "name": "Paneer",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Roti"
+            "name": "Roti",
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -975,7 +1083,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s49",
@@ -1003,17 +1113,25 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Dal Tadka",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Thali"
+            "name": "Thali",
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Paneer",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Roti"
+            "name": "Roti",
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -1021,7 +1139,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s50",
@@ -1050,15 +1170,21 @@ export const SEEDS: Place[] = [
           {
             "name": "Cold Coffee",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           },
           {
             "name": "Chai",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹20",
+            "estimated": true
           },
           {
             "name": "Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       },
@@ -1066,10 +1192,14 @@ export const SEEDS: Place[] = [
         "category": "Kitchen",
         "items": [
           {
-            "name": "Sandwich"
+            "name": "Sandwich",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Maggi"
+            "name": "Maggi",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -1079,7 +1209,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
   },
   {
     "id": "s51",
@@ -1108,19 +1240,27 @@ export const SEEDS: Place[] = [
           {
             "name": "Masala Chai",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹20",
+            "estimated": true
           },
           {
             "name": "Chai",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹20",
+            "estimated": true
           },
           {
             "name": "Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           },
           {
             "name": "Cold Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       },
@@ -1128,10 +1268,14 @@ export const SEEDS: Place[] = [
         "category": "Kitchen",
         "items": [
           {
-            "name": "Sandwich"
+            "name": "Sandwich",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Maggi"
+            "name": "Maggi",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -1141,7 +1285,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200"
   },
   {
     "id": "s52",
@@ -1165,12 +1311,16 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Ice Cream",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹75",
+            "estimated": true
           }
         ]
       }
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulfi.jpg?width=1200"
   },
   {
     "id": "s53",
@@ -1403,7 +1553,27 @@ export const SEEDS: Place[] = [
     "famousDishes": [
       "Special Thali"
     ],
-    "dishSuggested": true
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Rice",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "communityTag": "Local mess"
   },
   {
     "id": "s74",
@@ -1439,7 +1609,27 @@ export const SEEDS: Place[] = [
     "famousDishes": [
       "Special Thali"
     ],
-    "dishSuggested": true
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Rice",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "communityTag": "Local mess"
   },
   {
     "id": "s77",
@@ -1791,16 +1981,24 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Cheese Burger",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Burger"
+            "name": "Burger",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Fries"
+            "name": "Fries",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Loaded Fries"
+            "name": "Loaded Fries",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       },
@@ -1808,7 +2006,9 @@ export const SEEDS: Place[] = [
         "category": "Drinks",
         "items": [
           {
-            "name": "Shakes"
+            "name": "Shakes",
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -1816,7 +2016,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
     ],
-    "communityTag": "r/kota mention"
+    "communityTag": "r/kota mention",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=1200"
   },
   {
     "id": "s124",
@@ -1846,17 +2048,25 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Smash Burger",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Burger"
+            "name": "Burger",
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Chicken Burger",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Peri Peri Fries"
+            "name": "Peri Peri Fries",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       },
@@ -1865,7 +2075,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Cold Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -1874,7 +2086,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
     ],
-    "communityTag": "r/kota mention"
+    "communityTag": "r/kota mention",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=1200"
   },
   {
     "id": "s125",
@@ -1904,16 +2118,24 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Aloo Tikki Burger",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Burger"
+            "name": "Burger",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Cheese Burger"
+            "name": "Cheese Burger",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Fries"
+            "name": "Fries",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       },
@@ -1921,7 +2143,9 @@ export const SEEDS: Place[] = [
         "category": "Drinks",
         "items": [
           {
-            "name": "Shakes"
+            "name": "Shakes",
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -1929,7 +2153,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=1200"
   },
   {
     "id": "s126",
@@ -1960,23 +2186,35 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Ramen",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Noodles"
+            "name": "Noodles",
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Asian Bowl"
+            "name": "Asian Bowl",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Momos"
+            "name": "Momos",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Fried Rice"
+            "name": "Fried Rice",
+            "price": "~₹110",
+            "estimated": true
           },
           {
             "name": "Chilli Paneer",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           }
         ]
       }
@@ -1986,7 +2224,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_cream.jpg?width=900"
     ],
-    "communityTag": "r/kota mention"
+    "communityTag": "r/kota mention",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s127",
@@ -2016,16 +2256,24 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Tandoori Momos",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Momos"
+            "name": "Momos",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Kurkure Momos"
+            "name": "Kurkure Momos",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Spring Roll"
+            "name": "Spring Roll",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       },
@@ -2033,7 +2281,9 @@ export const SEEDS: Place[] = [
         "category": "Drinks",
         "items": [
           {
-            "name": "Steamed Momos"
+            "name": "Steamed Momos",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -2043,7 +2293,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kathi_roll.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=1200"
   },
   {
     "id": "s128",
@@ -2072,17 +2324,25 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Veg Momos",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Momos"
+            "name": "Momos",
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Paneer Momos",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Chutney"
+            "name": "Chutney",
+            "price": "~₹45",
+            "estimated": true
           }
         ]
       }
@@ -2090,7 +2350,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=1200"
   },
   {
     "id": "s129",
@@ -2122,11 +2384,15 @@ export const SEEDS: Place[] = [
           {
             "name": "Poha",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
             "name": "Kachori",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       },
@@ -2136,7 +2402,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Jalebi",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       },
@@ -2145,7 +2413,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Chai",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -2155,7 +2425,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=1200"
   },
   {
     "id": "s130",
@@ -2185,19 +2457,29 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Grilled Sandwich",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Sandwich"
+            "name": "Sandwich",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Paties"
+            "name": "Paties",
+            "price": "~₹45",
+            "estimated": true
           },
           {
-            "name": "Cheese Sandwich"
+            "name": "Cheese Sandwich",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Burger"
+            "name": "Burger",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -2206,7 +2488,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=1200"
   },
   {
     "id": "s131",
@@ -2236,20 +2520,30 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Pani Puri",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹45",
+            "estimated": true
           },
           {
-            "name": "Golgappa"
+            "name": "Golgappa",
+            "price": "~₹45",
+            "estimated": true
           },
           {
-            "name": "Chaat"
+            "name": "Chaat",
+            "price": "~₹45",
+            "estimated": true
           },
           {
-            "name": "Dahi Puri"
+            "name": "Dahi Puri",
+            "price": "~₹45",
+            "estimated": true
           },
           {
             "name": "Papdi Chaat",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹45",
+            "estimated": true
           }
         ]
       }
@@ -2257,7 +2551,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Dahi_puri.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200"
   },
   {
     "id": "s132",
@@ -2290,19 +2586,27 @@ export const SEEDS: Place[] = [
           {
             "name": "Kulhad Chai",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹20",
+            "estimated": true
           },
           {
             "name": "Chai",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹20",
+            "estimated": true
           },
           {
             "name": "Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           },
           {
             "name": "Cold Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       },
@@ -2310,13 +2614,19 @@ export const SEEDS: Place[] = [
         "category": "Kitchen",
         "items": [
           {
-            "name": "Maggi"
+            "name": "Maggi",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Sandwich"
+            "name": "Sandwich",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Burger"
+            "name": "Burger",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -2326,7 +2636,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200"
   },
   {
     "id": "s133",
@@ -2357,13 +2669,19 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Bun Maska",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Pasta"
+            "name": "Pasta",
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Sandwich"
+            "name": "Sandwich",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       },
@@ -2372,14 +2690,20 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Chai",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹20",
+            "estimated": true
           },
           {
-            "name": "Shakes"
+            "name": "Shakes",
+            "price": "~₹70",
+            "estimated": true
           },
           {
             "name": "Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -2389,7 +2713,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200"
   },
   {
     "id": "s134",
@@ -2421,19 +2747,29 @@ export const SEEDS: Place[] = [
           {
             "name": "Butter Chicken",
             "isFamous": true,
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Biryani"
+            "name": "Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Naan"
+            "name": "Naan",
+            "price": "~₹20",
+            "estimated": true
           },
           {
-            "name": "Dal Makhani"
+            "name": "Dal Makhani",
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Thali"
+            "name": "Thali",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -2442,7 +2778,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s135",
@@ -2474,19 +2812,29 @@ export const SEEDS: Place[] = [
           {
             "name": "Paneer Tikka",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Dal Tadka"
+            "name": "Dal Tadka",
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Thali"
+            "name": "Thali",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Naan"
+            "name": "Naan",
+            "price": "~₹20",
+            "estimated": true
           },
           {
-            "name": "Paratha"
+            "name": "Paratha",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -2494,7 +2842,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "r/kota mention"
+    "communityTag": "r/kota mention",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s136",
@@ -2525,17 +2875,25 @@ export const SEEDS: Place[] = [
           {
             "name": "Chole Bhature",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Thali"
+            "name": "Thali",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Paratha"
+            "name": "Paratha",
+            "price": "~₹90",
+            "estimated": true
           },
           {
             "name": "Paneer",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           }
         ]
       }
@@ -2544,7 +2902,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s137",
@@ -2589,21 +2949,31 @@ export const SEEDS: Place[] = [
           {
             "name": "Masala Dosa",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Dosa",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Idli",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Vada"
+            "name": "Vada",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Sambhar"
+            "name": "Sambhar",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -2612,7 +2982,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=1200"
   },
   {
     "id": "s139",
@@ -2643,14 +3015,20 @@ export const SEEDS: Place[] = [
           {
             "name": "Rava Dosa",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Dosa",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Uttapam"
+            "name": "Uttapam",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       },
@@ -2659,7 +3037,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Filter Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -2668,7 +3048,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=1200"
   },
   {
     "id": "s140",
@@ -2700,22 +3082,32 @@ export const SEEDS: Place[] = [
           {
             "name": "Benne Dosa",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Dosa",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Ghee Roast Dosa",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Idli",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Uthappam"
+            "name": "Uthappam",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       },
@@ -2725,7 +3117,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Filter Coffee",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -2735,7 +3129,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=1200"
   },
   {
     "id": "s141",
@@ -2765,19 +3161,29 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Wood Fired Pizza",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Pizza"
+            "name": "Pizza",
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Margherita"
+            "name": "Margherita",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Pasta"
+            "name": "Pasta",
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Garlic Bread"
+            "name": "Garlic Bread",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -2785,7 +3191,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=1200"
   },
   {
     "id": "s142",
@@ -2816,16 +3224,24 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Sizzler",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Pizza"
+            "name": "Pizza",
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Pasta"
+            "name": "Pasta",
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Burger"
+            "name": "Burger",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       },
@@ -2833,11 +3249,15 @@ export const SEEDS: Place[] = [
         "category": "Drinks",
         "items": [
           {
-            "name": "Shakes"
+            "name": "Shakes",
+            "price": "~₹70",
+            "estimated": true
           },
           {
             "name": "Cold Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -2847,7 +3267,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
   },
   {
     "id": "s143",
@@ -2877,17 +3299,25 @@ export const SEEDS: Place[] = [
           {
             "name": "Dal Baati Churma",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
             "name": "Dal Baati",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Rajasthani Thali"
+            "name": "Rajasthani Thali",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Gatte Ki Sabzi"
+            "name": "Gatte Ki Sabzi",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -2896,7 +3326,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Bati_Churma.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s144",
@@ -2926,17 +3358,25 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Thali",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Dal Baati",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Dal Tadka"
+            "name": "Dal Tadka",
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Roti"
+            "name": "Roti",
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -2945,7 +3385,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Bati_Churma.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s145",
@@ -2975,10 +3417,14 @@ export const SEEDS: Place[] = [
           {
             "name": "Chole Bhature",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Kulche"
+            "name": "Kulche",
+            "price": "~₹45",
+            "estimated": true
           }
         ]
       },
@@ -2986,7 +3432,9 @@ export const SEEDS: Place[] = [
         "category": "Drinks",
         "items": [
           {
-            "name": "Lassi"
+            "name": "Lassi",
+            "price": "~₹45",
+            "estimated": true
           }
         ]
       }
@@ -2994,7 +3442,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200"
   },
   {
     "id": "s146",
@@ -3024,14 +3474,20 @@ export const SEEDS: Place[] = [
           {
             "name": "Chole Bhature",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Chole",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Bhature"
+            "name": "Bhature",
+            "price": "~₹45",
+            "estimated": true
           }
         ]
       }
@@ -3039,7 +3495,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200"
   },
   {
     "id": "s147",
@@ -3070,13 +3528,19 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Cheesecake",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹75",
+            "estimated": true
           },
           {
-            "name": "Brownie"
+            "name": "Brownie",
+            "price": "~₹75",
+            "estimated": true
           },
           {
-            "name": "Cake"
+            "name": "Cake",
+            "price": "~₹75",
+            "estimated": true
           }
         ]
       },
@@ -3085,7 +3549,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       },
@@ -3093,10 +3559,14 @@ export const SEEDS: Place[] = [
         "category": "Kitchen",
         "items": [
           {
-            "name": "Pastry"
+            "name": "Pastry",
+            "price": "~₹75",
+            "estimated": true
           },
           {
-            "name": "Croissant"
+            "name": "Croissant",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -3104,7 +3574,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_cake.jpg?width=1200"
   },
   {
     "id": "s148",
@@ -3155,11 +3627,15 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Moong Dal Halwa",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
             "name": "Jalebi",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       },
@@ -3167,17 +3643,25 @@ export const SEEDS: Place[] = [
         "category": "Kitchen",
         "items": [
           {
-            "name": "Sweets"
+            "name": "Sweets",
+            "price": "~₹45",
+            "estimated": true
           },
           {
-            "name": "Mithai"
+            "name": "Mithai",
+            "price": "~₹45",
+            "estimated": true
           },
           {
             "name": "Kachori",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
-            "name": "Samosa"
+            "name": "Samosa",
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       }
@@ -3186,7 +3670,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
   },
   {
     "id": "s150",
@@ -3217,11 +3703,15 @@ export const SEEDS: Place[] = [
           {
             "name": "Doodh Jalebi",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
             "name": "Jalebi",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       },
@@ -3229,11 +3719,15 @@ export const SEEDS: Place[] = [
         "category": "Kitchen",
         "items": [
           {
-            "name": "Sweets"
+            "name": "Sweets",
+            "price": "~₹45",
+            "estimated": true
           },
           {
             "name": "Kachori",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       }
@@ -3242,7 +3736,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200"
   },
   {
     "id": "s151",
@@ -3272,14 +3768,20 @@ export const SEEDS: Place[] = [
           {
             "name": "Chicken Biryani",
             "isFamous": true,
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Biryani"
+            "name": "Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
             "name": "Fried Chicken Biryani",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           }
         ]
       }
@@ -3287,7 +3789,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900"
     ],
-    "communityTag": "r/kota mention"
+    "communityTag": "r/kota mention",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=1200"
   },
   {
     "id": "s152",
@@ -3317,17 +3821,25 @@ export const SEEDS: Place[] = [
           {
             "name": "Chicken Biryani",
             "isFamous": true,
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Biryani"
+            "name": "Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
             "name": "Mutton Biryani",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Kebab"
+            "name": "Kebab",
+            "price": "~₹180",
+            "estimated": true
           }
         ]
       }
@@ -3336,7 +3848,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=1200"
   },
   {
     "id": "s153",
@@ -3366,17 +3880,25 @@ export const SEEDS: Place[] = [
           {
             "name": "Chicken Biryani",
             "isFamous": true,
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Biryani"
+            "name": "Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
             "name": "Chicken Kebab",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Seekh Kebab"
+            "name": "Seekh Kebab",
+            "price": "~₹180",
+            "estimated": true
           }
         ]
       }
@@ -3385,7 +3907,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=1200"
   },
   {
     "id": "s154",
@@ -3415,21 +3939,31 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Dum Biryani",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Biryani"
+            "name": "Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
             "name": "Chicken Tikka",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Kebabs"
+            "name": "Kebabs",
+            "price": "~₹180",
+            "estimated": true
           },
           {
             "name": "Butter Chicken",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           }
         ]
       }
@@ -3438,7 +3972,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=1200"
   },
   {
     "id": "s155",
@@ -3469,21 +4005,31 @@ export const SEEDS: Place[] = [
           {
             "name": "Handi Meat",
             "isFamous": true,
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Biryani"
+            "name": "Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
             "name": "Chicken Biryani",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
             "name": "Champaran Mutton",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Roti"
+            "name": "Roti",
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -3491,7 +4037,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s156",
@@ -3521,20 +4069,30 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Hyderabadi Biryani",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Biryani"
+            "name": "Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Lucknowi Biryani"
+            "name": "Lucknowi Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
             "name": "Paneer Biryani",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Gulab Jamun"
+            "name": "Gulab Jamun",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -3542,7 +4100,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=1200"
   },
   {
     "id": "s157",
@@ -3572,17 +4132,25 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Whopper",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Burger"
+            "name": "Burger",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Fries"
+            "name": "Fries",
+            "price": "~₹90",
+            "estimated": true
           },
           {
             "name": "Chicken Burger",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       },
@@ -3590,7 +4158,9 @@ export const SEEDS: Place[] = [
         "category": "Drinks",
         "items": [
           {
-            "name": "Shakes"
+            "name": "Shakes",
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -3598,7 +4168,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=1200"
   },
   {
     "id": "s158",
@@ -3628,13 +4200,19 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "McAloo Tikki",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Burger"
+            "name": "Burger",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Fries"
+            "name": "Fries",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       },
@@ -3643,10 +4221,14 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Cold Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           },
           {
-            "name": "Shakes"
+            "name": "Shakes",
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -3655,7 +4237,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s159",
@@ -3685,16 +4269,24 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Cheese Burger",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Burger"
+            "name": "Burger",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Fries"
+            "name": "Fries",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Wraps"
+            "name": "Wraps",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       },
@@ -3702,7 +4294,9 @@ export const SEEDS: Place[] = [
         "category": "Drinks",
         "items": [
           {
-            "name": "Shakes"
+            "name": "Shakes",
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -3710,7 +4304,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
     ],
-    "communityTag": "r/kota mention"
+    "communityTag": "r/kota mention",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=1200"
   },
   {
     "id": "s160",
@@ -3740,21 +4336,31 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Zinger Burger",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Burger"
+            "name": "Burger",
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Fried Chicken",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹90",
+            "estimated": true
           },
           {
             "name": "Chicken Burger",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Fries"
+            "name": "Fries",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -3762,7 +4368,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=1200"
   },
   {
     "id": "s161",
@@ -3792,16 +4400,24 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Margherita",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Pizza"
+            "name": "Pizza",
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Garlic Bread"
+            "name": "Garlic Bread",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Pasta"
+            "name": "Pasta",
+            "price": "~₹110",
+            "estimated": true
           }
         ]
       },
@@ -3809,7 +4425,9 @@ export const SEEDS: Place[] = [
         "category": "Desserts",
         "items": [
           {
-            "name": "Choco Lava Cake"
+            "name": "Choco Lava Cake",
+            "price": "~₹75",
+            "estimated": true
           }
         ]
       }
@@ -3817,7 +4435,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=1200"
   },
   {
     "id": "s162",
@@ -3846,16 +4466,24 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Cheese Burst Pizza",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Pizza"
+            "name": "Pizza",
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Garlic Bread"
+            "name": "Garlic Bread",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Pasta"
+            "name": "Pasta",
+            "price": "~₹110",
+            "estimated": true
           }
         ]
       }
@@ -3863,7 +4491,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=1200"
   },
   {
     "id": "s163",
@@ -3892,16 +4522,24 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Pan Pizza",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Pizza"
+            "name": "Pizza",
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Garlic Bread"
+            "name": "Garlic Bread",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Pasta"
+            "name": "Pasta",
+            "price": "~₹110",
+            "estimated": true
           }
         ]
       }
@@ -3909,7 +4547,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=1200"
   },
   {
     "id": "s164",
@@ -3939,16 +4579,24 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Burger",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Pizza"
+            "name": "Pizza",
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Pasta"
+            "name": "Pasta",
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Sandwich"
+            "name": "Sandwich",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       },
@@ -3956,7 +4604,9 @@ export const SEEDS: Place[] = [
         "category": "Drinks",
         "items": [
           {
-            "name": "Shakes"
+            "name": "Shakes",
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -3966,7 +4616,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=1200"
   },
   {
     "id": "s165",
@@ -3996,16 +4648,24 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Kurkure Momos",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Momos"
+            "name": "Momos",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Fried Momos"
+            "name": "Fried Momos",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Noodles"
+            "name": "Noodles",
+            "price": "~₹110",
+            "estimated": true
           }
         ]
       },
@@ -4013,7 +4673,9 @@ export const SEEDS: Place[] = [
         "category": "Drinks",
         "items": [
           {
-            "name": "Steamed Momos"
+            "name": "Steamed Momos",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -4023,7 +4685,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hakka_Noodles.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=1200"
   },
   {
     "id": "s166",
@@ -4052,16 +4716,24 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Tandoori Momos",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Momos"
+            "name": "Momos",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Afghani Momos"
+            "name": "Afghani Momos",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Spring Roll"
+            "name": "Spring Roll",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -4070,7 +4742,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kathi_roll.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=1200"
   },
   {
     "id": "s167",
@@ -4101,23 +4775,35 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Noodles",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Momos"
+            "name": "Momos",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Ramen"
+            "name": "Ramen",
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Fried Rice"
+            "name": "Fried Rice",
+            "price": "~₹110",
+            "estimated": true
           },
           {
             "name": "Chilli Paneer",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Manchurian"
+            "name": "Manchurian",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -4127,7 +4813,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_cream.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Hakka_Noodles.jpg?width=1200"
   },
   {
     "id": "s168",
@@ -4157,20 +4845,30 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Dum Biryani",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Biryani"
+            "name": "Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
             "name": "Chicken Biryani",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Veg Biryani"
+            "name": "Veg Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Kebab"
+            "name": "Kebab",
+            "price": "~₹180",
+            "estimated": true
           }
         ]
       }
@@ -4179,7 +4877,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=1200"
   },
   {
     "id": "s169",
@@ -4209,17 +4909,25 @@ export const SEEDS: Place[] = [
           {
             "name": "Chicken Biryani",
             "isFamous": true,
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Biryani"
+            "name": "Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
             "name": "Paneer Biryani",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Dum Biryani"
+            "name": "Dum Biryani",
+            "price": "~₹180",
+            "estimated": true
           }
         ]
       }
@@ -4227,7 +4935,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=1200"
   },
   {
     "id": "s170",
@@ -4257,17 +4967,25 @@ export const SEEDS: Place[] = [
           {
             "name": "Roasted Chicken",
             "isFamous": true,
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Biryani"
+            "name": "Biryani",
+            "price": "~₹180",
+            "estimated": true
           },
           {
             "name": "Chicken Biryani",
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           },
           {
-            "name": "Roll"
+            "name": "Roll",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -4276,7 +4994,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kathi_roll.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=1200"
   },
   {
     "id": "s171",
@@ -4306,14 +5026,20 @@ export const SEEDS: Place[] = [
           {
             "name": "Dal Kachori",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
             "name": "Kachori",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
-            "name": "Samosa"
+            "name": "Samosa",
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       }
@@ -4321,7 +5047,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
     ],
-    "communityTag": "r/kota mention"
+    "communityTag": "r/kota mention",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=1200"
   },
   {
     "id": "s172",
@@ -4352,14 +5080,20 @@ export const SEEDS: Place[] = [
           {
             "name": "Pyaaz Kachori",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
             "name": "Kachori",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
-            "name": "Samosa"
+            "name": "Samosa",
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       },
@@ -4368,7 +5102,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Jalebi",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       }
@@ -4377,7 +5113,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=1200"
   },
   {
     "id": "s173",
@@ -4408,14 +5146,20 @@ export const SEEDS: Place[] = [
           {
             "name": "Kachori",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
-            "name": "Samosa"
+            "name": "Samosa",
+            "price": "~₹25",
+            "estimated": true
           },
           {
             "name": "Poha",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       },
@@ -4424,7 +5168,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Chai",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -4434,7 +5180,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=1200"
   },
   {
     "id": "s174",
@@ -4464,18 +5212,26 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Mirchi Bada",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹45",
+            "estimated": true
           },
           {
             "name": "Kachori",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
             "name": "Pyaaz Kachori",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
-            "name": "Samosa"
+            "name": "Samosa",
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       },
@@ -4484,7 +5240,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Jalebi",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       }
@@ -4493,7 +5251,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900"
     ],
-    "communityTag": "r/kota mention"
+    "communityTag": "r/kota mention",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
   },
   {
     "id": "s175",
@@ -4525,22 +5285,32 @@ export const SEEDS: Place[] = [
           {
             "name": "Masala Dosa",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Dosa",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Paper Dosa",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Idli",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Uttapam"
+            "name": "Uttapam",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -4549,7 +5319,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=1200"
   },
   {
     "id": "s176",
@@ -4580,17 +5352,25 @@ export const SEEDS: Place[] = [
           {
             "name": "Dosa",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Idli",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Vada"
+            "name": "Vada",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Uttapam"
+            "name": "Uttapam",
+            "price": "~₹90",
+            "estimated": true
           }
         ]
       }
@@ -4599,7 +5379,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=1200"
   },
   {
     "id": "s177",
@@ -4630,17 +5412,25 @@ export const SEEDS: Place[] = [
           {
             "name": "Dal Baati",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Thali"
+            "name": "Thali",
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Paneer",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Roti"
+            "name": "Roti",
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -4649,7 +5439,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Bati_Churma.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "r/kota mention"
+    "communityTag": "r/kota mention",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s178",
@@ -4679,17 +5471,25 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Dal Makhani",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Thali"
+            "name": "Thali",
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Paneer Tikka",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Naan"
+            "name": "Naan",
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -4697,7 +5497,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s179",
@@ -4728,20 +5530,30 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Dal Tadka",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Paratha"
+            "name": "Paratha",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Thali"
+            "name": "Thali",
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Paneer",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Naan"
+            "name": "Naan",
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -4749,7 +5561,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s180",
@@ -4780,20 +5594,30 @@ export const SEEDS: Place[] = [
           {
             "name": "Dal Baati Churma",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
             "name": "Dal Baati",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           },
           {
-            "name": "Gatte Ki Sabzi"
+            "name": "Gatte Ki Sabzi",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Ker Sangri"
+            "name": "Ker Sangri",
+            "price": "~₹90",
+            "estimated": true
           },
           {
-            "name": "Thali"
+            "name": "Thali",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -4802,7 +5626,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Bati_Churma.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "s181",
@@ -4834,14 +5660,20 @@ export const SEEDS: Place[] = [
           {
             "name": "Cold Coffee",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           },
           {
             "name": "Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           },
           {
-            "name": "Shakes"
+            "name": "Shakes",
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       },
@@ -4849,7 +5681,9 @@ export const SEEDS: Place[] = [
         "category": "Desserts",
         "items": [
           {
-            "name": "Brownie"
+            "name": "Brownie",
+            "price": "~₹75",
+            "estimated": true
           }
         ]
       },
@@ -4857,10 +5691,14 @@ export const SEEDS: Place[] = [
         "category": "Kitchen",
         "items": [
           {
-            "name": "Sandwich"
+            "name": "Sandwich",
+            "price": "~₹80",
+            "estimated": true
           },
           {
-            "name": "Burger"
+            "name": "Burger",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -4870,7 +5708,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
   },
   {
     "id": "s182",
@@ -4900,11 +5740,15 @@ export const SEEDS: Place[] = [
           {
             "name": "Cold Coffee",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           },
           {
             "name": "Coffee",
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       },
@@ -4912,7 +5756,9 @@ export const SEEDS: Place[] = [
         "category": "Desserts",
         "items": [
           {
-            "name": "Brownie"
+            "name": "Brownie",
+            "price": "~₹75",
+            "estimated": true
           }
         ]
       },
@@ -4920,7 +5766,9 @@ export const SEEDS: Place[] = [
         "category": "Kitchen",
         "items": [
           {
-            "name": "Sandwich"
+            "name": "Sandwich",
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -4929,7 +5777,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
   },
   {
     "id": "s183",
@@ -4959,10 +5809,14 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Kulfi",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹75",
+            "estimated": true
           },
           {
-            "name": "Ice Cream"
+            "name": "Ice Cream",
+            "price": "~₹75",
+            "estimated": true
           }
         ]
       },
@@ -4970,10 +5824,14 @@ export const SEEDS: Place[] = [
         "category": "Kitchen",
         "items": [
           {
-            "name": "Falooda"
+            "name": "Falooda",
+            "price": "~₹45",
+            "estimated": true
           },
           {
-            "name": "Rabri"
+            "name": "Rabri",
+            "price": "~₹45",
+            "estimated": true
           }
         ]
       }
@@ -4981,7 +5839,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_cream.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulfi.jpg?width=1200"
   },
   {
     "id": "s184",
@@ -5010,10 +5870,14 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Ice Cream",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹75",
+            "estimated": true
           },
           {
-            "name": "Brownie"
+            "name": "Brownie",
+            "price": "~₹75",
+            "estimated": true
           }
         ]
       },
@@ -5021,7 +5885,9 @@ export const SEEDS: Place[] = [
         "category": "Drinks",
         "items": [
           {
-            "name": "Shakes"
+            "name": "Shakes",
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -5029,7 +5895,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_cream.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulfi.jpg?width=1200"
   },
   {
     "id": "food-1",
@@ -5053,12 +5921,16 @@ export const SEEDS: Place[] = [
           {
             "name": "Daal Kachori",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           },
           {
             "name": "Mini Kachori",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       }
@@ -5066,7 +5938,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=1200"
   },
   {
     "id": "food-2",
@@ -5090,7 +5964,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Poha",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       },
@@ -5100,7 +5976,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Jalebi",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       }
@@ -5109,7 +5987,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=1200"
   },
   {
     "id": "food-3",
@@ -5132,7 +6012,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Poha",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹25",
+            "estimated": true
           }
         ]
       }
@@ -5140,7 +6022,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=1200"
   },
   {
     "id": "food-4",
@@ -5163,11 +6047,15 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Grilled Sandwich",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Cheese Sandwich",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -5175,7 +6063,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=1200"
   },
   {
     "id": "food-5",
@@ -5197,7 +6087,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Sandwich",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -5205,7 +6097,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=1200"
   },
   {
     "id": "food-6",
@@ -5226,7 +6120,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Momos",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -5234,7 +6130,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Momos_in_plate.jpg?width=1200"
   },
   {
     "id": "food-7",
@@ -5258,12 +6156,16 @@ export const SEEDS: Place[] = [
           {
             "name": "Garlic Chicken Roll",
             "isFamous": true,
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Chilli Chicken Roll",
             "isFamous": true,
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -5271,7 +6173,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kathi_roll.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=1200"
   },
   {
     "id": "food-8",
@@ -5295,11 +6199,15 @@ export const SEEDS: Place[] = [
           {
             "name": "Pav Bhaji",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Pulav",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹45",
+            "estimated": true
           }
         ]
       }
@@ -5307,7 +6215,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Pav_Bhaji.JPG?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200"
   },
   {
     "id": "food-9",
@@ -5331,11 +6241,15 @@ export const SEEDS: Place[] = [
           {
             "name": "Dahi Papdi",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹45",
+            "estimated": true
           },
           {
             "name": "Chaat",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹45",
+            "estimated": true
           }
         ]
       }
@@ -5343,7 +6257,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Dahi_puri.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200"
   },
   {
     "id": "food-10",
@@ -5365,7 +6281,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Dosa",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -5373,7 +6291,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=1200"
   },
   {
     "id": "food-11",
@@ -5395,12 +6315,16 @@ export const SEEDS: Place[] = [
           {
             "name": "Vada Pav",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹45",
+            "estimated": true
           }
         ]
       }
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200"
   },
   {
     "id": "food-12",
@@ -5422,12 +6346,16 @@ export const SEEDS: Place[] = [
           {
             "name": "Bhelpuri",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹45",
+            "estimated": true
           }
         ]
       }
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200"
   },
   {
     "id": "food-13",
@@ -5466,7 +6394,10 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Kathi_roll.jpg?width=900"
     ],
-    "communityTag": "Quick bites"
+    "communityTag": "Quick bites",
+    "menuStatus": "Verified",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=1200",
+    "sourceUrl": "https://www.swiggy.com/city/kota/rolls-station-talwandi-new-jawahar-nagar-talwandi-rest844541"
   },
   {
     "id": "food-14",
@@ -5488,7 +6419,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Pizza",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹180",
+            "estimated": true
           }
         ]
       }
@@ -5496,7 +6429,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=1200"
   },
   {
     "id": "food-15",
@@ -5520,7 +6455,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Sizzling Brownie",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹75",
+            "estimated": true
           },
           {
             "name": "Brownie With Icecream",
@@ -5534,7 +6471,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Half & Half Noodles",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹110",
+            "estimated": true
           }
         ]
       }
@@ -5543,7 +6482,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Hakka_Noodles.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Ice_cream.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Hakka_Noodles.jpg?width=1200"
   },
   {
     "id": "food-16",
@@ -5569,12 +6510,16 @@ export const SEEDS: Place[] = [
           {
             "name": "Bafla Bowls",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
             "name": "Thatte Idli",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹90",
+            "estimated": true
           },
           {
             "name": "Ghee Podi Thatte Idly",
@@ -5592,7 +6537,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambar.JPG?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=1200"
   },
   {
     "id": "food-17",
@@ -5615,7 +6562,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Cold Coffee",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -5623,7 +6572,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
   },
   {
     "id": "food-18",
@@ -5645,12 +6596,16 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Pasta",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹110",
+            "estimated": true
           }
         ]
       }
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
   },
   {
     "id": "food-19",
@@ -5673,7 +6628,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Chai",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -5681,7 +6638,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200"
   },
   {
     "id": "food-20",
@@ -5704,7 +6663,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Coffee",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -5712,7 +6673,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
   },
   {
     "id": "food-21",
@@ -5733,7 +6696,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Pizza",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹180",
+            "estimated": true
           }
         ]
       }
@@ -5741,7 +6706,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=1200"
   },
   {
     "id": "food-22",
@@ -5764,7 +6731,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Coffee",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -5772,7 +6741,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
   },
   {
     "id": "food-23",
@@ -5796,12 +6767,16 @@ export const SEEDS: Place[] = [
           {
             "name": "Tea",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹20",
+            "estimated": true
           },
           {
             "name": "Coffee",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹70",
+            "estimated": true
           }
         ]
       }
@@ -5810,7 +6785,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=900"
     ],
-    "communityTag": "Café break"
+    "communityTag": "Café break",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200"
   },
   {
     "id": "food-24",
@@ -5834,11 +6811,15 @@ export const SEEDS: Place[] = [
           {
             "name": "Chole Bhature",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Naan with Gravy",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -5846,7 +6827,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
   },
   {
     "id": "food-25",
@@ -5870,11 +6853,15 @@ export const SEEDS: Place[] = [
           {
             "name": "Chole Bhature",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Naan with Gravy",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹20",
+            "estimated": true
           }
         ]
       }
@@ -5882,7 +6869,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-26",
@@ -5904,7 +6893,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Chole Bhature",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -5912,7 +6903,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Chole_Bhature.JPG?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
   },
   {
     "id": "food-27",
@@ -5935,12 +6928,16 @@ export const SEEDS: Place[] = [
           {
             "name": "Handi Meat",
             "isFamous": true,
-            "isVeg": false
+            "isVeg": false,
+            "price": "~₹180",
+            "estimated": true
           }
         ]
       }
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-28",
@@ -5962,7 +6959,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Kebab",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹180",
+            "estimated": true
           }
         ]
       }
@@ -5970,7 +6969,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-29",
@@ -5992,7 +6993,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Kebab",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹180",
+            "estimated": true
           }
         ]
       }
@@ -6000,7 +7003,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Seekh_Kabab.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-30",
@@ -6022,7 +7027,9 @@ export const SEEDS: Place[] = [
           {
             "name": "Dal Baati",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹110",
+            "estimated": true
           }
         ]
       }
@@ -6030,7 +7037,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Dal_Bati_Churma.jpg?width=900"
     ],
-    "communityTag": "Meal stop"
+    "communityTag": "Meal stop",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-31",
@@ -6055,7 +7064,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Thali",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -6063,7 +7074,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "r/kota mention"
+    "communityTag": "r/kota mention",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-32",
@@ -6089,7 +7102,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Thali",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -6097,7 +7112,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Student mess"
+    "communityTag": "Student mess",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-33",
@@ -6122,7 +7139,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Thali",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -6130,7 +7149,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "r/kota mention"
+    "communityTag": "r/kota mention",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-34",
@@ -6157,11 +7178,15 @@ export const SEEDS: Place[] = [
           {
             "name": "Litti Chokha",
             "isFamous": true,
-            "isVeg": true
+            "isVeg": true,
+            "price": "~₹80",
+            "estimated": true
           },
           {
             "name": "Thali",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -6170,7 +7195,9 @@ export const SEEDS: Place[] = [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Litti_Chokha.jpg?width=900",
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Student mess"
+    "communityTag": "Student mess",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-35",
@@ -6192,7 +7219,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Thali",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -6200,7 +7229,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Student mess"
+    "communityTag": "Student mess",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-36",
@@ -6222,7 +7253,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Thali",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -6230,7 +7263,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Student mess"
+    "communityTag": "Student mess",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-37",
@@ -6252,7 +7287,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Thali",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -6260,7 +7297,9 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Student mess"
+    "communityTag": "Student mess",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
   },
   {
     "id": "food-38",
@@ -6282,7 +7321,9 @@ export const SEEDS: Place[] = [
         "items": [
           {
             "name": "Thali",
-            "isFamous": true
+            "isFamous": true,
+            "price": "~₹80",
+            "estimated": true
           }
         ]
       }
@@ -6290,6 +7331,4579 @@ export const SEEDS: Place[] = [
     "images": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=900"
     ],
-    "communityTag": "Student mess"
+    "communityTag": "Student mess",
+    "menuStatus": "Estimated Menu",
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-1",
+    "name": "Cafe 4 U · Coral Park Baran road",
+    "cat": "cafe",
+    "lat": 25.1735,
+    "lng": 75.903,
+    "communityTag": "Café break",
+    "sourceUrl": "https://indiarestros.com/r/cafe-4-u-kota-industrial-area-kdf2eq5h25",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-2",
+    "name": "The Coffee Shop · Coral Park Baran road",
+    "cat": "cafe",
+    "lat": 25.1735,
+    "lng": 75.903,
+    "communityTag": "Café break",
+    "sourceUrl": "https://magicpin.in/Kota/Naya-Nohra/Restaurant/The-Coffee-Shop/store/1778061",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-3",
+    "name": "The Coffee Concept · Mahaveer Nagar III",
+    "cat": "cafe",
+    "lat": 25.132,
+    "lng": 75.828,
+    "communityTag": "Café break",
+    "sourceUrl": "https://www.freelistingindia.in/listings/the-coffee-concept-kota-best-coffee-shop-in-kota",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-4",
+    "name": "Sahu Mess and Tiffin Center · Dadabari",
+    "cat": "stay",
+    "lat": 25.155,
+    "lng": 75.828,
+    "communityTag": "Local mess",
+    "sourceUrl": "https://magicpin.in/Kota/Dadabari/Restaurant/Sahu-Mess-And-Tiffin-Center/store/902649",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Rice",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Veg Thali"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-5",
+    "name": "Happy Bakers · Dadabari",
+    "cat": "streetfood",
+    "lat": 25.155,
+    "lng": 75.828,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://magicpin.in/Kota/Dadabari/Restaurant/Happy-Bakers/store/8cb0ac",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Bakery",
+        "items": [
+          {
+            "name": "Chocolate Pastry",
+            "price": "₹70",
+            "isFamous": true
+          },
+          {
+            "name": "Brownie",
+            "price": "₹90",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Chocolate Pastry"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_cake.jpg?width=1200"
+  },
+  {
+    "id": "sector-6",
+    "name": "Krishna Sheesh Mahal · Dadabari",
+    "cat": "cafe",
+    "lat": 25.155,
+    "lng": 75.828,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://indiarestros.com/r/krishna-sheesh-mahal-dadabari-39zgqy3ar1",
+    "notes": "North Indian, pizza and Chinese cafe. Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-7",
+    "name": "Badnaam Bawarchi · Dadabari",
+    "cat": "restaurant",
+    "lat": 25.155,
+    "lng": 75.828,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://wanderlog.com/place/details/10814667/badnaam-bawarchi-a-rooftop-caf%C3%A9",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-8",
+    "name": "Tomatino Cafe · Dadabari",
+    "cat": "cafe",
+    "lat": 25.155,
+    "lng": 75.828,
+    "communityTag": "Café break",
+    "sourceUrl": "https://wanderlog.com/place/details/17356904/tomatino-cafe",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-9",
+    "name": "Aahar Open Mess · Kunhadi Landmark city",
+    "cat": "stay",
+    "lat": 25.197,
+    "lng": 75.815,
+    "communityTag": "Local mess",
+    "sourceUrl": "https://aaharopenmess.in/",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Rice",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Veg Thali"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-10",
+    "name": "Trippin’ Cafe · Kunhadi Landmark city",
+    "cat": "cafe",
+    "lat": 25.197,
+    "lng": 75.815,
+    "communityTag": "Café break",
+    "sourceUrl": "https://restaurants.com.in/kota/restaurant/trippin-cafe-in-ladpura",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-11",
+    "name": "Radhe Fresh Corner · Kunhadi Landmark city",
+    "cat": "streetfood",
+    "lat": 25.197,
+    "lng": 75.815,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://indiarestros.com/r/radhe-fresh-corner-ladpura-jy5qppy8yj",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200"
+  },
+  {
+    "id": "sector-12",
+    "name": "Swad Chai Ka · Kunhadi Landmark city",
+    "cat": "cafe",
+    "lat": 25.197,
+    "lng": 75.815,
+    "communityTag": "Café break",
+    "sourceUrl": "https://wanderlog.com/place/details/11883167/swad-chai-ka",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Tea break",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "price": "₹15",
+            "isFamous": true
+          },
+          {
+            "name": "Bun Maska",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Chai"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200"
+  },
+  {
+    "id": "sector-13",
+    "name": "Monalisa Veg Restaurant (Pakwan Dhaba) · Borkhera",
+    "cat": "restaurant",
+    "lat": 25.179,
+    "lng": 75.885,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://wanderlog.com/place/details/10660627",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-14",
+    "name": "RR Hotel Restaurant & Bakery · Borkhera",
+    "cat": "restaurant",
+    "lat": 25.179,
+    "lng": 75.885,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://www.google.com/travel/hotels/entity/ChkI05H2pufY0tAVGg0vZy8xMXlxNV96MG5xEAE",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Bakery",
+        "items": [
+          {
+            "name": "Chocolate Pastry",
+            "price": "₹70",
+            "isFamous": true
+          },
+          {
+            "name": "Brownie",
+            "price": "₹90",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Chocolate Pastry"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_cake.jpg?width=1200"
+  },
+  {
+    "id": "sector-15",
+    "name": "The Bloom Bakery and Cafe · Borkhera",
+    "cat": "cafe",
+    "lat": 25.179,
+    "lng": 75.885,
+    "communityTag": "Café break",
+    "sourceUrl": "https://www.swiggy.com/city/kota/the-bloom-bakery-and-cafe-borkheda-rest1456842",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Bakery",
+        "items": [
+          {
+            "name": "Chocolate Pastry",
+            "price": "₹70",
+            "isFamous": true
+          },
+          {
+            "name": "Brownie",
+            "price": "₹90",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Chocolate Pastry"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_cake.jpg?width=1200"
+  },
+  {
+    "id": "sector-16",
+    "name": "Beठk Cafe & Restaurant · Borkhera",
+    "cat": "cafe",
+    "lat": 25.179,
+    "lng": 75.885,
+    "communityTag": "Café break",
+    "sourceUrl": "https://bizdir24.com/v/in/cafes-in-kota-rj/MTI3MjY3",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-17",
+    "name": "Shere Punjab Restaurant and Mess · Talwandi Circle",
+    "cat": "stay",
+    "lat": 25.1476,
+    "lng": 75.8461,
+    "communityTag": "Local mess",
+    "sourceUrl": "https://indiarestros.com/r/shere-punjab-restaurant-and-mess-talwandi-631j9khftg",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Rice",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Veg Thali"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-18",
+    "name": "BMB Sweets Namkeen and Fast Foods · Talwandi Circle",
+    "cat": "streetfood",
+    "lat": 25.1476,
+    "lng": 75.8461,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://indiarestros.com/r/bmb-sweets-namkeen-and-fast-foods-talwandi-0qg7dk3r7z",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Jalebi",
+            "price": "₹35",
+            "isFamous": true
+          },
+          {
+            "name": "Gulab Jamun",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Jalebi"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
+  },
+  {
+    "id": "sector-19",
+    "name": "Pandit Ji Juice Center · Talwandi Circle",
+    "cat": "streetfood",
+    "lat": 25.1476,
+    "lng": 75.8461,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://indiarestros.com/r/pandit-ji-juice-center-talwandi-v1p3bmhfjf",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Mosambi Juice",
+            "price": "₹50",
+            "isFamous": true
+          },
+          {
+            "name": "Banana Shake",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Mosambi Juice"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Orange_juice_1.jpg?width=1200"
+  },
+  {
+    "id": "sector-20",
+    "name": "Samanvaya Mess · Indra Vihar",
+    "cat": "stay",
+    "lat": 25.142,
+    "lng": 75.839,
+    "communityTag": "Local mess",
+    "sourceUrl": "https://www.asklaila.com/listing/Kota/indra-vihar/samanvaya-mess/qVvwvrFN/",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Rice",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Veg Thali"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-21",
+    "name": "Keys Cafe · New Rajeev Gandhi Nagar",
+    "cat": "cafe",
+    "lat": 25.14,
+    "lng": 75.842,
+    "communityTag": "Café break",
+    "sourceUrl": "https://www.swiggy.com/restaurants/kota/rajeev-gandhi-nagar/keys-cafe-1250992/dineout",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-22",
+    "name": "Sitevi Cafe & Restaurant · New Rajeev Gandhi Nagar",
+    "cat": "cafe",
+    "lat": 25.14,
+    "lng": 75.842,
+    "communityTag": "Café break",
+    "sourceUrl": "https://www.swiggy.com/restaurants/kota/rajeev-gandhi-nagar/sitevi-cafe-restaurant-1273564/dineout",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-23",
+    "name": "Siddharth Sweets & Namkeen · Old Rajeev Gandhi Nagar Safalya",
+    "cat": "streetfood",
+    "lat": 25.141,
+    "lng": 75.843,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://indiarestros.com/r/siddharth-sweets-and-namkeen-rangbari-ght1tv34f1",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Jalebi",
+            "price": "₹35",
+            "isFamous": true
+          },
+          {
+            "name": "Gulab Jamun",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Jalebi"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
+  },
+  {
+    "id": "sector-24",
+    "name": "Food Castle Cafe · Old Rajeev Gandhi Nagar Safalya",
+    "cat": "cafe",
+    "lat": 25.141,
+    "lng": 75.843,
+    "communityTag": "Café break",
+    "sourceUrl": "https://indiarestros.com/r/food-castle-cafe-rangbari-frxr9m931y",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-25",
+    "name": "Shankar Petha Bhandar · Vigyan Nagar",
+    "cat": "streetfood",
+    "lat": 25.152,
+    "lng": 75.856,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://indiarestros.com/r/shankar-petha-bhandar-kota-vigyan-nagar-ss4h5g9ynd",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Agra Petha",
+            "price": "₹40",
+            "isFamous": true
+          },
+          {
+            "name": "Kesar Petha",
+            "price": "₹55",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Agra Petha"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Petha.jpg?width=1200"
+  },
+  {
+    "id": "sector-26",
+    "name": "BMB Sweets and Namkeen · Vigyan Nagar",
+    "cat": "streetfood",
+    "lat": 25.152,
+    "lng": 75.856,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://indiarestros.com/r/b-m-b-sweets-sweets-and-namkeen-vigyan-nagar-hmgy21zvrv",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Jalebi",
+            "price": "₹35",
+            "isFamous": true
+          },
+          {
+            "name": "Gulab Jamun",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Jalebi"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
+  },
+  {
+    "id": "sector-27",
+    "name": "The Dessert Culture · Vigyan Nagar",
+    "cat": "streetfood",
+    "lat": 25.152,
+    "lng": 75.856,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://indiarestros.com/r/the-dessert-culture-rk-puram-e-6hksgz4dny",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Bakery",
+        "items": [
+          {
+            "name": "Chocolate Pastry",
+            "price": "₹70",
+            "isFamous": true
+          },
+          {
+            "name": "Brownie",
+            "price": "₹90",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Chocolate Pastry"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_cake.jpg?width=1200"
+  },
+  {
+    "id": "sector-28",
+    "name": "Sonachi The House of Food (Open Mess) · Mahaveer Nagar 1",
+    "cat": "stay",
+    "lat": 25.137,
+    "lng": 75.842,
+    "communityTag": "Local mess",
+    "sourceUrl": "https://indiarestros.com/r/sonachi-the-house-of-food-open-mess-only-veg-indraprastha-in-ap336sq084",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Rice",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Veg Thali"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-29",
+    "name": "Punjabi Thali Bazaar · Mahaveer Nagar 1",
+    "cat": "restaurant",
+    "lat": 25.137,
+    "lng": 75.842,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://magicpin.in/Kota/Indraprastha-Industrial-Area/Restaurant/Punjabi-Thali-Bazaar/store/617762",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Rice",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Veg Thali"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-30",
+    "name": "Chourasiya Namkeen Sweet Bakery · Mahaveer Nagar 2",
+    "cat": "streetfood",
+    "lat": 25.14,
+    "lng": 75.838,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://magicpin.in/Kota/Rk-Puram-E/Restaurant/Chourasiya-Namkeen-Sweet-Bakery/store/270c67",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Jalebi",
+            "price": "₹35",
+            "isFamous": true
+          },
+          {
+            "name": "Gulab Jamun",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Jalebi"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
+  },
+  {
+    "id": "sector-31",
+    "name": "Chai Garam Cafe · Mahaveer Nagar 2",
+    "cat": "cafe",
+    "lat": 25.14,
+    "lng": 75.838,
+    "communityTag": "Café break",
+    "sourceUrl": "https://magicpin.in/Kota/Mahaveer-Nagar/Restaurant/Chai-Garam-Cafe-Mahaveer-Nagar-ii/store/206ab16",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Tea break",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "price": "₹15",
+            "isFamous": true
+          },
+          {
+            "name": "Bun Maska",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Chai"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200"
+  },
+  {
+    "id": "sector-32",
+    "name": "Cafe Coffee Day · Mahaveer Nagar 2",
+    "cat": "cafe",
+    "lat": 25.14,
+    "lng": 75.838,
+    "communityTag": "Café break",
+    "sourceUrl": "https://magicpin.in/Kota/Rangbari/Restaurant/Cafe-Coffee-Day/store/3b6722",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-33",
+    "name": "Gau Dairy & More · Gumanpura",
+    "cat": "streetfood",
+    "lat": 25.162,
+    "lng": 75.854,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://indiarestros.com/r/gau-dairy-and-more-gumanpura-chawani-3xfjqtghya",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Sweet Lassi",
+            "price": "₹45",
+            "isFamous": true
+          },
+          {
+            "name": "Masala Chaas",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Sweet Lassi"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Lassi.jpg?width=1200"
+  },
+  {
+    "id": "sector-34",
+    "name": "Amar Punjabi Sweets & Bakers · Gumanpura",
+    "cat": "restaurant",
+    "lat": 25.162,
+    "lng": 75.854,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://indiarestros.com/r/amar-punjabi-sweets-and-bakers-gumanpura-chawani-vqcnmfj33v",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Jalebi",
+            "price": "₹35",
+            "isFamous": true
+          },
+          {
+            "name": "Gulab Jamun",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Jalebi"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
+  },
+  {
+    "id": "sector-35",
+    "name": "Babu Tea Stall · Gumanpura",
+    "cat": "cafe",
+    "lat": 25.162,
+    "lng": 75.854,
+    "communityTag": "Café break",
+    "sourceUrl": "https://indiarestros.com/r/babu-tea-stall-gumanpura-f5w71e8ma4",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Tea break",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "price": "₹15",
+            "isFamous": true
+          },
+          {
+            "name": "Bun Maska",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Chai"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200"
+  },
+  {
+    "id": "sector-36",
+    "name": "Agrawal Petha Bhandar · Rampura",
+    "cat": "streetfood",
+    "lat": 25.182,
+    "lng": 75.838,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://indiarestros.com/r/agrawal-petha-bhandar-ladpura-fm0bth8nh2",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Agra Petha",
+            "price": "₹40",
+            "isFamous": true
+          },
+          {
+            "name": "Kesar Petha",
+            "price": "₹55",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Agra Petha"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Petha.jpg?width=1200"
+  },
+  {
+    "id": "sector-37",
+    "name": "House Of Madzy · Chawani",
+    "cat": "cafe",
+    "lat": 25.171,
+    "lng": 75.85,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://magicpin.in/Kota/Chawani/Restaurant/House-Of-Madzy/store/4463cc4",
+    "notes": "Coffee and snacks in Ballabhbari. Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-38",
+    "name": "Shree Mahaveer Restaurant · Chawani",
+    "cat": "restaurant",
+    "lat": 25.171,
+    "lng": 75.85,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://magicpin.in/Kota/Chawani/Restaurant/Shree-Mahaveer-Restaurant/store/6346b7/menu",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-39",
+    "name": "Shri Ram Namkeen and Sweets · Chawani",
+    "cat": "streetfood",
+    "lat": 25.171,
+    "lng": 75.85,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://magicpin.in/Kota/Chawani/Restaurant/Shri-Ram-Namkeen-And-Sweets/store/423186",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Jalebi",
+            "price": "₹35",
+            "isFamous": true
+          },
+          {
+            "name": "Gulab Jamun",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Jalebi"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
+  },
+  {
+    "id": "sector-40",
+    "name": "Caffiesta · Chawani",
+    "cat": "cafe",
+    "lat": 25.171,
+    "lng": 75.85,
+    "communityTag": "Café break",
+    "sourceUrl": "https://indiarestros.com/r/caffiesta-chawani-7edrqf21sj",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-41",
+    "name": "Amar Punjabi · Keshavpura",
+    "cat": "restaurant",
+    "lat": 25.143,
+    "lng": 75.832,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://amarpunjabidhaba.com/contact",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-42",
+    "name": "Laxmi Tea Stall · Nayapura",
+    "cat": "cafe",
+    "lat": 25.188,
+    "lng": 75.849,
+    "communityTag": "Café break",
+    "sourceUrl": "https://magicpin.in/Kota/Nayapura/Restaurant/Laxmi-Tea-Stall/store/4448a76",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Tea break",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "price": "₹15",
+            "isFamous": true
+          },
+          {
+            "name": "Bun Maska",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Chai"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200"
+  },
+  {
+    "id": "sector-43",
+    "name": "Sardar Ji Ki Rasoi · Nayapura",
+    "cat": "restaurant",
+    "lat": 25.188,
+    "lng": 75.849,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://indiarestros.com/r/sardar-ji-ki-rasoi-nayapura-t91nm853v8",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-44",
+    "name": "Jai Jinendra Cafe · Nayapura",
+    "cat": "cafe",
+    "lat": 25.188,
+    "lng": 75.849,
+    "communityTag": "Café break",
+    "sourceUrl": "https://indiarestros.com/r/jai-jinendra-cafe-civil-lines-1m29d37pt4",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-45",
+    "name": "Dholpur Gajak Bhandar · Nayapura",
+    "cat": "streetfood",
+    "lat": 25.188,
+    "lng": 75.849,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://shuru.co.in/profile/slg-dholpur-gajak-bhandar-sweet-shop-rajasthan-ezw7g",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Til Gajak",
+            "price": "₹50",
+            "isFamous": true
+          },
+          {
+            "name": "Peanut Chikki",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Til Gajak"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Gajak.jpg?width=1200"
+  },
+  {
+    "id": "sector-46",
+    "name": "Porwal Namkeen and Restaurant · Bhimganj Mandi",
+    "cat": "restaurant",
+    "lat": 25.221,
+    "lng": 75.879,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://magicpin.in/Kota/Ladpura/Restaurant/Porwal-Namkeen-And-Restaurant/store/3056c8",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Jalebi",
+            "price": "₹35",
+            "isFamous": true
+          },
+          {
+            "name": "Gulab Jamun",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Jalebi"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
+  },
+  {
+    "id": "sector-47",
+    "name": "Pandit Sweets and Namkeen · Bhimganj Mandi",
+    "cat": "streetfood",
+    "lat": 25.221,
+    "lng": 75.879,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://indiarestros.com/r/pandit-sweets-and-namkeen-kota-yk9pvtb9qh",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Jalebi",
+            "price": "₹35",
+            "isFamous": true
+          },
+          {
+            "name": "Gulab Jamun",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Jalebi"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
+  },
+  {
+    "id": "sector-48",
+    "name": "Old Town Café · Bhimganj Mandi",
+    "cat": "cafe",
+    "lat": 25.221,
+    "lng": 75.879,
+    "communityTag": "Café break",
+    "sourceUrl": "https://magicpin.in/Kota/Civil-Lines/Restaurant/Old-Town-Caf%C3%A9/store/184ccc2",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-49",
+    "name": "Kota Mess · Jawahar Nagar",
+    "cat": "stay",
+    "lat": 25.153,
+    "lng": 75.842,
+    "communityTag": "Local mess",
+    "sourceUrl": "https://indiarestros.com/r/kota-mess-talwandi-3dd8ajk2ej",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Rice",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Veg Thali"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200"
+  },
+  {
+    "id": "sector-50",
+    "name": "Kunafa Bytes · Jawahar Nagar",
+    "cat": "streetfood",
+    "lat": 25.153,
+    "lng": 75.842,
+    "communityTag": "Local listing",
+    "sourceUrl": "https://indiarestros.com/r/kunafa-bytes-kota-talwandi-1r5t68wzn2",
+    "notes": "Gate 1, Pukhraj Elements Mall. Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Classic Kunafa",
+            "price": "₹140",
+            "isFamous": true
+          },
+          {
+            "name": "Pistachio Kunafa",
+            "price": "₹180",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Classic Kunafa"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kanafeh.jpg?width=1200"
+  },
+  {
+    "id": "sector-51",
+    "name": "Barista Coffee · Jawahar Nagar",
+    "cat": "cafe",
+    "lat": 25.153,
+    "lng": 75.842,
+    "communityTag": "Café break",
+    "sourceUrl": "https://magicpin.in/Kota/Talwandi/Restaurant/Barista-Coffee/store/4464094",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-52",
+    "name": "TeaMax Cafe · Jawahar Nagar",
+    "cat": "cafe",
+    "lat": 25.153,
+    "lng": 75.842,
+    "communityTag": "Café break",
+    "sourceUrl": "https://magicpin.in/Kota/Talwandi/Restaurant/Teamax-Cafe-Kota-Rajasthan/store/2060945",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "sector-53",
+    "name": "Jainism Sweets & Namkeen · Aerodrome Circle",
+    "cat": "streetfood",
+    "lat": 25.162,
+    "lng": 75.861,
+    "communityTag": "Sweets & snacks",
+    "sourceUrl": "https://indiarestros.com/r/jainism-sweets-and-namkeen-dhanmandi-3zrker4tn7",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Jalebi",
+            "price": "₹35",
+            "isFamous": true
+          },
+          {
+            "name": "Gulab Jamun",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Jalebi"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200"
+  },
+  {
+    "id": "sector-54",
+    "name": "Cafe Storia · Aerodrome Circle",
+    "cat": "cafe",
+    "lat": 25.162,
+    "lng": 75.861,
+    "communityTag": "Café break",
+    "sourceUrl": "https://www.justdial.com/Kota-Rajasthan/Cafe-Storia-Opposite-Axis-Bank-Gopal-Tower-Aerodrome-Circle/9999PX744-X744-260607015446-Y4H6_BZDET",
+    "notes": "Area marker only. Confirm the storefront and prices before visiting.",
+    "approximate": true,
+    "dishSuggested": true,
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200"
+  },
+  {
+    "id": "osm-node-9136939340",
+    "osmId": "osm-node-9136939340",
+    "cat": "streetfood",
+    "name": "JODHPUR NAMKEEN AND FOODS",
+    "lat": 25.1484492,
+    "lng": 75.8405431,
+    "tags": {
+      "addr:city": "kota",
+      "addr:housenumber": "b-302",
+      "addr:postcode": "324005",
+      "addr:street": "Talwandi Circle",
+      "amenity": "fast_food",
+      "brand": "JODHPUR NAMKEEN",
+      "contact:facebook": "https://www.facebook.com/jodhpurnamkeenandfoods",
+      "contact:instagram": "https://www.instagram.com/jodhpurnamkeen/",
+      "contact:phone": "+918118829961",
+      "contact:website": "https://www.jodhpurnamkeen.com",
+      "cuisine": "indian;desi;kachori",
+      "delivery": "yes",
+      "description": "THE SECOND BRANCH FROM GUMANPURA THE ORIGNAL PYAAZ KACHORI OF KOTA",
+      "diet:vegetarian": "yes",
+      "drive_through": "yes",
+      "name": "JODHPUR NAMKEEN AND FOODS",
+      "opening_hours": "24/7",
+      "operator": "VAIBHAV",
+      "payment:cash": "yes",
+      "payment:contactless": "yes"
+    },
+    "hours": "24/7",
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/9136939340",
+    "notes": "indian;desi;kachori · Talwandi Circle · +918118829961 · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Dal Kachori",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Pyaaz Kachori",
+            "price": "₹30",
+            "isFamous": false
+          },
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Kachori"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-9876578518",
+    "osmId": "osm-node-9876578518",
+    "cat": "restaurant",
+    "name": "PUBG Juice center",
+    "lat": 25.1256234,
+    "lng": 75.8463116,
+    "tags": {
+      "amenity": "fast_food",
+      "name": "PUBG Juice center",
+      "name:en": "PUBG Juice Shop"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/9876578518",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Mosambi Juice",
+            "price": "₹50",
+            "isFamous": true
+          },
+          {
+            "name": "Banana Shake",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Mosambi Juice"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Orange_juice_1.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697617183",
+    "osmId": "osm-node-11697617183",
+    "cat": "cafe",
+    "name": "delhi biryani cafe",
+    "lat": 25.1381349,
+    "lng": 75.8448604,
+    "tags": {
+      "amenity": "cafe",
+      "name": "delhi biryani cafe"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697617183",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Rice",
+        "items": [
+          {
+            "name": "Veg Biryani",
+            "price": "₹130",
+            "isFamous": true
+          },
+          {
+            "name": "Raita",
+            "price": "₹30",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Veg Biryani"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyderabadi_Chicken_Biryani.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697626354",
+    "osmId": "osm-node-11697626354",
+    "cat": "cafe",
+    "name": "cafe unplugged",
+    "lat": 25.1379933,
+    "lng": 75.8449632,
+    "tags": {
+      "amenity": "cafe",
+      "name": "cafe unplugged"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697626354",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697661340",
+    "osmId": "osm-node-11697661340",
+    "cat": "cafe",
+    "name": "chai garam cafe mahaveer nagar 2",
+    "lat": 25.1386654,
+    "lng": 75.8439357,
+    "tags": {
+      "amenity": "cafe",
+      "name": "chai garam cafe mahaveer nagar 2"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697661340",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Tea break",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "price": "₹15",
+            "isFamous": true
+          },
+          {
+            "name": "Bun Maska",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Chai"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697661341",
+    "osmId": "osm-node-11697661341",
+    "cat": "streetfood",
+    "name": "jain fast food corner",
+    "lat": 25.1379133,
+    "lng": 75.8448098,
+    "tags": {
+      "amenity": "food_court",
+      "name": "jain fast food corner"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697661341",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697665070",
+    "osmId": "osm-node-11697665070",
+    "cat": "cafe",
+    "name": "chai tapari",
+    "lat": 25.1378135,
+    "lng": 75.8451174,
+    "tags": {
+      "name": "chai tapari",
+      "shop": "yes"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697665070",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Tea break",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "price": "₹15",
+            "isFamous": true
+          },
+          {
+            "name": "Bun Maska",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Chai"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697668900",
+    "osmId": "osm-node-11697668900",
+    "cat": "streetfood",
+    "name": "rj20 juices and shakes",
+    "lat": 25.1381658,
+    "lng": 75.844949,
+    "tags": {
+      "name": "rj20 juices and shakes",
+      "shop": "yes"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697668900",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Mosambi Juice",
+            "price": "₹50",
+            "isFamous": true
+          },
+          {
+            "name": "Banana Shake",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Mosambi Juice"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Orange_juice_1.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697706486",
+    "osmId": "osm-node-11697706486",
+    "cat": "streetfood",
+    "name": "chicken biriyani center",
+    "lat": 25.1388191,
+    "lng": 75.8443269,
+    "tags": {
+      "amenity": "food_court",
+      "name": "chicken biriyani center"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697706486",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697719421",
+    "osmId": "osm-node-11697719421",
+    "cat": "cafe",
+    "name": "the town cafe",
+    "lat": 25.1383636,
+    "lng": 75.8445701,
+    "tags": {
+      "amenity": "cafe",
+      "name": "the town cafe"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697719421",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697720295",
+    "osmId": "osm-node-11697720295",
+    "cat": "streetfood",
+    "name": "raju chicken curry and eggs",
+    "lat": 25.1381531,
+    "lng": 75.8446674,
+    "tags": {
+      "amenity": "food_court",
+      "name": "raju chicken curry and eggs"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697720295",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697734010",
+    "osmId": "osm-node-11697734010",
+    "cat": "streetfood",
+    "name": "taste of nepal",
+    "lat": 25.1382592,
+    "lng": 75.8446295,
+    "tags": {
+      "amenity": "food_court",
+      "name": "taste of nepal"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697734010",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697737401",
+    "osmId": "osm-node-11697737401",
+    "cat": "streetfood",
+    "name": "pandit ji poha center",
+    "lat": 25.1388478,
+    "lng": 75.8445173,
+    "tags": {
+      "amenity": "food_court",
+      "name": "pandit ji poha center"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697737401",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Breakfast",
+        "items": [
+          {
+            "name": "Poha",
+            "price": "₹25",
+            "isFamous": true
+          },
+          {
+            "name": "Jalebi",
+            "price": "₹30",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Poha"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697747109",
+    "osmId": "osm-node-11697747109",
+    "cat": "streetfood",
+    "name": "indore poha center",
+    "lat": 25.1389373,
+    "lng": 75.8445005,
+    "tags": {
+      "amenity": "food_court",
+      "name": "indore poha center"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697747109",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Breakfast",
+        "items": [
+          {
+            "name": "Poha",
+            "price": "₹25",
+            "isFamous": true
+          },
+          {
+            "name": "Jalebi",
+            "price": "₹30",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Poha"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Poha%2C_a_snack.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697774953",
+    "osmId": "osm-node-11697774953",
+    "cat": "streetfood",
+    "name": "havmor ice cream shop",
+    "lat": 25.1383466,
+    "lng": 75.8447528,
+    "tags": {
+      "amenity": "ice_cream",
+      "name": "havmor ice cream shop"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697774953",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Desserts",
+        "items": [
+          {
+            "name": "Kulfi",
+            "price": "₹40",
+            "isFamous": true
+          },
+          {
+            "name": "Vanilla Scoop",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Kulfi"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulfi.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697774993",
+    "osmId": "osm-node-11697774993",
+    "cat": "streetfood",
+    "name": "jai dwarkadhish chat center",
+    "lat": 25.1383611,
+    "lng": 75.8447763,
+    "tags": {
+      "amenity": "fast_food",
+      "name": "jai dwarkadhish chat center"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697774993",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697872281",
+    "osmId": "osm-node-11697872281",
+    "cat": "streetfood",
+    "name": "raj dosa and litti chokha center",
+    "lat": 25.1394296,
+    "lng": 75.8440378,
+    "tags": {
+      "amenity": "food_court",
+      "name": "raj dosa and litti chokha center"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697872281",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Breakfast",
+        "items": [
+          {
+            "name": "Masala Dosa",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Idli Sambar",
+            "price": "₹50",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Dosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Dosa.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697879057",
+    "osmId": "osm-node-11697879057",
+    "cat": "stay",
+    "name": "punjab & sindh mess",
+    "lat": 25.1397501,
+    "lng": 75.8442974,
+    "tags": {
+      "amenity": "food_court",
+      "name": "punjab & sindh mess"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697879057",
+    "notes": "© OpenStreetMap contributors",
+    "communityTag": "Local mess",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Rice",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Veg Thali"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697887362",
+    "osmId": "osm-node-11697887362",
+    "cat": "streetfood",
+    "name": "the belgian waffle",
+    "lat": 25.140024,
+    "lng": 75.8440742,
+    "tags": {
+      "amenity": "food_court",
+      "name": "the belgian waffle"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697887362",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Bakery",
+        "items": [
+          {
+            "name": "Chocolate Pastry",
+            "price": "₹70",
+            "isFamous": true
+          },
+          {
+            "name": "Brownie",
+            "price": "₹90",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Chocolate Pastry"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_cake.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697915040",
+    "osmId": "osm-node-11697915040",
+    "cat": "streetfood",
+    "name": "hatk nonveg point",
+    "lat": 25.1392722,
+    "lng": 75.844439,
+    "tags": {
+      "amenity": "food_court",
+      "name": "hatk nonveg point"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697915040",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697918961",
+    "osmId": "osm-node-11697918961",
+    "cat": "cafe",
+    "name": "mumbai chai cafe",
+    "lat": 25.1395364,
+    "lng": 75.844085,
+    "tags": {
+      "amenity": "cafe",
+      "name": "mumbai chai cafe"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697918961",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Tea break",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "price": "₹15",
+            "isFamous": true
+          },
+          {
+            "name": "Bun Maska",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Chai"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697921713",
+    "osmId": "osm-node-11697921713",
+    "cat": "streetfood",
+    "name": "new spoon fast food",
+    "lat": 25.1401503,
+    "lng": 75.8441451,
+    "tags": {
+      "amenity": "food_court",
+      "name": "new spoon fast food"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697921713",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697947914",
+    "osmId": "osm-node-11697947914",
+    "cat": "streetfood",
+    "name": "delhi spice roll hut",
+    "lat": 25.1401949,
+    "lng": 75.8439026,
+    "tags": {
+      "amenity": "food_court",
+      "name": "delhi spice roll hut"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697947914",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Quick bites",
+        "items": [
+          {
+            "name": "Paneer Roll",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Paneer Roll"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697955806",
+    "osmId": "osm-node-11697955806",
+    "cat": "streetfood",
+    "name": "sher e punjab",
+    "lat": 25.1411448,
+    "lng": 75.84304,
+    "tags": {
+      "amenity": "food_court",
+      "name": "sher e punjab"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697955806",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697965952",
+    "osmId": "osm-node-11697965952",
+    "cat": "streetfood",
+    "name": "shree radhe chole kulache",
+    "lat": 25.1415307,
+    "lng": 75.8429935,
+    "tags": {
+      "amenity": "food_court",
+      "name": "shree radhe chole kulache"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697965952",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697981989",
+    "osmId": "osm-node-11697981989",
+    "cat": "streetfood",
+    "name": "true foodies corner",
+    "lat": 25.1412497,
+    "lng": 75.8429327,
+    "tags": {
+      "amenity": "food_court",
+      "name": "true foodies corner"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697981989",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697984376",
+    "osmId": "osm-node-11697984376",
+    "cat": "streetfood",
+    "name": "hunger station",
+    "lat": 25.1407913,
+    "lng": 75.8432674,
+    "tags": {
+      "amenity": "food_court",
+      "name": "hunger station"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697984376",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697993771",
+    "osmId": "osm-node-11697993771",
+    "cat": "cafe",
+    "name": "M Y restaurant and cafe",
+    "lat": 25.141341,
+    "lng": 75.8431902,
+    "tags": {
+      "amenity": "food_court",
+      "name": "M Y restaurant and cafe"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697993771",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11697999563",
+    "osmId": "osm-node-11697999563",
+    "cat": "streetfood",
+    "name": "aman plaza",
+    "lat": 25.1414129,
+    "lng": 75.8432417,
+    "tags": {
+      "amenity": "food_court",
+      "name": "aman plaza"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11697999563",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11698012484",
+    "osmId": "osm-node-11698012484",
+    "cat": "cafe",
+    "name": "mba chai wala kota",
+    "lat": 25.1417386,
+    "lng": 75.842618,
+    "tags": {
+      "name": "mba chai wala kota",
+      "shop": "tea"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11698012484",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Tea break",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "price": "₹15",
+            "isFamous": true
+          },
+          {
+            "name": "Bun Maska",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Chai"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11698012597",
+    "osmId": "osm-node-11698012597",
+    "cat": "streetfood",
+    "name": "vinnet egg roll",
+    "lat": 25.1412614,
+    "lng": 75.8432159,
+    "tags": {
+      "amenity": "food_court",
+      "name": "vinnet egg roll"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11698012597",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Quick bites",
+        "items": [
+          {
+            "name": "Paneer Roll",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Paneer Roll"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-13168080938",
+    "osmId": "osm-node-13168080938",
+    "cat": "cafe",
+    "name": "Lv coffee & cafe",
+    "lat": 25.1299414,
+    "lng": 75.8280518,
+    "tags": {
+      "addr:city": "kota",
+      "addr:district": "kota",
+      "addr:street": "ahinsha circle",
+      "amenity": "cafe",
+      "cuisine": "coffee_shop;pizza;burger",
+      "name": "Lv coffee & cafe",
+      "outdoor_seating": "yes"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/13168080938",
+    "notes": "coffee_shop;pizza;burger · ahinsha circle · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Pizza",
+        "items": [
+          {
+            "name": "Margherita Pizza",
+            "price": "₹150",
+            "isFamous": true
+          },
+          {
+            "name": "Garlic Bread",
+            "price": "₹90",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Margherita Pizza"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-14094439401",
+    "osmId": "osm-node-14094439401",
+    "cat": "cafe",
+    "name": "Christ Babu Chai",
+    "lat": 25.129051,
+    "lng": 75.8276121,
+    "tags": {
+      "amenity": "fast_food",
+      "name": "Christ Babu Chai"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/14094439401",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Tea break",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "price": "₹15",
+            "isFamous": true
+          },
+          {
+            "name": "Bun Maska",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Chai"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-3149504071",
+    "osmId": "osm-node-3149504071",
+    "cat": "restaurant",
+    "name": "Domino's",
+    "lat": 25.1378425,
+    "lng": 75.8554054,
+    "tags": {
+      "amenity": "restaurant",
+      "brand": "Domino's",
+      "brand:ks": "ڈومینوز",
+      "brand:pa": "ਡੋਮੀਨੋਜ਼",
+      "brand:ur": "ڈومینوز",
+      "brand:wikidata": "Q839466",
+      "brand:wikipedia": "en:Domino's Pizza",
+      "cuisine": "pizza",
+      "name": "Domino's",
+      "name:ks": "ڈومینوز",
+      "name:pa": "ਡੋਮੀਨੋਜ਼",
+      "name:ur": "ڈومینوز"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/3149504071",
+    "notes": "pizza · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Pizza",
+        "items": [
+          {
+            "name": "Margherita Pizza",
+            "price": "₹150",
+            "isFamous": true
+          },
+          {
+            "name": "Garlic Bread",
+            "price": "₹90",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Margherita Pizza"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-9571638617",
+    "osmId": "osm-node-9571638617",
+    "cat": "streetfood",
+    "name": "Milk Dairy",
+    "lat": 25.123258,
+    "lng": 75.8525127,
+    "tags": {
+      "name": "Milk Dairy",
+      "name:en": "Dairy",
+      "opening_hours": "PH,Mo-Su 06:00-21:00",
+      "shop": "bakery"
+    },
+    "hours": "PH,Mo-Su 06:00-21:00",
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/9571638617",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Drinks",
+        "items": [
+          {
+            "name": "Sweet Lassi",
+            "price": "₹45",
+            "isFamous": true
+          },
+          {
+            "name": "Masala Chaas",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Sweet Lassi"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Lassi.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-9876496919",
+    "osmId": "osm-node-9876496919",
+    "cat": "cafe",
+    "name": "Netaji tea corner",
+    "lat": 25.1235286,
+    "lng": 75.8540941,
+    "tags": {
+      "amenity": "fast_food",
+      "name": "Netaji tea corner",
+      "name:en": "Netaji tea corner",
+      "opening_hours": "Mo-Su 08:00-18:00"
+    },
+    "hours": "Mo-Su 08:00-18:00",
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/9876496919",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Tea break",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "price": "₹15",
+            "isFamous": true
+          },
+          {
+            "name": "Bun Maska",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Chai"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-9876503717",
+    "osmId": "osm-node-9876503717",
+    "cat": "restaurant",
+    "name": "Anand shekhawati dhaba",
+    "lat": 25.1287849,
+    "lng": 75.8528905,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "Anand shekhawati dhaba",
+      "name:en": "Anand shekhawati dhabha",
+      "opening_hours": "Mo-Su 07:00-12:00"
+    },
+    "hours": "Mo-Su 07:00-12:00",
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/9876503717",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-9876513417",
+    "osmId": "osm-node-9876513417",
+    "cat": "streetfood",
+    "name": "Israel egg stall",
+    "lat": 25.123635,
+    "lng": 75.8564654,
+    "tags": {
+      "amenity": "fast_food",
+      "name": "Israel egg stall",
+      "name:en": "Israel egg corner",
+      "opening_hours": "Mo-Sa 09:00-18:00"
+    },
+    "hours": "Mo-Sa 09:00-18:00",
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/9876513417",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-9876513418",
+    "osmId": "osm-node-9876513418",
+    "cat": "streetfood",
+    "name": "A to Z Rolls",
+    "lat": 25.1249308,
+    "lng": 75.8527781,
+    "tags": {
+      "amenity": "fast_food",
+      "name": "A to Z Rolls",
+      "name:en": "A to Z Rolls",
+      "opening_hours": "Mo-Su 10:00-18:00"
+    },
+    "hours": "Mo-Su 10:00-18:00",
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/9876513418",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Quick bites",
+        "items": [
+          {
+            "name": "Paneer Roll",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Paneer Roll"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Grilled_cheese_sandwich.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-9876522320",
+    "osmId": "osm-node-9876522320",
+    "cat": "cafe",
+    "name": "Banwari tea stall",
+    "lat": 25.1270413,
+    "lng": 75.8515937,
+    "tags": {
+      "amenity": "fast_food",
+      "name": "Banwari tea stall",
+      "name:en": "Banwari tea stall"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/9876522320",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Tea break",
+        "items": [
+          {
+            "name": "Masala Chai",
+            "price": "₹15",
+            "isFamous": true
+          },
+          {
+            "name": "Bun Maska",
+            "price": "₹35",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Masala Chai"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Chai.JPG?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-9876585019",
+    "osmId": "osm-node-9876585019",
+    "cat": "streetfood",
+    "name": "Samosa & Kachori stall",
+    "lat": 25.1267338,
+    "lng": 75.8515839,
+    "tags": {
+      "amenity": "fast_food",
+      "name:en": "Samosa & Kachori stall",
+      "opening_hours": "Mo-Su 06:30-09:00"
+    },
+    "hours": "Mo-Su 06:30-09:00",
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/9876585019",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Dal Kachori",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Pyaaz Kachori",
+            "price": "₹30",
+            "isFamous": false
+          },
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Kachori"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Kota_Kachori.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-9876695817",
+    "osmId": "osm-node-9876695817",
+    "cat": "streetfood",
+    "name": "Uncle panipuri stall",
+    "lat": 25.1238537,
+    "lng": 75.8539087,
+    "tags": {
+      "amenity": "fast_food",
+      "name": "Uncle panipuri stall",
+      "name:en": "Uncle pani puri stall",
+      "opening_hours": "Mo-Su 18:00-21:00"
+    },
+    "hours": "Mo-Su 18:00-21:00",
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/9876695817",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-9930216525",
+    "osmId": "osm-node-9930216525",
+    "cat": "stay",
+    "name": "Aradhna mess",
+    "lat": 25.122045,
+    "lng": 75.8537504,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "Aradhna mess",
+      "name:en": "Aaradhana mess & tiffin centre",
+      "opening_hours": "Mo-Sa 09:00-22:00"
+    },
+    "hours": "Mo-Sa 09:00-22:00",
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/9930216525",
+    "notes": "© OpenStreetMap contributors",
+    "communityTag": "Local mess",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Dal Rice",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Veg Thali"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-8909346718",
+    "osmId": "osm-node-8909346718",
+    "cat": "cafe",
+    "name": "Cafe Coffee Day",
+    "lat": 25.1801036,
+    "lng": 75.8346423,
+    "tags": {
+      "amenity": "cafe",
+      "brand": "Cafe Coffee Day",
+      "brand:wikidata": "Q5017235",
+      "brand:wikipedia": "en:Café Coffee Day",
+      "cuisine": "coffee_shop",
+      "name": "Cafe Coffee Day",
+      "takeaway": "yes"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/8909346718",
+    "notes": "coffee_shop · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-8909365822",
+    "osmId": "osm-node-8909365822",
+    "cat": "restaurant",
+    "name": "B1",
+    "lat": 25.1803367,
+    "lng": 75.8343955,
+    "tags": {
+      "amenity": "bar",
+      "name": "B1"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/8909365822",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-8909376014",
+    "osmId": "osm-node-8909376014",
+    "cat": "cafe",
+    "name": "Café Amazon",
+    "lat": 25.1797041,
+    "lng": 75.8364095,
+    "tags": {
+      "amenity": "cafe",
+      "brand": "Café Amazon",
+      "brand:wikidata": "Q43247503",
+      "brand:wikipedia": "en:Café Amazon",
+      "cuisine": "coffee_shop",
+      "name": "Café Amazon",
+      "takeaway": "yes"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/8909376014",
+    "notes": "coffee_shop · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-8909376750",
+    "osmId": "osm-node-8909376750",
+    "cat": "restaurant",
+    "name": "R 1",
+    "lat": 25.1799638,
+    "lng": 75.8348525,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "R 1"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/8909376750",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-8909376751",
+    "osmId": "osm-node-8909376751",
+    "cat": "streetfood",
+    "name": "Five Guys",
+    "lat": 25.1798434,
+    "lng": 75.8339148,
+    "tags": {
+      "amenity": "fast_food",
+      "brand": "Five Guys",
+      "brand:wikidata": "Q1131810",
+      "brand:wikipedia": "en:Five Guys",
+      "cuisine": "burger",
+      "name": "Five Guys",
+      "official_name": "Five Guys Burgers and Fries",
+      "takeaway": "yes"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/8909376751",
+    "notes": "burger · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Burgers",
+        "items": [
+          {
+            "name": "Aloo Tikki Burger",
+            "price": "₹70",
+            "isFamous": true
+          },
+          {
+            "name": "Fries",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Aloo Tikki Burger"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-8909394517",
+    "osmId": "osm-node-8909394517",
+    "cat": "restaurant",
+    "name": "R 6",
+    "lat": 25.1804977,
+    "lng": 75.8355867,
+    "tags": {
+      "amenity": "restaurant",
+      "name": "R 6"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/8909394517",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-8909417109",
+    "osmId": "osm-node-8909417109",
+    "cat": "restaurant",
+    "name": "Red Lobster",
+    "lat": 25.1813895,
+    "lng": 75.8351248,
+    "tags": {
+      "amenity": "restaurant",
+      "brand": "Red Lobster",
+      "brand:wikidata": "Q846301",
+      "brand:wikipedia": "en:Red Lobster",
+      "cuisine": "seafood",
+      "name": "Red Lobster"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/8909417109",
+    "notes": "seafood · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-way-988506036",
+    "osmId": "osm-way-988506036",
+    "cat": "streetfood",
+    "name": "JODHPUR NAMKEEN",
+    "lat": 25.17549,
+    "lng": 75.8448605,
+    "tags": {
+      "addr:city": "KOTA",
+      "addr:housenumber": "SHOP 399",
+      "addr:postcode": "324007",
+      "addr:street": "GUMANPURA",
+      "amenity": "fast_food",
+      "building": "yes",
+      "cuisine": "indian",
+      "description": "AAPKE BACHPAN KA SWAAD SABSE MASHOOR PYAAZ KACHORI OF KOTA",
+      "name": "JODHPUR NAMKEEN",
+      "opening_hours": "24/7",
+      "operator": "VAIBHAV",
+      "phone": "9828403100",
+      "website": "WWW.JODHPURNAMKEEN.COM"
+    },
+    "hours": "24/7",
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/way/988506036",
+    "notes": "indian · GUMANPURA · 9828403100 · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Sweets",
+        "items": [
+          {
+            "name": "Jalebi",
+            "price": "₹35",
+            "isFamous": true
+          },
+          {
+            "name": "Gulab Jamun",
+            "price": "₹25",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Jalebi"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi_2.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-8909420077",
+    "osmId": "osm-node-8909420077",
+    "cat": "restaurant",
+    "name": "Denny's",
+    "lat": 25.1739258,
+    "lng": 75.8541826,
+    "tags": {
+      "amenity": "restaurant",
+      "brand": "Denny's",
+      "brand:wikidata": "Q1189695",
+      "brand:wikipedia": "en:Denny's",
+      "cuisine": "american",
+      "name": "Denny's"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/8909420077",
+    "notes": "american · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-8909422540",
+    "osmId": "osm-node-8909422540",
+    "cat": "restaurant",
+    "name": "Fuddruckers",
+    "lat": 25.1743123,
+    "lng": 75.8543371,
+    "tags": {
+      "amenity": "restaurant",
+      "brand": "Fuddruckers",
+      "brand:wikidata": "Q5507056",
+      "brand:wikipedia": "en:Fuddruckers",
+      "cuisine": "burger",
+      "name": "Fuddruckers"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/8909422540",
+    "notes": "burger · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Burgers",
+        "items": [
+          {
+            "name": "Aloo Tikki Burger",
+            "price": "₹70",
+            "isFamous": true
+          },
+          {
+            "name": "Fries",
+            "price": "₹60",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Aloo Tikki Burger"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheeseburger.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-8909425541",
+    "osmId": "osm-node-8909425541",
+    "cat": "restaurant",
+    "name": "Nando's",
+    "lat": 25.1741124,
+    "lng": 75.8539133,
+    "tags": {
+      "amenity": "restaurant",
+      "brand": "Nando's",
+      "brand:wikidata": "Q3472954",
+      "brand:wikipedia": "en:Nando's",
+      "cuisine": "chicken;portuguese",
+      "name": "Nando's"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/8909425541",
+    "notes": "chicken;portuguese · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-14134188829",
+    "osmId": "osm-node-14134188829",
+    "cat": "restaurant",
+    "name": "Barbeque Nation",
+    "lat": 25.1619092,
+    "lng": 75.8639231,
+    "tags": {
+      "amenity": "restaurant",
+      "brand": "Barbeque Nation",
+      "cuisine": "barbecue",
+      "name": "Barbeque Nation"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/14134188829",
+    "notes": "barbecue · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-way-873440108",
+    "osmId": "osm-way-873440108",
+    "cat": "cafe",
+    "name": "Unnamed cafe",
+    "lat": 25.181464,
+    "lng": 75.8633821,
+    "tags": {
+      "amenity": "cafe",
+      "building": "yes"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/way/873440108",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Café",
+        "items": [
+          {
+            "name": "Cold Coffee",
+            "price": "₹80",
+            "isFamous": true
+          },
+          {
+            "name": "Grilled Sandwich",
+            "price": "₹70",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Cold Coffee"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappuccino_at_Sightglass_Coffee.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-11097153933",
+    "osmId": "osm-node-11097153933",
+    "cat": "restaurant",
+    "name": "hotel kanha inn",
+    "lat": 25.2007751,
+    "lng": 75.8379233,
+    "tags": {
+      "addr:city": "kota",
+      "addr:district": "kota",
+      "addr:postcode": "324008",
+      "addr:street": "bundi road",
+      "amenity": "restaurant",
+      "name": "hotel kanha inn"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/11097153933",
+    "notes": "bundi road · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-12020326051",
+    "osmId": "osm-node-12020326051",
+    "cat": "streetfood",
+    "name": "Wrapstick Kota",
+    "lat": 25.1986275,
+    "lng": 75.830611,
+    "tags": {
+      "addr:city": "Kota",
+      "addr:district": "Kota",
+      "addr:housenumber": "Shop No. 7, Shree Radhika Pearl Apartment",
+      "addr:postcode": "324008",
+      "addr:street": "Landmark City, Kunhadi",
+      "amenity": "fast_food",
+      "cuisine": "burger;pizza",
+      "diet:halal": "yes",
+      "name": "Wrapstick Kota"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/12020326051",
+    "notes": "burger;pizza · Landmark City, Kunhadi · © OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Pizza",
+        "items": [
+          {
+            "name": "Margherita Pizza",
+            "price": "₹150",
+            "isFamous": true
+          },
+          {
+            "name": "Garlic Bread",
+            "price": "₹90",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Margherita Pizza"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizza-3007395.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-4730381092",
+    "osmId": "osm-node-4730381092",
+    "cat": "restaurant",
+    "name": "Unnamed restaurant",
+    "lat": 25.2187503,
+    "lng": 75.8727612,
+    "tags": {
+      "amenity": "restaurant"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/4730381092",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Meals",
+        "items": [
+          {
+            "name": "Dal Tadka",
+            "price": "₹110",
+            "isFamous": true
+          },
+          {
+            "name": "Roti",
+            "price": "₹12",
+            "isFamous": false
+          },
+          {
+            "name": "Veg Thali",
+            "price": "₹100",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Dal Tadka"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Thali.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-10893134909",
+    "osmId": "osm-node-10893134909",
+    "cat": "streetfood",
+    "name": "Unnamed fast food",
+    "lat": 25.2191881,
+    "lng": 75.8717337,
+    "tags": {
+      "amenity": "fast_food"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/10893134909",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-10893153415",
+    "osmId": "osm-node-10893153415",
+    "cat": "streetfood",
+    "name": "Bajaj Bakery",
+    "lat": 25.2216677,
+    "lng": 75.877505,
+    "tags": {
+      "name": "Bajaj Bakery",
+      "shop": "bakery"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/10893153415",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Bakery",
+        "items": [
+          {
+            "name": "Chocolate Pastry",
+            "price": "₹70",
+            "isFamous": true
+          },
+          {
+            "name": "Brownie",
+            "price": "₹90",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Chocolate Pastry"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Chocolate_cake.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-14058947280",
+    "osmId": "osm-node-14058947280",
+    "cat": "streetfood",
+    "name": "Unnamed fast food",
+    "lat": 25.2237695,
+    "lng": 75.881034,
+    "tags": {
+      "amenity": "fast_food",
+      "operator": "M/s Shabana Khatun"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/14058947280",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-14058947297",
+    "osmId": "osm-node-14058947297",
+    "cat": "streetfood",
+    "name": "Unnamed fast food",
+    "lat": 25.2256059,
+    "lng": 75.8808092,
+    "tags": {
+      "amenity": "fast_food"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/14058947297",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-14059015008",
+    "osmId": "osm-node-14059015008",
+    "cat": "streetfood",
+    "name": "Unnamed fast food",
+    "lat": 25.2242498,
+    "lng": 75.8809742,
+    "tags": {
+      "amenity": "fast_food",
+      "operator": "A.H. Wheeler and Company"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/14059015008",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
+  },
+  {
+    "id": "osm-node-14474265943",
+    "osmId": "osm-node-14474265943",
+    "cat": "streetfood",
+    "name": "Unnamed fast food",
+    "lat": 25.2265904,
+    "lng": 75.8806392,
+    "tags": {
+      "amenity": "fast_food",
+      "operator": "M/s Ramesh Kumar Jain"
+    },
+    "images": [],
+    "sourceUrl": "https://www.openstreetmap.org/node/14474265943",
+    "notes": "© OpenStreetMap contributors",
+    "menu": [
+      {
+        "category": "Snacks",
+        "items": [
+          {
+            "name": "Samosa",
+            "price": "₹20",
+            "isFamous": true
+          },
+          {
+            "name": "Aloo Chaat",
+            "price": "₹40",
+            "isFamous": false
+          }
+        ]
+      }
+    ],
+    "menuStatus": "Estimated Menu",
+    "famousDishes": [
+      "Samosa"
+    ],
+    "dishSuggested": true,
+    "illustration": "https://commons.wikimedia.org/wiki/Special:FilePath/Pani_Puri.jpg?width=1200",
+    "approximate": false
   }
 ];
