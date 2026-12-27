@@ -1,7 +1,8 @@
 import L from "leaflet";
 import type { Place } from "../types";
 import { CATS } from "../categories";
-import { state, save, normalize } from "../lib/store";
+import { state, save, normalize, newPlaceId } from "../lib/store";
+import { famous, escapeHtml } from "../ui/html";
 import { openPanel } from "../ui/ui";
 
 let map: L.Map;
@@ -53,8 +54,13 @@ function pinIcon(cat: Place["cat"], isHome: boolean): L.DivIcon {
 }
 
 function markerFor(p: Place): L.Marker {
-  const m = L.marker([p.lat, p.lng], { icon: pinIcon(p.cat, p.id === state.homeId), draggable: false });
-  m.on("click", () => openPanel(p));
+  const m = L.marker([p.lat, p.lng], { icon: pinIcon(p.cat, p.id === state.homeId), draggable: state.editMode, title: p.name });
+  m.bindPopup(() => `<strong>${escapeHtml(p.name)}</strong>${famous(p)}`,
+    {autoPan: false, closeButton: false, offset: [0,-20]});
+  m.on("click", () => {
+    openPanel(p);
+    revealPin(p);
+  });
   m.on("dragend", () => {
     const ll = m.getLatLng();
     p.lat = ll.lat;
@@ -130,7 +136,11 @@ export function removeMarker(id: string): void {
 export function setMarkerIcon(id: string): void {
   const m = markers.get(id);
   const p = state.pois.find(x => x.id === id);
-  if (m && p) m.setIcon(pinIcon(p.cat, p.id === state.homeId));
+  if (m && p) {
+    m.options.title = p.name;
+    m.setIcon(pinIcon(p.cat, p.id === state.homeId));
+    m.getPopup()?.update();
+  }
 }
 
 export function setAllDraggable(v: boolean): void {
@@ -151,13 +161,16 @@ export function setCursor(cursor: string): void {
 function onMapClick(e: L.LeafletMouseEvent): void {
   if (!state.addMode) return;
   const p = normalize({
-    id: "m" + state.markerSeq++,
+    id: newPlaceId(),
     cat: "shop",
     name: "New place",
     lat: e.latlng.lat,
     lng: e.latlng.lng,
     notes: ""
   });
+  state.addMode = false;
+  document.body.classList.remove("adding");
+  setCursor("");
   state.pois.push(p);
   const m = markerFor(p);
   markers.set(p.id, m);
@@ -167,10 +180,22 @@ function onMapClick(e: L.LeafletMouseEvent): void {
   openPanel(p);
 }
 
+function revealPin(p: Place): void {
+  const size = map.getSize();
+  const mobile = size.x <= 850;
+  const target = L.point(mobile ? size.x / 2 : (size.x + 425) / 2,
+    mobile ? Math.min(size.y / 2, 75 + size.y * .2) : size.y / 2);
+  const point = map.latLngToContainerPoint(p);
+  if (mobile || point.x < 540 || point.y < 195 || point.x > size.x - 120)
+    map.panBy(point.subtract(target), {animate:false});
+}
+
 export function openPlace(id: string): void {
   const p = state.pois.find(x => x.id === id);
   if (!p) return;
-  setView(p.lat, p.lng, 15);
+  map.setView([p.lat, p.lng], 15, { animate: false });
+  revealPin(p);
+  markers.get(id)?.openPopup();
   openPanel(p);
 }
 
