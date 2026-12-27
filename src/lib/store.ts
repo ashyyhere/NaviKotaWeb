@@ -12,7 +12,6 @@ export const state = {
   categoryVisible: {} as Record<string, boolean>,
   editMode: false,
   addMode: false,
-  markerSeq: 1000,
   userPos: null as { lat: number; lng: number; acc: number } | null,
   destination: null as Place | null,
   following: false,
@@ -22,7 +21,26 @@ export const state = {
   selected: null as string | null
 };
 
+const seeds = new Map(SEEDS.map(p => [p.id, p]));
+
 export function normalize(p: Place): Place {
+  const seed = seeds.get(p.id);
+  if (!Array.isArray(p.famousDishes) && seed?.cat === p.cat) {
+    p.famousDishes = seed.famousDishes;
+    p.dishSuggested = seed.dishSuggested;
+  }
+  for (const key of ["dishes", "famousDishes"] as const) {
+    if (Array.isArray(p[key])) p[key] = p[key].filter(d => typeof d === "string" && d.trim());
+    else delete p[key];
+  }
+  const rates = p.messPricing;
+  if (!rates || typeof rates !== "object" || Array.isArray(rates)) delete p.messPricing;
+  else {
+    for (const key of ["monthly", "perDiet"] as const) {
+      if (!Number.isFinite(rates[key]) || rates[key]! <= 0) delete rates[key];
+    }
+    if (!Array.isArray(rates.meals)) delete rates.meals;
+  }
   p.img = p.img || "";
   p.hours = p.hours || "";
   p.open = p.open !== false;
@@ -31,6 +49,10 @@ export function normalize(p: Place): Place {
   p.ratingCount = p.ratingCount || 0;
   p.reviews = Array.isArray(p.reviews) ? p.reviews : [];
   return p;
+}
+
+export function newPlaceId(): string {
+  return "m" + crypto.getRandomValues(new Uint32Array(4)).join("-");
 }
 
 export function homePoi(): Place | null {
