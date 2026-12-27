@@ -4,36 +4,13 @@ import { state, normalize, save } from "../lib/store";
 import { getMap, openPlace, renderAll } from "../map/map";
 import { escapeHtml as esc, famous } from "./html";
 
-interface Result {
-  type:string; id:number; tags?:Record<string,string>;
-  lat?:number; lon?:number; center?:{lat:number;lon:number};
-}
+import { enrich, inside, kota, merge, scan, type Box } from "../lib/harvest";
+import { thumbnail } from "./food";
 
-async function discover(signal:AbortSignal): Promise<Place[]> {
-  const bounds = getMap().getBounds();
-  const south = Math.max(25.04,bounds.getSouth()), north = Math.min(25.29,bounds.getNorth());
-  const west = Math.max(75.72,bounds.getWest()), east = Math.min(75.99,bounds.getEast());
-  if (south>=north || west>=east) throw Error("Move the map back to Kota.");
-  const data = `[out:json][timeout:15];nwr["amenity"~"^(restaurant|cafe|fast_food|food_court)$"]["name"](${south},${west},${north},${east});out center 80;`;
-  const response = await fetch("https://overpass-api.de/api/interpreter", {
-    method:"POST", body:new URLSearchParams({data}), signal
-  });
-  if (!response.ok) throw Error("OSM is busy. Try again later.");
-  const result = await response.json();
-  if (!Array.isArray(result.elements) || result.remark) throw Error("Try a smaller map area.");
-  const places: Place[] = [];
-  for (const x of result.elements as Result[]) {
-    const lat = x.center?.lat ?? x.lat, lng = x.center?.lon ?? x.lon;
-    const name = x.tags?.name;
-    if (!name || lat == null || lng == null || !bounds.contains([lat,lng])) continue;
-    const kind = x.tags?.amenity;
-    const id = `osm-${x.type}-${x.id}`;
-    if (state.pois.some(p => p.id===id || (p.name.toLowerCase()===name.toLowerCase() &&
-        Math.hypot(p.lat-lat,p.lng-lng)<.0006))) continue;
-    places.push({id,name,lat,lng, cat:kind==="cafe"?"cafe":kind==="restaurant"?"restaurant":"streetfood",
-      notes:`© OpenStreetMap contributors · ${x.tags?.cuisine || kind} · https://www.openstreetmap.org/${x.type}/${x.id}`});
-  }
-  return places;
+function viewport(): Box {
+  const b=getMap().getBounds();
+  return [Math.max(kota[0],b.getSouth()),Math.max(kota[1],b.getWest()),
+    Math.min(kota[2],b.getNorth()),Math.min(kota[3],b.getEast())];
 }
 
 export function directory() {
@@ -45,14 +22,19 @@ export function directory() {
       <select aria-label="Food category"><option value="">All food spots</option>
       <option value="streetfood">Street food</option><option value="cafe">Cafés</option>
       <option value="restaurant">Restaurants</option><option value="stay">Mess</option></select>
-      <label><input type="checkbox"> Discover More Nearby (Live OSM)</label>
+      <div class="scan-actions"><button id="deep-scan">Scan entire area</button>
+        <label><input type="checkbox"> Auto-scan on pan</label></div>
+      <div id="scan-status" role="status"></div>
       <small>Live search shares the visible Kota bounds with Overpass.</small>
     </div><div class="p-body" id="food-list"></div>`;
   const list = panel.querySelector<HTMLElement>("#food-list")!;
   const query = panel.querySelector<HTMLInputElement>("#food-query")!;
   const cat = panel.querySelector("select")!;
   const live = panel.querySelector<HTMLInputElement>("[type=checkbox]")!;
-  let extra:Place[] = [], status = "";
+  let extra:Place[] = [];
+  let area:Box|undefined;
+  const status=panel.querySelector<HTMLElement>("#scan-status")!;
+  const button=panel.querySelector<HTMLButtonElement>("#deep-scan")!;
   let controller: AbortController | undefined;
   let timer = 0;
   function draw() {
@@ -60,63 +42,100 @@ export function directory() {
       .replaceAll("rgn","rajeev gandhi nagar").replaceAll("rajiv","rajeev").replaceAll("kunhari","kunhadi");
     const q = fold(query.value.trim());
     const matches = (p:Place) => (!cat.value || p.cat===cat.value || (cat.value==="stay" && p.messPricing)) &&
-      fold([p.name,p.notes,p.communityTag,...p.famousDishes||[],...p.menu?.flatMap(g=>g.items.map(i=>i.name))||[]]
+      fold([p.name,p.notes,p.communityTag,p.tags?.["name:hi"],p.tags?.cuisine,p.tags?.["addr:suburb"],...p.famousDishes||[],...p.menu?.flatMap(g=>g.items.map(i=>i.name))||[]]
         .join(" ")).includes(q);
-    const local = state.pois.filter(p => (p.messPricing || ["restaurant","streetfood","cafe"].includes(p.cat) ||
-      (p.cat==="stay" && /mess|tiffin/i.test(p.name))) && matches(p));
+    const local = state.pois.filter(p => (!area || inside(p,area)) && (p.messPricing || ["restaurant","streetfood","cafe"].includes(p.cat) ||
+      (p.cat==="stay" && /mess|tiffin|मेस/i.test(p.name))) && matches(p));
     const found = extra.filter(matches);
-    list.innerHTML = (live.checked ? `<b>${esc(status || found.length+" nearby · © OpenStreetMap contributors")}</b>
-      <button id="retry">Refresh</button>${found.map(p=>`<article>${esc(p.name)} · ${CATS[p.cat].label}
-      <div class="metrics">${p.lat.toFixed(4)}, ${p.lng.toFixed(4)}</div><button data-save="${esc(p.id)}">Save & view</button></article>`).join("")}` : "") +
+    list.innerHTML = (area ? `<button id="all-food">All Kota</button>
+      ${found.length?`<button id="save-all">Save all ${found.length} matches</button>`:""}
+      ${found.map(p=>`<article>${thumbnail(p)}<b>${esc(p.name)}</b> · ${CATS[p.cat].label}
+      ${famous(p)}<div class="metrics">${p.lat.toFixed(4)}, ${p.lng.toFixed(4)}</div>
+      <button data-save="${esc(p.id)}">Save & view</button></article>`).join("")}` : "") +
       `<div class="grp">${local.length} saved spots</div>` +
-      local.map(p=>`<article><button class="spot" data-act="spot" data-id="${esc(p.id)}">${esc(p.name)} ↗</button>
+      local.map(p=>`<article>${thumbnail(p)}<button class="spot" data-act="spot" data-id="${esc(p.id)}">${esc(p.name)} ↗</button>
       ${famous(p)}<div>${esc(p.communityTag || CATS[p.cat].label)} ${p.messPricing?.monthly ? "· ~₹"+p.messPricing.monthly.toLocaleString("en-IN")+"/mo":""}</div></article>`).join("");
     list.scrollTop = 0;
   }
-  function refresh() {
+  function cancel() {
     clearTimeout(timer);
     controller?.abort();
-    extra = [];
-    status = "Looking up this area…";
-    draw();
-    if (!live.checked) return;
-    timer = window.setTimeout(async () => {
-      controller = new AbortController();
-      const {signal} = controller;
-      const timeout = setTimeout(()=>controller?.abort("timeout"),20000);
-      try {
-        const places = await discover(signal);
-        if (signal.aborted) return;
-        extra = places;
-        status = "";
-      } catch (e) {
-        if (signal.aborted && signal.reason!=="timeout") return;
-        status = e instanceof Error && !signal.aborted && !(e instanceof TypeError) ? e.message : "Live search unavailable. Retry or browse saved spots.";
-      } finally { clearTimeout(timeout); }
-      if (list.isConnected) draw();
-    },750);
+    controller=undefined;
+    button.textContent="Scan entire area";
   }
-  list.onclick = e => {
-    const b = (e.target as HTMLElement).closest("button");
-    if (b?.id==="retry") return refresh();
-    const p = extra.find(p=>p.id===b?.dataset.save);
-    if (!p || state.pois.some(x=>x.id===p.id)) return;
-    state.pois.push(normalize(p));
-    state.categoryVisible[p.cat] = true;
-    save();
+  function refresh() {
+    cancel();
+    extra=[];
+    area=viewport();
+    draw();
+    if(area[0]>=area[2] || area[1]>=area[3]){
+      status.textContent="Move the map back to Kota.";
+      return;
+    }
+    const bounds=area;
+    controller=new AbortController();
+    const {signal}=controller;
+    button.textContent="Cancel scan";
+    const progress=(s:string)=>{if(!signal.aborted) status.textContent=s;};
+    progress("Scanning local pins and OpenStreetMap…");
+    timer=window.setTimeout(async()=>{
+      try {
+        const osm=await scan(bounds,signal,progress);
+        if(signal.aborted) return;
+        const saved=new Map(state.pois.map(p=>[p.id,p]));
+        extra=merge(state.pois,osm).filter(p=>saved.get(p.id)!==p).map(enrich);
+        progress(`${extra.length} new or updated · © OpenStreetMap contributors`);
+      } catch {
+        progress("Live scan failed. Saved results below. Retry when online.");
+      } finally {
+        if(!signal.aborted){
+          cancel();
+          draw();
+        }
+      }
+    },live.checked?900:0);
+  }
+  button.onclick=()=>{
+    if(controller){cancel();status.textContent="Scan stopped.";return;}
+    refresh();
+  };
+  list.onclick=e=>{
+    const b=(e.target as HTMLElement).closest("button");
+    if(b?.id==="all-food"){
+      cancel(); area=undefined; extra=[]; live.checked=false; status.textContent=""; draw(); return;
+    }
+    if(!b?.dataset.save && b?.id!=="save-all") return;
+    const found=new Set(Array.from(list.querySelectorAll<HTMLElement>("[data-save]"),el=>el.dataset.save));
+    const selected=extra.filter(p=>b.dataset.save?p.id===b.dataset.save:found.has(p.id));
+    const next=new Map(state.pois.map(p=>[p.id,p]));
+    const before=state.pois;
+    for(const p of selected) next.set(p.id,normalize(p));
+    state.pois=[...next.values()];
+    try { save(); } catch {
+      state.pois=before;
+      status.textContent="Browser storage full. Export a backup before adding more.";
+      return;
+    }
+    for(const p of selected) state.categoryVisible[p.cat]=true;
+    if(state.destination){
+      state.destination=next.get(state.destination.id)||null;
+      document.dispatchEvent(new Event("routechange"));
+    }
     renderAll();
-    openPlace(p.id);
+    extra=extra.filter(p=>!selected.includes(p));
+    status.textContent=`Saved ${selected.length} · ${extra.length} remaining`;
+    if(b.dataset.save) openPlace(b.dataset.save);
+    else draw();
   };
   query.oninput = cat.onchange = draw;
-  live.onchange = refresh;
+  live.onchange = () => { if(live.checked) refresh(); else {cancel(); status.textContent="Auto-scan off";} };
   const moved = () => { if (live.checked) refresh(); };
   getMap().on("moveend", moved);
   const observer = new MutationObserver(()=>{
     if (list.isConnected && !panel.hidden) return;
     observer.disconnect();
     getMap().off("moveend",moved);
-    clearTimeout(timer);
-    controller?.abort();
+    cancel();
   });
   observer.observe(panel,{childList:true,attributes:true,attributeFilter:["hidden"]});
   draw();
