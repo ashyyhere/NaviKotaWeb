@@ -127,7 +127,7 @@ export function openPanel(p: Place): void {
   const el = panel();
   el.hidden = false;
   el.innerHTML = panelHTML(p);
-  bindFood(el);
+  bindFood(el,p);
   previewRoute(p);
   const addrEl = el.querySelector<HTMLElement>("#loc-addr");
   if (addrEl) {
@@ -391,6 +391,7 @@ function savePlace(id: string): void {
   p.price = Number((document.getElementById("ed-price") as HTMLSelectElement).value) || 0;
   p.notes = (document.getElementById("ed-notes") as HTMLTextAreaElement).value.trim();
   saveFood(p, panel());
+  normalize(p);
   save();
   setMarkerIcon(id);
   regroup();
@@ -612,7 +613,7 @@ function matches(p: Place, q: string): boolean {
     " " +
     (CATS[p.cat]?.label || "") +
     " " +
-    (p.communityTag || "") + " " +
+    [p.tags?.["name:hi"],p.tags?.cuisine,p.tags?.["addr:suburb"],p.communityTag].join(" ") + " " +
     (p.menu || []).flatMap(g => [g.category, ...g.items.map(i => i.name)]).join(" ") + " " +
     (p.dishes || []).join(" ") +
     " " +
