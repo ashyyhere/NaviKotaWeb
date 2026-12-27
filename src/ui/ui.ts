@@ -7,20 +7,20 @@ import { prices, editRates, showMess, refreshMess } from "./mess";
 import { escapeHtml, stars, famous } from "./html";
 import {
   getMap,
-  addMarkerLayer,
+  regroup,
   applyFilters,
-  isVisible,
+
   openPlace,
   refreshMarkerIcons,
   refreshThemeColors,
   removeMarker,
-  removeMarkerLayer,
+
   renderAll,
   setAllDraggable,
   setCursor,
   setMarkerIcon
 } from "../map/map";
-import { closeRoute, navigateTo } from "../route/route";
+import { previewRoute, closeRoute, navigateTo } from "../route/route";
 import { startTracking, stopTracking } from "../location/location";
 
 const panel = () => document.getElementById("panel")!;
@@ -70,6 +70,10 @@ export function renderChips(): void {
 
 export function toggleCat(k: string): void {
   state.categoryVisible[k] = !state.categoryVisible[k];
+  if (state.categoryVisible[k]) {
+    const places = state.pois.filter(p => p.cat === k);
+    if (places.length) getMap().flyToBounds(places.map(p => [p.lat,p.lng] as [number,number]), {padding:[50,50],maxZoom:16,duration:.65});
+  }
   renderChips();
   applyFilters();
 }
@@ -117,9 +121,11 @@ function fetchAddress(lat: number, lng: number): Promise<string> {
 
 export function openPanel(p: Place): void {
   state.selected = p.id;
+  regroup();
   const el = panel();
   el.hidden = false;
   el.innerHTML = panelHTML(p);
+  previewRoute(p);
   const addrEl = el.querySelector<HTMLElement>("#loc-addr");
   if (addrEl) {
     fetchAddress(p.lat, p.lng).then(s => {
@@ -139,6 +145,7 @@ export function openAbout(): void {
 
 export function closePanel(): void {
   state.selected = null;
+  regroup();
   panel().hidden = true;
   getMap().closePopup();
 }
@@ -186,6 +193,7 @@ function panelHTML(p: Place): string {
     <button class="p-close" data-act="close" aria-label="Close">×</button>
   </div>
   <div class="p-body">
+    <div id="mobile-trip" class="metrics"></div>
     ${famous(p)}
     <div id="mess-prices">${p.cat === "stay" ? prices(p) : ""}</div>
     <div class="p-ph">
@@ -383,8 +391,7 @@ function savePlace(id: string): void {
   p.img = (document.getElementById("ed-img") as HTMLInputElement).value.trim();
   save();
   setMarkerIcon(id);
-  if (isVisible(p)) addMarkerLayer(id);
-  else removeMarkerLayer(id);
+  regroup();
   renderChips();
   openPanel(p);
 }
@@ -396,6 +403,7 @@ function toggleHome(id: string): void {
   if (state.homeId) localStorage.setItem(HOME_KEY, state.homeId);
   else localStorage.removeItem(HOME_KEY);
   refreshMarkerIcons();
+  regroup();
   openPanel(p);
 }
 
@@ -410,6 +418,7 @@ function deletePlace(id: string): void {
   }
   if (state.destination?.id === id) closeRoute();
   removeMarker(id);
+  document.dispatchEvent(new Event("routechange"));
   renderChips();
   closePanel();
 }
@@ -432,6 +441,7 @@ function clearAll(): void {
   localStorage.removeItem(STORE_KEY);
   localStorage.removeItem(HOME_KEY);
   state.homeId = null;
+  closeRoute();
   state.pois = SEEDS.map(s => normalize({ ...s }));
   save();
   renderAll();
