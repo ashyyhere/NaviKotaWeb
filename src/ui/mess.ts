@@ -1,5 +1,5 @@
 import type { Place, MessPricing } from "../types";
-import { homePoi, originPos, save, state } from "../lib/store";
+import { syncRates, homePoi, originPos, save, state } from "../lib/store";
 import { fares, fmtDist, hav } from "../lib/geo";
 import { escapeHtml as esc, famous } from "./html";
 
@@ -28,7 +28,7 @@ export function editRates(p: Place, done: () => void): void {
     <fieldset><legend>Meals included</legend>${["Breakfast","Lunch","Dinner"].map(m =>
       `<label><input type="checkbox" name="meals" value="${m}" ${r.meals?.includes(m) ? "checked" : ""}>${m}</label>`).join("")}</fieldset>
     <div class="p-two"><label>Food type<select name="diet"><option value="">Unknown</option>
-      <option>Pure Veg</option><option>Veg</option><option>Non-Veg</option></select></label>
+      <option>Pure Veg</option><option>Veg</option><option>Veg &amp; Non-Veg</option><option>Non-Veg</option></select></label>
     <label>Tiffin delivery<select name="tiffin"><option value="">Unknown</option>
       <option value="true">Yes</option><option value="false">No</option></select></label></div>
     <label>Sunday special<input name="special" value="${esc(r.sundaySpecial || "")}"></label>
@@ -51,6 +51,7 @@ export function editRates(p: Place, done: () => void): void {
       tiffin: data.get("tiffin") ? data.get("tiffin") === "true" : undefined,
       sundaySpecial: String(data.get("special")).trim() || undefined
     };
+    syncRates(p);
     save();
     dialog.close();
     done();
@@ -76,7 +77,7 @@ export function refreshMess(): void {
   const origin = originPos();
   const from = state.userPos ? "Live location" : homePoi()?.name;
   const items = state.pois.filter(p => {
-    if (p.cat !== "stay") return false;
+    if (p.cat !== "stay" && !p.messPricing) return false;
     const m = p.messPricing?.monthly;
     return !tier || (m && (tier === 1 ? m < 3000 : tier === 2 ? m >= 3000 && m < 4000 : m >= 4000));
   }).map(p => ({p, km: origin ? hav(origin.lat, origin.lng, p.lat, p.lng) : 0}))
