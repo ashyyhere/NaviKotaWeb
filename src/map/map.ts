@@ -1,4 +1,5 @@
 import { initBase } from "./base";
+import { thumbnail } from "../ui/food";
 import L from "leaflet";
 import type { Place } from "../types";
 import { CATS } from "../categories";
@@ -55,7 +56,7 @@ function pinIcon(cat: Place["cat"], isHome: boolean): L.DivIcon {
 
 function markerFor(p: Place): L.Marker {
   const m = L.marker([p.lat, p.lng], { icon: pinIcon(p.cat, p.id === state.homeId), draggable: state.editMode, title: p.name });
-  m.bindPopup(() => `<strong>${escapeHtml(p.name)}</strong>${famous(p)}`,
+  m.bindPopup(() => `${thumbnail(p)}<strong>${escapeHtml(p.name)}</strong>${famous(p)}`,
     {autoPan: false, closeButton: false, offset: [0,-20]});
   m.on("click", () => {
     openPanel(p);
@@ -97,20 +98,21 @@ export function regroup(): void {
   if (!map.hasLayer(clusters)) clusters.addTo(map);
   clusters.clearLayers();
   const zoom = map.getZoom();
-  const groups: {point:L.Point; members:Place[]}[] = [];
+  const groups = new Map<string,Place[]>();
+  const size=zoom<15?46:32;
   const singles = new Set<string>();
   for (const p of state.pois) {
     if (!isVisible(p)) continue;
-    if (state.editMode || p.id === state.homeId || p.id === state.selected || zoom >= 19) {
+    if (state.editMode || p.id === state.homeId || p.id === state.selected) {
       singles.add(p.id);
       continue;
     }
     const point = map.project([p.lat,p.lng], zoom);
-    const near = groups.find(g => g.point.distanceTo(point) < (zoom < 15 ? 43 : 30));
-    if (near) near.members.push(p);
-    else groups.push({point, members:[p]});
+    const key=Math.floor(point.x/size)+","+Math.floor(point.y/size);
+    if(!groups.has(key)) groups.set(key,[]);
+    groups.get(key)!.push(p);
   }
-  for (const {members} of groups) {
+  for (const members of groups.values()) {
     if (members.length === 1) {
       singles.add(members[0].id);
       continue;
@@ -120,7 +122,17 @@ export function regroup(): void {
     L.marker(bounds.getCenter(), {icon, title:`${members.length} places · zoom in`})
       .on("click", () => {
         follow(false);
-        map.flyTo(bounds.getCenter(), Math.min(19, zoom + 2), {duration:.5});
+        if(zoom>=19){
+          const list=document.createElement("div");
+          list.className="stack-list";
+          for(const p of members){
+            const button=document.createElement("button");
+            button.textContent=p.name;
+            button.onclick=()=>openPlace(p.id);
+            list.append(button);
+          }
+          L.popup().setLatLng(bounds.getCenter()).setContent(list).openOn(map);
+        } else map.flyTo(bounds.getCenter(), Math.min(19, zoom + 2), {duration:.5});
       }).addTo(clusters);
   }
   markers.forEach((m,id) => {
