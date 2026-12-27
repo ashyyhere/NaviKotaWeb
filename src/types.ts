@@ -21,6 +21,7 @@ export interface Review {
 export interface MenuItem {
   name: string;
   price?: string;
+  estimated?: boolean;
   isFamous?: boolean;
   isVeg?: boolean;
 }
@@ -63,6 +64,13 @@ export interface Place {
   images?: string[];
   menu?: MenuSection[];
   communityTag?: string;
+  approximate?: boolean;
+  sourceUrl?: string;
+  osmId?: string;
+  tags?: Record<string,string>;
+  menuStatus?: "Estimated Menu" | "Verified" | "Curated" | "Local edit";
+  illustration?: string;
+  photoCredit?: string;
   messDetails?: MessDetails;
 }
 
