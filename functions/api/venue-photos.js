@@ -1,4 +1,4 @@
-import places from "../../data/places.json" with {type:"json"};
+import { SEEDS as places } from "../../src/data/places.ts";
 import { similar } from "../../src/lib/harvest.ts";
 
 // Only look up known seed IDs. Never accept arbitrary queries or return the key.
