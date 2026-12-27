@@ -549,6 +549,9 @@ export const SEEDS: Place[] = [
       "pyaaz kachori",
       "samosa",
       "breakfast"
+    ],
+    "famousDishes": [
+      "Pyaaz Kachori"
     ]
   },
   {
@@ -571,6 +574,9 @@ export const SEEDS: Place[] = [
       "dal tadka",
       "paneer",
       "roti"
+    ],
+    "famousDishes": [
+      "Pyaaz Kachori"
     ]
   },
   {
@@ -588,6 +594,9 @@ export const SEEDS: Place[] = [
       "pyaaz kachori",
       "samosa",
       "breakfast"
+    ],
+    "famousDishes": [
+      "Kachori"
     ]
   },
   {
@@ -610,6 +619,9 @@ export const SEEDS: Place[] = [
       "cold coffee",
       "sandwich",
       "maggi"
+    ],
+    "famousDishes": [
+      "Masala Dosa"
     ]
   },
   {
@@ -631,6 +643,9 @@ export const SEEDS: Place[] = [
       "cold coffee",
       "sandwich",
       "maggi"
+    ],
+    "famousDishes": [
+      "Pan Pizza"
     ]
   },
   {
@@ -647,6 +662,9 @@ export const SEEDS: Place[] = [
       "pizza",
       "pasta",
       "garlic bread"
+    ],
+    "famousDishes": [
+      "Garlic Bread"
     ]
   },
   {
@@ -663,6 +681,9 @@ export const SEEDS: Place[] = [
       "north indian",
       "thali",
       "snacks"
+    ],
+    "famousDishes": [
+      "McAloo Tikki"
     ]
   },
   {
@@ -681,6 +702,9 @@ export const SEEDS: Place[] = [
       "cold coffee",
       "sandwich",
       "maggi"
+    ],
+    "famousDishes": [
+      "Fried Chicken"
     ]
   },
   {
@@ -699,6 +723,9 @@ export const SEEDS: Place[] = [
       "cold coffee",
       "sandwich",
       "maggi"
+    ],
+    "famousDishes": [
+      "Chaat"
     ]
   },
   {
@@ -717,6 +744,9 @@ export const SEEDS: Place[] = [
       "dal tadka",
       "paneer",
       "roti"
+    ],
+    "famousDishes": [
+      "Veg Thali"
     ]
   },
   {
@@ -735,6 +765,9 @@ export const SEEDS: Place[] = [
       "dal tadka",
       "paneer",
       "roti"
+    ],
+    "famousDishes": [
+      "Dal Tadka"
     ]
   },
   {
@@ -753,6 +786,9 @@ export const SEEDS: Place[] = [
       "cold coffee",
       "sandwich",
       "maggi"
+    ],
+    "famousDishes": [
+      "Cold Coffee"
     ]
   },
   {
@@ -771,6 +807,9 @@ export const SEEDS: Place[] = [
       "cold coffee",
       "sandwich",
       "maggi"
+    ],
+    "famousDishes": [
+      "Masala Chai"
     ]
   },
   {
@@ -787,6 +826,9 @@ export const SEEDS: Place[] = [
       "north indian",
       "thali",
       "snacks"
+    ],
+    "famousDishes": [
+      "Ice Cream"
     ]
   },
   {
@@ -1004,7 +1046,11 @@ export const SEEDS: Place[] = [
     "name": "Allen Hostel Complex",
     "lat": 25.155,
     "lng": 75.841,
-    "notes": "R.K. Puram hostel cluster (approx)."
+    "notes": "R.K. Puram hostel cluster (approx).",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s73",
@@ -1012,7 +1058,11 @@ export const SEEDS: Place[] = [
     "name": "PG Mess & Rooms — Talwandi",
     "lat": 25.14,
     "lng": 75.842,
-    "notes": "Budget PG + mess (approx)."
+    "notes": "Budget PG + mess (approx).",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s74",
@@ -1020,7 +1070,11 @@ export const SEEDS: Place[] = [
     "name": "Boys Hostel — Baran Road",
     "lat": 25.159,
     "lng": 75.8515,
-    "notes": "Hostel strip along Baran road (approx)."
+    "notes": "Hostel strip along Baran road (approx).",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s75",
@@ -1028,7 +1082,11 @@ export const SEEDS: Place[] = [
     "name": "Girls Hostel — R.K. Puram",
     "lat": 25.1565,
     "lng": 75.8435,
-    "notes": "Approx location, check before booking."
+    "notes": "Approx location, check before booking.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s76",
@@ -1036,7 +1094,11 @@ export const SEEDS: Place[] = [
     "name": "Mess & Tiffin — Landmark",
     "lat": 25.1452,
     "lng": 75.846,
-    "notes": "Daily tiffin/mess option (approx)."
+    "notes": "Daily tiffin/mess option (approx).",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s77",
@@ -1044,7 +1106,11 @@ export const SEEDS: Place[] = [
     "name": "Ayushmann Inn Hostel",
     "lat": 25.147,
     "lng": 75.847,
-    "notes": "Mangal Bhawan Complex, Mala Road, Rajiv Gandhi Nagar. Approx — drag to the exact spot."
+    "notes": "Mangal Bhawan Complex, Mala Road, Rajiv Gandhi Nagar. Approx — drag to the exact spot.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s78",
@@ -1052,7 +1118,11 @@ export const SEEDS: Place[] = [
     "name": "Samay Girls Hostel",
     "lat": 25.1505,
     "lng": 75.841,
-    "notes": "Near Allen, 10-L-4 Parijat Yojna, Mahaveer Nagar III."
+    "notes": "Near Allen, 10-L-4 Parijat Yojna, Mahaveer Nagar III.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s79",
@@ -1060,7 +1130,11 @@ export const SEEDS: Place[] = [
     "name": "SSD Residency Boys Hostel",
     "lat": 25.159,
     "lng": 75.8535,
-    "notes": "H-36-B, Electronics Complex, IPIA, Road No. 1."
+    "notes": "H-36-B, Electronics Complex, IPIA, Road No. 1.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s80",
@@ -1068,7 +1142,11 @@ export const SEEDS: Place[] = [
     "name": "Purvanchal Hostel",
     "lat": 25.138,
     "lng": 75.8385,
-    "notes": "437-A, Modern School Road, Talwandi."
+    "notes": "437-A, Modern School Road, Talwandi.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s81",
@@ -1076,7 +1154,11 @@ export const SEEDS: Place[] = [
     "name": "Govindam Boys Hostel",
     "lat": 25.16,
     "lng": 75.854,
-    "notes": "H-3(C), Electronic Complex, Road No. 1, IPIA."
+    "notes": "H-3(C), Electronic Complex, Road No. 1, IPIA.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s82",
@@ -1084,7 +1166,11 @@ export const SEEDS: Place[] = [
     "name": "K.K Residency",
     "lat": 25.148,
     "lng": 75.8505,
-    "notes": "B-177, opp. Global Public School, Indra Vihar."
+    "notes": "B-177, opp. Global Public School, Indra Vihar.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s83",
@@ -1092,7 +1178,11 @@ export const SEEDS: Place[] = [
     "name": "Hari Om Bhawan Boys Hostel",
     "lat": 25.1475,
     "lng": 75.8465,
-    "notes": "525, Rajiv Gandhi Nagar Phase II."
+    "notes": "525, Rajiv Gandhi Nagar Phase II.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s84",
@@ -1100,7 +1190,11 @@ export const SEEDS: Place[] = [
     "name": "Shah Jain Residency",
     "lat": 25.1585,
     "lng": 75.853,
-    "notes": "H-1-10, Electronic Complex, IPIA."
+    "notes": "H-1-10, Electronic Complex, IPIA.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s85",
@@ -1108,7 +1202,11 @@ export const SEEDS: Place[] = [
     "name": "Raghukul Residency",
     "lat": 25.1495,
     "lng": 75.829,
-    "notes": "Plot 10, Vigyan Nagar, Vistar Yojna Chouraha."
+    "notes": "Plot 10, Vigyan Nagar, Vistar Yojna Chouraha.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s86",
@@ -1116,7 +1214,11 @@ export const SEEDS: Place[] = [
     "name": "Gagan Residency Girls Hostel",
     "lat": 25.1455,
     "lng": 75.8472,
-    "notes": "A-80, 81, Landmark City, Kunadi."
+    "notes": "A-80, 81, Landmark City, Kunadi.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s87",
@@ -1124,7 +1226,11 @@ export const SEEDS: Place[] = [
     "name": "Oasis Residency Boys Hostel",
     "lat": 25.1445,
     "lng": 75.8468,
-    "notes": "Landmark City, Kunadi."
+    "notes": "Landmark City, Kunadi.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s88",
@@ -1132,7 +1238,11 @@ export const SEEDS: Place[] = [
     "name": "Allen Luxurious Hostel",
     "lat": 25.1452,
     "lng": 75.846,
-    "notes": "Ramanuj Mansion, Block FGH, Landmark City, Kunhari."
+    "notes": "Ramanuj Mansion, Block FGH, Landmark City, Kunhari.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s89",
@@ -1140,7 +1250,11 @@ export const SEEDS: Place[] = [
     "name": "Big Brother Hostel",
     "lat": 25.171,
     "lng": 75.837,
-    "notes": "Near Kota Junction, old city side."
+    "notes": "Near Kota Junction, old city side.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s90",
@@ -1148,7 +1262,11 @@ export const SEEDS: Place[] = [
     "name": "Prakash Deep Hostel",
     "lat": 25.175,
     "lng": 75.836,
-    "notes": "Old city, near Kishore Sagar."
+    "notes": "Old city, near Kishore Sagar.",
+    "famousDishes": [
+      "Special Thali"
+    ],
+    "dishSuggested": true
   },
   {
     "id": "s109",
@@ -1322,7 +1440,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.6,
-    "ratingCount": 340
+    "ratingCount": 340,
+    "famousDishes": [
+      "Cheese Burger"
+    ]
   },
   {
     "id": "s124",
@@ -1342,7 +1463,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.5,
-    "ratingCount": 280
+    "ratingCount": 280,
+    "famousDishes": [
+      "Smash Burger"
+    ]
   },
   {
     "id": "s125",
@@ -1362,7 +1486,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.3,
-    "ratingCount": 520
+    "ratingCount": 520,
+    "famousDishes": [
+      "Aloo Tikki Burger"
+    ]
   },
   {
     "id": "s126",
@@ -1383,7 +1510,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.6,
-    "ratingCount": 310
+    "ratingCount": 310,
+    "famousDishes": [
+      "Ramen"
+    ]
   },
   {
     "id": "s127",
@@ -1403,7 +1533,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.5,
-    "ratingCount": 410
+    "ratingCount": 410,
+    "famousDishes": [
+      "Tandoori Momos"
+    ]
   },
   {
     "id": "s128",
@@ -1422,7 +1555,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.4,
-    "ratingCount": 230
+    "ratingCount": 230,
+    "famousDishes": [
+      "Veg Momos"
+    ]
   },
   {
     "id": "s129",
@@ -1442,7 +1578,11 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.6,
-    "ratingCount": 490
+    "ratingCount": 490,
+    "famousDishes": [
+      "Poha",
+      "Jalebi"
+    ]
   },
   {
     "id": "s130",
@@ -1462,7 +1602,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.5,
-    "ratingCount": 380
+    "ratingCount": 380,
+    "famousDishes": [
+      "Grilled Sandwich"
+    ]
   },
   {
     "id": "s131",
@@ -1482,7 +1625,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.4,
-    "ratingCount": 290
+    "ratingCount": 290,
+    "famousDishes": [
+      "Pani Puri"
+    ]
   },
   {
     "id": "s132",
@@ -1504,7 +1650,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.3,
-    "ratingCount": 420
+    "ratingCount": 420,
+    "famousDishes": [
+      "Kulhad Chai"
+    ]
   },
   {
     "id": "s133",
@@ -1525,7 +1674,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.2,
-    "ratingCount": 210
+    "ratingCount": 210,
+    "famousDishes": [
+      "Bun Maska"
+    ]
   },
   {
     "id": "s134",
@@ -1546,7 +1698,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 3,
     "rating": 4.4,
-    "ratingCount": 890
+    "ratingCount": 890,
+    "famousDishes": [
+      "Butter Chicken"
+    ]
   },
   {
     "id": "s135",
@@ -1567,7 +1722,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.4,
-    "ratingCount": 640
+    "ratingCount": 640,
+    "famousDishes": [
+      "Paneer Tikka"
+    ]
   },
   {
     "id": "s136",
@@ -1587,7 +1745,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.3,
-    "ratingCount": 310
+    "ratingCount": 310,
+    "famousDishes": [
+      "Chole Bhature"
+    ]
   },
   {
     "id": "s137",
@@ -1621,7 +1782,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.5,
-    "ratingCount": 620
+    "ratingCount": 620,
+    "famousDishes": [
+      "Masala Dosa"
+    ]
   },
   {
     "id": "s139",
@@ -1641,7 +1805,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.4,
-    "ratingCount": 510
+    "ratingCount": 510,
+    "famousDishes": [
+      "Rava Dosa"
+    ]
   },
   {
     "id": "s140",
@@ -1661,7 +1828,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.5,
-    "ratingCount": 380
+    "ratingCount": 380,
+    "famousDishes": [
+      "Ghee Roast Dosa"
+    ]
   },
   {
     "id": "s141",
@@ -1681,7 +1851,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 3,
     "rating": 4.5,
-    "ratingCount": 440
+    "ratingCount": 440,
+    "famousDishes": [
+      "Wood Fired Pizza"
+    ]
   },
   {
     "id": "s142",
@@ -1702,7 +1875,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.4,
-    "ratingCount": 350
+    "ratingCount": 350,
+    "famousDishes": [
+      "Sizzler"
+    ]
   },
   {
     "id": "s143",
@@ -1721,7 +1897,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.4,
-    "ratingCount": 290
+    "ratingCount": 290,
+    "famousDishes": [
+      "Dal Baati Churma"
+    ]
   },
   {
     "id": "s144",
@@ -1741,7 +1920,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.3,
-    "ratingCount": 410
+    "ratingCount": 410,
+    "famousDishes": [
+      "Thali"
+    ]
   },
   {
     "id": "s145",
@@ -1760,7 +1942,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.5,
-    "ratingCount": 530
+    "ratingCount": 530,
+    "famousDishes": [
+      "Chole Bhature"
+    ]
   },
   {
     "id": "s146",
@@ -1779,7 +1964,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.4,
-    "ratingCount": 310
+    "ratingCount": 310,
+    "famousDishes": [
+      "Chole Bhature"
+    ]
   },
   {
     "id": "s147",
@@ -1800,7 +1988,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 3,
     "rating": 4.6,
-    "ratingCount": 470
+    "ratingCount": 470,
+    "famousDishes": [
+      "Cheesecake"
+    ]
   },
   {
     "id": "s148",
@@ -1841,7 +2032,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.5,
-    "ratingCount": 540
+    "ratingCount": 540,
+    "famousDishes": [
+      "Moong Dal Halwa"
+    ]
   },
   {
     "id": "s150",
@@ -1861,7 +2055,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.6,
-    "ratingCount": 420
+    "ratingCount": 420,
+    "famousDishes": [
+      "Doodh Jalebi"
+    ]
   },
   {
     "id": "s151",
@@ -1880,7 +2077,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.5,
-    "ratingCount": 310
+    "ratingCount": 310,
+    "famousDishes": [
+      "Chicken Biryani"
+    ]
   },
   {
     "id": "s152",
@@ -1899,7 +2099,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.3,
-    "ratingCount": 460
+    "ratingCount": 460,
+    "famousDishes": [
+      "Chicken Biryani"
+    ]
   },
   {
     "id": "s153",
@@ -1918,7 +2121,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.4,
-    "ratingCount": 270
+    "ratingCount": 270,
+    "famousDishes": [
+      "Chicken Biryani"
+    ]
   },
   {
     "id": "s154",
@@ -1938,7 +2144,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 3,
     "rating": 4.5,
-    "ratingCount": 780
+    "ratingCount": 780,
+    "famousDishes": [
+      "Dum Biryani"
+    ]
   },
   {
     "id": "s155",
@@ -1958,7 +2167,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.4,
-    "ratingCount": 390
+    "ratingCount": 390,
+    "famousDishes": [
+      "Handi Meat"
+    ]
   },
   {
     "id": "s156",
@@ -1978,7 +2190,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 3,
     "rating": 4.3,
-    "ratingCount": 520
+    "ratingCount": 520,
+    "famousDishes": [
+      "Hyderabadi Biryani"
+    ]
   },
   {
     "id": "s157",
@@ -1998,7 +2213,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.2,
-    "ratingCount": 1100
+    "ratingCount": 1100,
+    "famousDishes": [
+      "Whopper"
+    ]
   },
   {
     "id": "s158",
@@ -2018,7 +2236,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.3,
-    "ratingCount": 1450
+    "ratingCount": 1450,
+    "famousDishes": [
+      "McAloo Tikki"
+    ]
   },
   {
     "id": "s159",
@@ -2038,7 +2259,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.4,
-    "ratingCount": 240
+    "ratingCount": 240,
+    "famousDishes": [
+      "Cheese Burger"
+    ]
   },
   {
     "id": "s160",
@@ -2058,7 +2282,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.2,
-    "ratingCount": 980
+    "ratingCount": 980,
+    "famousDishes": [
+      "Zinger Burger"
+    ]
   },
   {
     "id": "s161",
@@ -2078,7 +2305,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.2,
-    "ratingCount": 890
+    "ratingCount": 890,
+    "famousDishes": [
+      "Margherita"
+    ]
   },
   {
     "id": "s162",
@@ -2097,7 +2327,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.3,
-    "ratingCount": 620
+    "ratingCount": 620,
+    "famousDishes": [
+      "Cheese Burst Pizza"
+    ]
   },
   {
     "id": "s163",
@@ -2116,7 +2349,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.1,
-    "ratingCount": 540
+    "ratingCount": 540,
+    "famousDishes": [
+      "Pan Pizza"
+    ]
   },
   {
     "id": "s164",
@@ -2136,7 +2372,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.3,
-    "ratingCount": 260
+    "ratingCount": 260,
+    "famousDishes": [
+      "Burger"
+    ]
   },
   {
     "id": "s165",
@@ -2156,7 +2395,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.4,
-    "ratingCount": 310
+    "ratingCount": 310,
+    "famousDishes": [
+      "Kurkure Momos"
+    ]
   },
   {
     "id": "s166",
@@ -2175,7 +2417,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.3,
-    "ratingCount": 220
+    "ratingCount": 220,
+    "famousDishes": [
+      "Tandoori Momos"
+    ]
   },
   {
     "id": "s167",
@@ -2196,7 +2441,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.2,
-    "ratingCount": 410
+    "ratingCount": 410,
+    "famousDishes": [
+      "Noodles"
+    ]
   },
   {
     "id": "s168",
@@ -2216,7 +2464,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.2,
-    "ratingCount": 340
+    "ratingCount": 340,
+    "famousDishes": [
+      "Dum Biryani"
+    ]
   },
   {
     "id": "s169",
@@ -2235,7 +2486,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.2,
-    "ratingCount": 290
+    "ratingCount": 290,
+    "famousDishes": [
+      "Chicken Biryani"
+    ]
   },
   {
     "id": "s170",
@@ -2254,7 +2508,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.3,
-    "ratingCount": 210
+    "ratingCount": 210,
+    "famousDishes": [
+      "Roasted Chicken"
+    ]
   },
   {
     "id": "s171",
@@ -2273,7 +2530,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.7,
-    "ratingCount": 820
+    "ratingCount": 820,
+    "famousDishes": [
+      "Dal Kachori"
+    ]
   },
   {
     "id": "s172",
@@ -2293,7 +2553,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.6,
-    "ratingCount": 690
+    "ratingCount": 690,
+    "famousDishes": [
+      "Pyaaz Kachori"
+    ]
   },
   {
     "id": "s173",
@@ -2313,7 +2576,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.5,
-    "ratingCount": 430
+    "ratingCount": 430,
+    "famousDishes": [
+      "Kachori"
+    ]
   },
   {
     "id": "s174",
@@ -2333,7 +2599,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.6,
-    "ratingCount": 950
+    "ratingCount": 950,
+    "famousDishes": [
+      "Mirchi Bada"
+    ]
   },
   {
     "id": "s175",
@@ -2354,7 +2623,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 3,
     "rating": 4.4,
-    "ratingCount": 720
+    "ratingCount": 720,
+    "famousDishes": [
+      "Masala Dosa"
+    ]
   },
   {
     "id": "s176",
@@ -2374,7 +2646,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.3,
-    "ratingCount": 280
+    "ratingCount": 280,
+    "famousDishes": [
+      "Dosa"
+    ]
   },
   {
     "id": "s177",
@@ -2394,7 +2669,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.4,
-    "ratingCount": 510
+    "ratingCount": 510,
+    "famousDishes": [
+      "Dal Baati"
+    ]
   },
   {
     "id": "s178",
@@ -2414,7 +2692,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.4,
-    "ratingCount": 460
+    "ratingCount": 460,
+    "famousDishes": [
+      "Dal Makhani"
+    ]
   },
   {
     "id": "s179",
@@ -2435,7 +2716,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.3,
-    "ratingCount": 390
+    "ratingCount": 390,
+    "famousDishes": [
+      "Dal Tadka"
+    ]
   },
   {
     "id": "s180",
@@ -2455,7 +2739,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.5,
-    "ratingCount": 330
+    "ratingCount": 330,
+    "famousDishes": [
+      "Dal Baati Churma"
+    ]
   },
   {
     "id": "s181",
@@ -2476,7 +2763,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.5,
-    "ratingCount": 640
+    "ratingCount": 640,
+    "famousDishes": [
+      "Cold Coffee"
+    ]
   },
   {
     "id": "s182",
@@ -2495,7 +2785,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.2,
-    "ratingCount": 480
+    "ratingCount": 480,
+    "famousDishes": [
+      "Cold Coffee"
+    ]
   },
   {
     "id": "s183",
@@ -2515,7 +2808,10 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 1,
     "rating": 4.7,
-    "ratingCount": 710
+    "ratingCount": 710,
+    "famousDishes": [
+      "Kulfi"
+    ]
   },
   {
     "id": "s184",
@@ -2534,6 +2830,9 @@ export const SEEDS: Place[] = [
     "open": true,
     "price": 2,
     "rating": 4.4,
-    "ratingCount": 320
+    "ratingCount": 320,
+    "famousDishes": [
+      "Ice Cream"
+    ]
   }
 ];
