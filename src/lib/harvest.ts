@@ -75,7 +75,7 @@ const profiles:[RegExp,string,string,string][]=[
 ];
 export function enrich(p:Place):Place {
   if(!["restaurant","streetfood","stay","cafe"].includes(p.cat)) return p;
-  if(p.cat==="stay" && !p.messPricing && !p.messDetails && !/mess|tiffin|मेस/i.test(p.name)) return p;
+  if(p.cat==="stay" && !p.messPricing && !p.messDetails && !/mess|tiffin|bhojnalaya|मेस|भोजनालय/i.test(p.name)) return p;
   const terms=[p.famousDishes?.join(" "),p.tags?.cuisine,p.name.split(" · ")[0],p.tags?.shop,p.cat].join(" ");
   const [,category,menu,file]=profiles.find(([pattern])=>pattern.test(terms))!;
   if(!p.menu) {
