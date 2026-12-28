@@ -33,7 +33,7 @@ export function initMap(): L.Map {
     attributionControl: false
   }).setView([25.145, 75.842], 13);
   initBase(map);
-  map.on("zoomend", regroup);
+  map.on("moveend", regroup);
   map.zoomControl.setPosition("bottomright");
   map.on("click", onMapClick);
   map.on("dragstart", () => {
@@ -84,27 +84,27 @@ export function isVisible(p: Place): boolean {
 export function renderAll(): void {
   markers.forEach(m => map.removeLayer(m));
   markers.clear();
-  state.pois.forEach(p => {
-    const m = markerFor(p);
-    markers.set(p.id, m);
-
-  });
+  clusterMarkers.clear();
+  clusters.clearLayers();
   regroup();
   onRefresh();
 }
 
 const clusters = L.layerGroup();
+const clusterMarkers=new Map<string,L.Marker>();
 export function regroup(): void {
   if (!map.hasLayer(clusters)) clusters.addTo(map);
-  clusters.clearLayers();
+  const needed=new Set<string>();
+  const viewport=map.getBounds().pad(.35);
   const zoom = map.getZoom();
   const groups = new Map<string,Place[]>();
   const size=zoom<15?46:32;
-  const singles = new Set<string>();
+  const singles = new Map<string,Place>();
   for (const p of state.pois) {
     if (!isVisible(p)) continue;
+    if(p.id!==state.selected && !viewport.contains(p))continue;
     if (state.editMode || p.id === state.homeId || p.id === state.selected) {
-      singles.add(p.id);
+      singles.set(p.id,p);
       continue;
     }
     const point = map.project([p.lat,p.lng], zoom);
@@ -112,14 +112,17 @@ export function regroup(): void {
     if(!groups.has(key)) groups.set(key,[]);
     groups.get(key)!.push(p);
   }
-  for (const members of groups.values()) {
+  for (const [cell,members] of groups) {
     if (members.length === 1) {
-      singles.add(members[0].id);
+      singles.set(members[0].id,members[0]);
       continue;
     }
+    const signature=JSON.stringify([zoom,cell,members.map(p=>[p.id,p.lat,p.lng])]);
+    needed.add(signature);
+    if(clusterMarkers.has(signature)) continue;
     const bounds = L.latLngBounds(members.map(p => L.latLng(p.lat,p.lng)));
     const icon = L.divIcon({className:"cluster", html:String(members.length), iconSize:[32,32]});
-    L.marker(bounds.getCenter(), {icon, title:`${members.length} places · zoom in`})
+    const cluster=L.marker(bounds.getCenter(), {icon, title:`${members.length} places · zoom in`})
       .on("click", () => {
         follow(false);
         if(zoom>=19){
@@ -134,12 +137,17 @@ export function regroup(): void {
           L.popup().setLatLng(bounds.getCenter()).setContent(list).openOn(map);
         } else map.flyTo(bounds.getCenter(), Math.min(19, zoom + 2), {duration:.5});
       }).addTo(clusters);
+    clusterMarkers.set(signature,cluster);
   }
-  markers.forEach((m,id) => {
-    if (singles.has(id)) {
-      if (!map.hasLayer(m)) m.addTo(map);
-    } else m.remove();
+  clusterMarkers.forEach((m,key)=>{
+    if(!needed.has(key)){clusters.removeLayer(m);clusterMarkers.delete(key);}
   });
+  markers.forEach((m,id)=>{
+    if(!singles.has(id)){m.remove();markers.delete(id);}
+  });
+  for(const [id,p] of singles){
+    if(!markers.has(id))markers.set(id,markerFor(p).addTo(map));
+  }
 }
 
 export function applyFilters(): void {
@@ -148,8 +156,9 @@ export function applyFilters(): void {
 }
 
 export function refreshMarkerIcons(): void {
+  const index=new Map(state.pois.map(p=>[p.id,p]));
   markers.forEach((m, id) => {
-    const p = state.pois.find(x => x.id === id);
+    const p = index.get(id);
     if (p) m.setIcon(pinIcon(p.cat, p.id === state.homeId));
   });
 }
