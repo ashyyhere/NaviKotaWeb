@@ -55,10 +55,12 @@ export function toggleTheme(): void {
 
 export function renderChips(): void {
   refreshMess();
+  const counts=new Map<string,number>();
+  for(const p of state.pois) counts.set(p.cat,(counts.get(p.cat)||0)+1);
   const cont = document.getElementById("layer-chips")!;
   cont.innerHTML = (Object.entries(CATS) as [string, Category][])
     .map(([k, v]) => {
-      const n = state.pois.filter(p => p.cat === k).length;
+      const n = counts.get(k) || 0;
       const on = !!state.categoryVisible[k];
       return `<button class="chip" style="--chip:${v.color}" type="button" data-cat="${k}" aria-pressed="${on}">
         <span class="dot" style="color:${v.color}"></span>
