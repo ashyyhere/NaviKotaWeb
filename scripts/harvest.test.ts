@@ -4,10 +4,10 @@ import {grid,kota,inside,merge,parse,scan,query,enrich} from "../src/lib/harvest
 import type {Place} from "../src/types.ts";
 
 test("overlapping city coverage and uncapped query",()=>{
-  const boxes=grid(kota);
-  assert.equal(boxes.length,20);
-  for(let i=0;i<=190;i++) for(let j=0;j<=160;j++){
-    const p={lat:25.08+i/1000,lng:75.77+j/1000};
+  const boxes=grid(kota,8,6);
+  assert.equal(boxes.length,48);
+  for(let i=0;i<=210;i++) for(let j=0;j<=180;j++){
+    const p={lat:(25070+i)/1000,lng:(75760+j)/1000};
     assert(boxes.some(box=>inside(p,box)));
   }
   assert.match(query(kota),/out body center;/);
