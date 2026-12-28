@@ -67,6 +67,9 @@ export interface Place {
   approximate?: boolean;
   sourceUrl?: string;
   osmId?: string;
+  sourceIds?: string[];
+  phones?: string[];
+  verifiedOn?: string;
   tags?: Record<string,string>;
   menuStatus?: "Estimated Menu" | "Verified" | "Curated" | "Local edit";
   illustration?: string;
