@@ -46,3 +46,16 @@ Open a pin and select **More photos**. This sends its coordinates to Wikipedia a
 
 For direct Google gallery links, enable Places API (New) and configure GOOGLE_PLACES_API_KEY as a Cloudflare Pages secret. Deploy the functions directory alongside dist using Pages Functions. Plain static hosting and Vite preview retain the search fallback. The optional server lookup uses billable Text Search for known seed IDs. Restrict the key to Places API (New), set quotas and rate-limit POST /api/venue-photos before enabling it publicly. Never put the secret in a VITE_ variable.
 
+
+## City-wide harvest
+
+Use Node 22.18+ and run `npm run harvest:deep`, then `npm run build`. This command is separate from normal deploys. It installs DuckDB under .kota-cache/deep on first use and reads public Overture Places GeoParquet from S3. DuckDB may read many remote file headers. Time and data volume depend on connectivity. The script also scans 48 overlapping Overpass cells, subdividing timed-out cells. All 11 categories are supported.
+
+- Rerun after an interruption. Successful cells and the Overture query are cached in .kota-cache/deep. Keep that directory and data/.harvest-progress.json together. A partial run saves eligible results and exits with an error so missing sources are visible.
+- `--refresh` refreshes the open sources. `--skip-osm`, `--skip-overture`, and `--skip-google` select sources. Pass options after npm's double dash. `npm run harvest:deep -- --offline` merges only data/sectors.json and data/directory.json.
+- Set KOTA_OVERTURE_FILE to a local Places parquet file or OVERTURE_RELEASE to a release ID. The default comes from Overture STAC.
+- GOOGLE_PLACES_API_KEY in a local .env enables optional Text Search. There are 112 searches across 16 areas plus pagination. Set quotas first. Only exempt IDs are kept in the ignored progress file. Completed searches are skipped even with --refresh. Live Google links still require the separate Pages secret.
+- A listing is not proof of operation. Source links and IDs are retained. Never mark an estimated menu or approximate sector pin verified by inference. Use verifiedOn only for a dated manual check. Review noisy matches and source licensing before publication. [Overture attribution](https://overturemaps.org/attribution/) and [OSM attribution](https://www.openstreetmap.org/copyright).
+
+Run `npm run test:harvest` to check classifiers, radius matching, grid coverage and subdivision. The older food-only harvest uses the shared expanded bounds and its own cache.
+
