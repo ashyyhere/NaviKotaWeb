@@ -85,7 +85,10 @@ export function normalize(p: Place): Place {
   p.rating = typeof p.rating === "number" ? p.rating : null;
   p.ratingCount = p.ratingCount || 0;
   p.reviews = Array.isArray(p.reviews) ? p.reviews : [];
-  return enrich(p);
+  enrich(p);
+  if(!p.img && !p.images && !p.illustration)
+    p.img=SEED_IMGS[p.id] || dishImage(p.dishes,p.name) || IMG_DEFAULT[p.cat] || "";
+  return p;
 }
 
 export function newPlaceId(): string {
@@ -102,11 +105,21 @@ export function originPos(): LatLng | null {
   return hp ? { lat: hp.lat, lng: hp.lng } : null;
 }
 
+// Large releases can exceed browser storage quotas. Unchanged seeds are rebuilt on load.
+const baseline=new Map<string,string>();
 export function save(): void {
-  localStorage.setItem(STORE_KEY, JSON.stringify(state.pois));
+  if(state.pois.length<1000){
+    localStorage.setItem(STORE_KEY,JSON.stringify(state.pois));
+    return;
+  }
+  const edits=state.pois.filter(p=>baseline.get(p.id)!==JSON.stringify(p));
+  localStorage.setItem(STORE_KEY,JSON.stringify(edits));
 }
 
 export function load(): void {
+  if(SEEDS.length>=1000){
+    for(const seed of SEEDS)baseline.set(seed.id,JSON.stringify(normalize(structuredClone(seed))));
+  }
   let stored: Place[] | null = null;
   try {
     stored = JSON.parse(localStorage.getItem(STORE_KEY) || "");
@@ -125,14 +138,6 @@ export function load(): void {
   }
 
   state.homeId = localStorage.getItem(HOME_KEY) || null;
-
-  state.pois.forEach(p => {
-    if (!p.img && !p.images) {
-      if (SEED_IMGS[p.id]) p.img = SEED_IMGS[p.id];
-      else if (dishImage(p.dishes, p.name)) p.img = dishImage(p.dishes, p.name);
-      else if (IMG_DEFAULT[p.cat]) p.img = IMG_DEFAULT[p.cat];
-    }
-  });
 
   save();
 }
