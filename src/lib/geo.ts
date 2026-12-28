@@ -1,4 +1,4 @@
-import type { LatLng, Place } from "../types";
+import type { LatLng, Place } from "../types.js";
 
 const R = 6371;
 const toRad = (d: number) => (d * Math.PI) / 180;
