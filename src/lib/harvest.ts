@@ -1,7 +1,7 @@
 import type { Place } from "../types.js";
 
 export type Box = [number, number, number, number];
-export const kota: Box = [25.08,75.77,25.27,75.93];
+export const kota: Box = [25.07,75.76,25.28,75.94];
 export const inside = (p: Pick<Place,"lat"|"lng">, [s,w,n,e]:Box) =>
   p.lat>=s && p.lat<=n && p.lng>=w && p.lng<=e;
 
