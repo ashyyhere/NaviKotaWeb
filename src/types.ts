@@ -49,7 +49,7 @@ export interface Place {
   name: string;
   lat: number;
   lng: number;
-  notes?: string;
+  notes?: string | null;
   famousDishes?: string[];
   dishSuggested?: boolean;
   messPricing?: MessPricing;
