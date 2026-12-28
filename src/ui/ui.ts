@@ -55,10 +55,12 @@ export function toggleTheme(): void {
 
 export function renderChips(): void {
   refreshMess();
+  const counts=new Map<string,number>();
+  for(const p of state.pois) counts.set(p.cat,(counts.get(p.cat)||0)+1);
   const cont = document.getElementById("layer-chips")!;
   cont.innerHTML = (Object.entries(CATS) as [string, Category][])
     .map(([k, v]) => {
-      const n = state.pois.filter(p => p.cat === k).length;
+      const n = counts.get(k) || 0;
       const on = !!state.categoryVisible[k];
       return `<button class="chip" style="--chip:${v.color}" type="button" data-cat="${k}" aria-pressed="${on}">
         <span class="dot" style="color:${v.color}"></span>
@@ -307,6 +309,8 @@ function aboutHTML(): string {
       <div class="rev"><span class="rev-txt">${state.pois.length} places loaded</span><span class="rev-meta">seeded with real Kota landmarks</span></div>
       <div class="rev"><span class="rev-txt">Basemap</span><span class="rev-meta">© OpenStreetMap contributors</span></div>
     </div>
+    <div class="p-sec">Data sources</div>
+    <a href="https://overturemaps.org/attribution/" target="_blank" rel="noopener">Overture Maps Foundation and contributors</a>
     <div class="p-sec">About</div>
     <div style="font-size:12px;color:var(--fg-3);line-height:1.7">
       Built by <b>ashyy</b> for Kota's coaching students.<br>

@@ -1,7 +1,7 @@
 import type { Place } from "../types.js";
 
 export type Box = [number, number, number, number];
-export const kota: Box = [25.08,75.77,25.27,75.93];
+export const kota: Box = [25.07,75.76,25.28,75.94];
 export const inside = (p: Pick<Place,"lat"|"lng">, [s,w,n,e]:Box) =>
   p.lat>=s && p.lat<=n && p.lng>=w && p.lng<=e;
 
@@ -75,7 +75,7 @@ const profiles:[RegExp,string,string,string][]=[
 ];
 export function enrich(p:Place):Place {
   if(!["restaurant","streetfood","stay","cafe"].includes(p.cat)) return p;
-  if(p.cat==="stay" && !p.messPricing && !p.messDetails && !/mess|tiffin|मेस/i.test(p.name)) return p;
+  if(p.cat==="stay" && !p.messPricing && !p.messDetails && !/mess|tiffin|bhojnalaya|मेस|भोजनालय/i.test(p.name)) return p;
   const terms=[p.famousDishes?.join(" "),p.tags?.cuisine,p.name.split(" · ")[0],p.tags?.shop,p.cat].join(" ");
   const [,category,menu,file]=profiles.find(([pattern])=>pattern.test(terms))!;
   if(!p.menu) {
@@ -173,22 +173,25 @@ function wait(ms:number,signal:AbortSignal) {
 export async function request(url:string,signal:AbortSignal,body?:string,log=console.warn) {
   for(let attempt=0;;attempt++){
     const slot=Math.max(Date.now(),nextRequest);
-    nextRequest=slot+(body?3500:5000);
+    nextRequest=slot+(body?6500:5000);
     await wait(slot-Date.now(),signal);
     let delay=3000*2**attempt+Math.random()*1000;
     try {
       const response=await fetch(url,{
         ...(typeof window==="undefined"?{headers:{"User-Agent":"NaviKota/1.0 (Kota student map; local directory enrichment)"}}:{}),
-        signal:AbortSignal.any([signal,AbortSignal.timeout(80000)]),
+        signal:AbortSignal.any([signal,AbortSignal.timeout(110000)]),
         ...(body?{method:"POST",body:new URLSearchParams({data:body})}:{})});
       const retry=response.headers.get("retry-after");
       if(retry) delay=Math.max(delay,Number(retry)*1000 || Date.parse(retry)-Date.now() || 0);
+      if(response.status===429) delay=Math.max(delay,60000);
       if(!response.ok) throw Error("HTTP "+response.status);
       const json=await response.json();
       if(json.remark || json.error || (body && !Array.isArray(json.elements))) throw Error(json.remark || json.error?.info || "Incomplete response");
       return json;
     } catch(error) {
       signal.throwIfAborted();
+      const code=(error as {cause?:{code?:string}}).cause?.code;
+      if(code==="ENOTFOUND" || (attempt>=1 && code==="UND_ERR_CONNECT_TIMEOUT")) throw error;
       if(attempt>=4) throw error;
       log(`${error} · retry ${attempt+1}/4 in ${Math.ceil(delay/1000)}s`);
       await wait(delay,signal);
