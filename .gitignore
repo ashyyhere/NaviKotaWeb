@@ -5,3 +5,6 @@ dist/
 .kota-cache/
 .dev.vars*
 .env*
+data/.harvest-progress.json
+data/.harvest-progress.json.tmp
+data/places.json.tmp
